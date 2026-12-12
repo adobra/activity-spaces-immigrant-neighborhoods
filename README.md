@@ -6,8 +6,7 @@ Data and code for
 
 The study estimates where the residents of each census tract of King County, Washington, spend their time, from the mobile phone locations of 75,314 residents (SafeGraph, November 2018 to January 2019). It compares immigrant enclave tracts and native tracts with network regressions, gravity models, and mobility-based exposure measures.
 
-<!-- After the first release, add the Zenodo DOI badge here:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25114816.svg)](https://doi.org/10.5281/zenodo.25114816)
 
 ## Contents
 
@@ -131,7 +130,11 @@ The code is released under the MIT License (`LICENSE`). The data and results are
 
 ## Citation
 
-Please cite the article and this repository (`CITATION.cff`).
+Please cite the article and this repository:
+
+> Marquez N, Curran S, Dobra A. Data and code for: Beyond the immigrant enclave: Activity space segregation between immigrant and native neighborhoods [Data set]. Zenodo; 2026. <https://doi.org/10.5281/zenodo.25114816>
+
+This DOI identifies version 1.0.0. The Zenodo record lists later versions, if any.
 
 ## Contact
 

@@ -32,6 +32,7 @@ keywords:
   - network regression
   - gravity model
   - King County
-# After the first release, add the version DOI from Zenodo and the GitHub address:
-# doi: 10.5281/zenodo.XXXXXXX
-# repository-code: "https://github.com/OWNER/activity-spaces-immigrant-neighborhoods"
+version: "1.0.0"
+doi: 10.5281/zenodo.25114816
+date-released: 2026-12-11
+repository-code: "https://github.com/adobra/activity-spaces-immigrant-neighborhoods"
