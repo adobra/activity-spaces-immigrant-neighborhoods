@@ -1,0 +1,41 @@
+analysis,spec,gamma,type,estimate,lo,hi
+size model,"main, clustered by device",50.0,enclave,1.0125212522423006,0.9912317040227893,1.0342680546653966
+size model,"main, clustered by device",50.0,mixed,1.0212125235367466,1.0027505089890614,1.040014449137185
+size model,"main, clustered by device",75.0,enclave,1.0409052936864738,1.0005372164552742,1.082902077608982
+size model,"main, clustered by device",75.0,mixed,1.0338610481062118,0.9988932096981964,1.0700529910642007
+size model,"main, clustered by device",95.0,enclave,1.0897224464684907,1.029641329827376,1.1533093864213488
+size model,"main, clustered by device",95.0,mixed,1.0242846036558937,0.9758855798717295,1.0750839759558828
+size model,"main, clustered by home tract",50.0,enclave,1.0125212522423006,0.9808489536720253,1.0452162714801865
+size model,"main, clustered by home tract",50.0,mixed,1.0212125235367466,0.9819773155560921,1.062015386412172
+size model,"main, clustered by home tract",75.0,enclave,1.0409052936864738,0.993424627157195,1.0906552956363125
+size model,"main, clustered by home tract",75.0,mixed,1.0338610481062118,0.9848153653114033,1.0853492994123761
+size model,"main, clustered by home tract",95.0,enclave,1.0897224464684907,1.0086511316934499,1.1773099469422665
+size model,"main, clustered by home tract",95.0,mixed,1.0242846036558937,0.9562816029171607,1.0971234269131873
+size model,"without hours, clustered by home tract",50.0,enclave,1.027976863645482,1.0002262063683582,1.0564974457400211
+size model,"without hours, clustered by home tract",50.0,mixed,1.0273451637308184,0.9968164181504252,1.0588088902061306
+size model,"without hours, clustered by home tract",75.0,enclave,1.0567941727528927,1.0106548583839357,1.1050398801330519
+size model,"without hours, clustered by home tract",75.0,mixed,1.0400696459019432,0.9967249051757846,1.0852993265336481
+size model,"without hours, clustered by home tract",95.0,enclave,1.106356494035125,1.021455230407713,1.1983145765528316
+size model,"without hours, clustered by home tract",95.0,mixed,1.0304356924742624,0.958489260620014,1.1077825907387546
+size model,"hours slope by level, clustered by home tract",50.0,enclave,1.0163883484782257,0.9927008545845583,1.0406410653838118
+size model,"hours slope by level, clustered by home tract",50.0,mixed,1.0179222397358074,0.9938144590628576,1.0426148228169685
+size model,"hours slope by level, clustered by home tract",75.0,enclave,1.0438396290378986,0.9991798625857159,1.0904955273320522
+size model,"hours slope by level, clustered by home tract",75.0,mixed,1.0312951469280345,0.9890847204576606,1.0753069560969364
+size model,"hours slope by level, clustered by home tract",95.0,enclave,1.0846175048790114,1.0097795814846005,1.1650019008706929
+size model,"hours slope by level, clustered by home tract",95.0,mixed,1.0288526518777654,0.9666175044414571,1.095094775764037
+paired difference,"e50-e100, clustered by home tract",,enclave,0.3374846314050547,0.21449444672494317,0.4604748160851662
+paired difference,"e50-e_away, clustered by home tract",,enclave,1.9431073301763693,1.327086255074646,2.5591284052780923
+paired difference,"e50-e100, clustered by home tract",,mixed,-0.26686836755361726,-0.3252041419973761,-0.20853259310985844
+paired difference,"e50-e_away, clustered by home tract",,mixed,-1.384364791292329,-1.6428354231521556,-1.1258941594325023
+paired difference,"e50-e100, clustered by home tract",,native,-0.855391231951197,-0.9349397065388215,-0.7758427573635726
+paired difference,"e50-e_away, clustered by home tract",,native,-4.485418604839352,-4.884819974117538,-4.086017235561166
+paired difference,"e50-e100, clustered by home tract",,all,-0.21631792901027083,-0.2740658276965759,-0.1585700303239658
+paired difference,"e50-e_away, clustered by home tract",,all,-1.0791687202602007,-1.363541833258867,-0.7947956072615345
+type difference,"fb_home, clustered by home tract",,enclave-native,28.14273882655231,26.308681628189078,29.976796024915544
+type difference,"fb_home, clustered by home tract",,mixed-native,11.882567549373418,10.582371132531717,13.182763966215118
+type difference,"e50, clustered by home tract",,enclave-native,15.809089143284591,14.289062969213525,17.329115317355658
+type difference,"e50, clustered by home tract",,mixed-native,7.514095252438054,6.5165349349208395,8.511655569955268
+type difference,"e100, clustered by home tract",,enclave-native,14.616213279928342,13.204043633631763,16.02838292622492
+type difference,"e100, clustered by home tract",,mixed-native,6.925572388040482,5.988100071270256,7.863044704810709
+type difference,"e_away, clustered by home tract",,enclave-native,9.132629828316102,8.086363549793617,10.178896106838586
+type difference,"e_away, clustered by home tract",,mixed-native,4.309470437329082,3.521394594458102,5.097546280200063

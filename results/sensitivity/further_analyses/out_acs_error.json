@@ -1,0 +1,11 @@
+{
+ "P": 0.2311890401375175,
+ "residential_gap": 7.242186659472229,
+ "residential_gap_corrected": 6.6684644896781196,
+ "share_noise": 0.07921946737505374,
+ "rel_gap_away": 0.25677073719649696,
+ "rel_gap_away_corrected": 0.27886203943137144,
+ "excess": 0.4485182359078048,
+ "excess_share_of_res": 0.061931327787744475,
+ "excess_share_of_res_corrected": 0.06725959725841689
+}

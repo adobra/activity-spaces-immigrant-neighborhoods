@@ -1,0 +1,7 @@
+measure,origin_type,enclave,mixed,native
+time_away_from_home,enclave,0.4031,0.4726,0.1243
+time_away_from_home,mixed,0.2902,0.5368,0.173
+time_away_from_home,native,0.1968,0.4685,0.3347
+distance_only,enclave,0.3331,0.4833,0.1837
+distance_only,mixed,0.2712,0.5137,0.2151
+distance_only,native,0.2375,0.484,0.2785

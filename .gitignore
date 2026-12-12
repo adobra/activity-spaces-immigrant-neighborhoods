@@ -1,0 +1,19 @@
+# Working folders of code/setup_inputs.py and the analysis
+/work/
+/out/
+/Data/
+/Analysis/
+
+# Never commit fits, device-level files, or licensed data
+*.rds
+*.npz
+*.npy
+*.parquet
+
+# System and editor files
+.DS_Store
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/

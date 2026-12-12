@@ -1,0 +1,79 @@
+{
+ "zcta_coverage_of_resident_workers": 0.9961,
+ "tracts": 397,
+ "quartiles_fb_share": [
+  0.1338,
+  0.2975
+ ],
+ "group_sizes": {
+  "mixed": 198,
+  "native": 100,
+  "enclave": 99
+ },
+ "countries_matched_acs_and_sci": 107,
+ "share_of_kc_foreign_born_in_matched_countries": 0.832,
+ "tract_country_pairs_without_sci": 0,
+ "rank_corr_sci_vs_pct_born_top15": {
+  "IN": 0.67,
+  "MX": 0.563,
+  "VN": 0.655,
+  "PH": 0.605,
+  "KR": 0.485,
+  "CA": 0.487,
+  "ET": 0.479,
+  "UA": 0.573,
+  "TW": 0.565,
+  "GB": 0.441,
+  "JP": 0.351,
+  "RU": 0.326,
+  "SO": 0.497,
+  "DE": 0.107,
+  "SV": 0.365
+ },
+ "fe_slope_log_sci_per_pct_point_born": 0.1978,
+ "fe_within_r2": 0.03,
+ "fe_se_cluster_tract": 0.0137,
+ "fe_se_cluster_country": 0.037,
+ "fe_tracts": 397,
+ "fe_countries": 107,
+ "groups": {
+  "enclave": {
+   "ties_county_mix": 12.912,
+   "ties_own_origins": 13.37,
+   "own_premium": 0.458,
+   "ties_us": 15.156,
+   "tracts": 99
+  },
+  "mixed": {
+   "ties_county_mix": 12.662,
+   "ties_own_origins": 13.008,
+   "own_premium": 0.346,
+   "ties_us": 15.264,
+   "tracts": 198
+  },
+  "native": {
+   "ties_county_mix": 12.232,
+   "ties_own_origins": 12.489,
+   "own_premium": 0.257,
+   "ties_us": 15.426,
+   "tracts": 100
+  }
+ },
+ "enclave_vs_native_ratio": {
+  "ties_county_mix": 1.97,
+  "ties_own_origins": 2.41,
+  "ties_us": 0.76
+ },
+ "mixed_vs_native_ratio": {
+  "ties_county_mix": 1.54,
+  "ties_own_origins": 1.68,
+  "ties_us": 0.85
+ },
+ "enclave_vs_native_t": {
+  "ties_county_mix": 11.8,
+  "ties_own_origins": 10.6,
+  "own_premium": 3.1,
+  "ties_us": -11.3
+ },
+ "corr_fb_share_vs_ties_county_mix": 0.569
+}

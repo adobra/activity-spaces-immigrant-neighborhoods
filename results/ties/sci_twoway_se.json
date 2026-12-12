@@ -1,0 +1,12 @@
+{
+ "slope": 0.19776337688575985,
+ "observations": 42479,
+ "tracts": 397,
+ "countries": 107,
+ "zctas": 75,
+ "se_tract": 0.013724377822261692,
+ "se_country": 0.036999595804125235,
+ "se_zcta": 0.017330233990198167,
+ "se_twoway_tract_country": 0.03703346096020779,
+ "se_twoway_zcta_country": 0.036999595804125235
+}

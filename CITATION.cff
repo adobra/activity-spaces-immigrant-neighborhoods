@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite the article and this repository."
+title: "Data and code for: Beyond the immigrant enclave: Activity space segregation between immigrant and native neighborhoods"
+type: dataset
+authors:
+  - family-names: Marquez
+    given-names: Neal
+    affiliation: "State Demography Office, Colorado Department of Local Affairs"
+    orcid: "https://orcid.org/0000-0001-5542-4052"
+  - family-names: Curran
+    given-names: Sara
+    affiliation: "University of Washington"
+    orcid: "https://orcid.org/0000-0001-9353-4287"
+  - family-names: Dobra
+    given-names: Adrian
+    affiliation: "University of Washington"
+    orcid: "https://orcid.org/0000-0001-7793-2197"
+    email: adobra@uw.edu
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: >-
+  Relational strengths between the 397 populated census tracts of King County,
+  Washington, estimated from the mobile phone locations of 75,314 residents
+  (SafeGraph, November 2018 to January 2019), with tract-level exposure measures,
+  covariates, aggregate results, and the Python and R code of the analysis.
+keywords:
+  - activity space
+  - segregation
+  - immigrant enclaves
+  - mobile phone data
+  - network regression
+  - gravity model
+  - King County
+# After the first release, add the version DOI from Zenodo and the GitHub address:
+# doi: 10.5281/zenodo.XXXXXXX
+# repository-code: "https://github.com/OWNER/activity-spaces-immigrant-neighborhoods"

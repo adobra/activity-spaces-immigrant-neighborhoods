@@ -1,0 +1,15 @@
+{
+  "title": "Data and code for: Beyond the immigrant enclave: Activity space segregation between immigrant and native neighborhoods",
+  "upload_type": "dataset",
+  "description": "<p>Data and code for Marquez N, Curran S, Dobra A, \"Beyond the immigrant enclave: Activity space segregation between immigrant and native neighborhoods\" (submitted to PLOS ONE).</p><p>The data are the relational strengths between the 397 populated 2010 census tracts of King County, Washington (the average share of their time that the residents of one tract spend in another), overall, by period of the day and week, and under other allocations of time, estimated from the mobile phone locations of 75,314 residents (SafeGraph, November 2018 to January 2019). They also include tract-level exposure measures and benchmarks, the typology of tracts, covariates, aggregate results behind the tables and figures, and the Python and R code of the analysis.</p><p>The SafeGraph location data and the Advan Neighborhood Patterns Plus data are licensed and are not included. The repository holds no data on individual devices.</p>",
+  "creators": [
+    {"name": "Marquez, Neal", "affiliation": "State Demography Office, Colorado Department of Local Affairs", "orcid": "0000-0001-5542-4052"},
+    {"name": "Curran, Sara", "affiliation": "University of Washington", "orcid": "0000-0001-9353-4287"},
+    {"name": "Dobra, Adrian", "affiliation": "University of Washington", "orcid": "0000-0001-7793-2197"}
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["activity space", "segregation", "immigrant enclaves", "mobile phone data", "network regression", "gravity model", "King County"],
+  "notes": "The code in code/ is released under the MIT License (LICENSE). The data in data/ and results/ are released under CC BY 4.0 (LICENSE-DATA.md)."
+}

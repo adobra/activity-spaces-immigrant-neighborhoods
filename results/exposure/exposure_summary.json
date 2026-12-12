@@ -1,0 +1,415 @@
+{
+ "tracts": 397,
+ "county_foreign_born_share": 0.2312,
+ "quartiles": [
+  0.1338,
+  0.2975
+ ],
+ "devices": 75314,
+ "county": {
+  "res": {
+   "foreign_born_isolation": 0.2869,
+   "native_exposure_to_foreign_born": 0.2144,
+   "gap": 0.0724,
+   "normalised_isolation": 0.0724
+  },
+  "dist": {
+   "foreign_born_isolation": 0.243,
+   "native_exposure_to_foreign_born": 0.2346,
+   "gap": 0.0084,
+   "normalised_isolation": 0.0154
+  },
+  "act": {
+   "foreign_born_isolation": 0.2691,
+   "native_exposure_to_foreign_born": 0.2279,
+   "gap": 0.0413,
+   "normalised_isolation": 0.0494
+  },
+  "away": {
+   "foreign_born_isolation": 0.2607,
+   "native_exposure_to_foreign_born": 0.2421,
+   "gap": 0.0186,
+   "normalised_isolation": 0.0384
+  },
+  "dec_total": {
+   "foreign_born_isolation": 0.2628,
+   "native_exposure_to_foreign_born": 0.2278,
+   "gap": 0.0351,
+   "normalised_isolation": 0.0411
+  }
+ },
+ "by_group": {
+  "enclave": {
+   "res": 0.3807,
+   "dist": 0.2536,
+   "act": 0.3188,
+   "away": 0.28,
+   "home_time": 0.4022,
+   "dec_within": 0.1032,
+   "dec_out": 0.1084,
+   "dec_in": 0.0923,
+   "dec_total": 0.3039,
+   "comp_out": 0.28,
+   "comp_in": 0.276,
+   "time_out_share": 0.3853,
+   "time_in_share": 0.3403
+  },
+  "mixed": {
+   "res": 0.2161,
+   "dist": 0.2359,
+   "act": 0.2332,
+   "away": 0.248,
+   "home_time": 0.4394,
+   "dec_within": 0.0678,
+   "dec_out": 0.0937,
+   "dec_in": 0.0721,
+   "dec_total": 0.2336,
+   "comp_out": 0.248,
+   "comp_in": 0.2375,
+   "time_out_share": 0.3778,
+   "time_in_share": 0.3085
+  },
+  "native": {
+   "res": 0.0933,
+   "dist": 0.2199,
+   "act": 0.1539,
+   "away": 0.2054,
+   "home_time": 0.4589,
+   "dec_within": 0.0308,
+   "dec_out": 0.0772,
+   "dec_in": 0.055,
+   "dec_total": 0.1631,
+   "comp_out": 0.2054,
+   "comp_in": 0.1877,
+   "time_out_share": 0.3782,
+   "time_in_share": 0.287
+  }
+ },
+ "activity_space_spread_by_group": {
+  "enclave": {
+   "std": 0.0406,
+   "25%": 0.2945,
+   "50%": 0.3109,
+   "75%": 0.3415
+  },
+  "mixed": {
+   "std": 0.0323,
+   "25%": 0.2083,
+   "50%": 0.2308,
+   "75%": 0.2581
+  },
+  "native": {
+   "std": 0.0288,
+   "25%": 0.1343,
+   "50%": 0.1586,
+   "75%": 0.1728
+  }
+ },
+ "by_group_income": {
+  "enclave|Q1": {
+   "res": 0.3828,
+   "act": 0.3105,
+   "away": 0.2654,
+   "comp_in": 0.2628
+  },
+  "enclave|Q2": {
+   "res": 0.3724,
+   "act": 0.3153,
+   "away": 0.2776,
+   "comp_in": 0.2742
+  },
+  "enclave|Q3": {
+   "res": 0.3904,
+   "act": 0.3231,
+   "away": 0.2846,
+   "comp_in": 0.2821
+  },
+  "enclave|Q4": {
+   "res": 0.3786,
+   "act": 0.3353,
+   "away": 0.3073,
+   "comp_in": 0.299
+  },
+  "mixed|Q1": {
+   "res": 0.2353,
+   "act": 0.2399,
+   "away": 0.2437,
+   "comp_in": 0.2333
+  },
+  "mixed|Q2": {
+   "res": 0.2071,
+   "act": 0.2242,
+   "away": 0.2385,
+   "comp_in": 0.2286
+  },
+  "mixed|Q3": {
+   "res": 0.2006,
+   "act": 0.2257,
+   "away": 0.2443,
+   "comp_in": 0.2337
+  },
+  "mixed|Q4": {
+   "res": 0.2196,
+   "act": 0.2443,
+   "away": 0.2691,
+   "comp_in": 0.258
+  },
+  "native|Q1": {
+   "res": 0.0929,
+   "act": 0.1586,
+   "away": 0.203,
+   "comp_in": 0.1731
+  },
+  "native|Q2": {
+   "res": 0.0884,
+   "act": 0.1469,
+   "away": 0.2014,
+   "comp_in": 0.1838
+  },
+  "native|Q3": {
+   "res": 0.0902,
+   "act": 0.15,
+   "away": 0.2017,
+   "comp_in": 0.1857
+  },
+  "native|Q4": {
+   "res": 0.1004,
+   "act": 0.1622,
+   "away": 0.213,
+   "comp_in": 0.1954
+  }
+ },
+ "tracts_by_group_income": {
+  "enclave|Q1": 42,
+  "enclave|Q2": 21,
+  "enclave|Q3": 14,
+  "enclave|Q4": 22,
+  "mixed|Q1": 52,
+  "mixed|Q2": 61,
+  "mixed|Q3": 40,
+  "mixed|Q4": 45,
+  "native|Q1": 6,
+  "native|Q2": 17,
+  "native|Q3": 45,
+  "native|Q4": 32
+ },
+ "origins": {
+  "India": {
+   "residents": 60992,
+   "county_share": 0.0278,
+   "isolation_residence": 0.1177,
+   "isolation_distance": 0.04,
+   "isolation_activity_space": 0.0796,
+   "isolation_away_from_home": 0.0586,
+   "times_county_share_residence": 4.24,
+   "times_county_share_activity": 2.87
+  },
+  "Mexico": {
+   "residents": 56512,
+   "county_share": 0.0257,
+   "isolation_residence": 0.067,
+   "isolation_distance": 0.0309,
+   "isolation_activity_space": 0.0501,
+   "isolation_away_from_home": 0.037,
+   "times_county_share_residence": 2.6,
+   "times_county_share_activity": 1.95
+  },
+  "China (excl. Hong Kong and Taiwan)": {
+   "residents": 55602,
+   "county_share": 0.0253,
+   "isolation_residence": 0.0684,
+   "isolation_distance": 0.0306,
+   "isolation_activity_space": 0.0484,
+   "isolation_away_from_home": 0.037,
+   "times_county_share_residence": 2.7,
+   "times_county_share_activity": 1.91
+  },
+  "Vietnam": {
+   "residents": 34309,
+   "county_share": 0.0156,
+   "isolation_residence": 0.0507,
+   "isolation_distance": 0.0212,
+   "isolation_activity_space": 0.0345,
+   "isolation_away_from_home": 0.0229,
+   "times_county_share_residence": 3.24,
+   "times_county_share_activity": 2.21
+  },
+  "Philippines": {
+   "residents": 31980,
+   "county_share": 0.0146,
+   "isolation_residence": 0.0354,
+   "isolation_distance": 0.0175,
+   "isolation_activity_space": 0.0262,
+   "isolation_away_from_home": 0.0191,
+   "times_county_share_residence": 2.43,
+   "times_county_share_activity": 1.8
+  },
+  "Korea": {
+   "residents": 21345,
+   "county_share": 0.0097,
+   "isolation_residence": 0.0255,
+   "isolation_distance": 0.0107,
+   "isolation_activity_space": 0.0178,
+   "isolation_away_from_home": 0.013,
+   "times_county_share_residence": 2.62,
+   "times_county_share_activity": 1.83
+  },
+  "Canada": {
+   "residents": 19107,
+   "county_share": 0.0087,
+   "isolation_residence": 0.0144,
+   "isolation_distance": 0.0095,
+   "isolation_activity_space": 0.0118,
+   "isolation_away_from_home": 0.0097,
+   "times_county_share_residence": 1.66,
+   "times_county_share_activity": 1.36
+  },
+  "Ethiopia": {
+   "residents": 14182,
+   "county_share": 0.0065,
+   "isolation_residence": 0.0449,
+   "isolation_distance": 0.0089,
+   "isolation_activity_space": 0.0267,
+   "isolation_away_from_home": 0.0142,
+   "times_county_share_residence": 6.95,
+   "times_county_share_activity": 4.14
+  },
+  "Ukraine": {
+   "residents": 12595,
+   "county_share": 0.0057,
+   "isolation_residence": 0.0251,
+   "isolation_distance": 0.0083,
+   "isolation_activity_space": 0.0164,
+   "isolation_away_from_home": 0.0086,
+   "times_county_share_residence": 4.38,
+   "times_county_share_activity": 2.85
+  },
+  "Taiwan": {
+   "residents": 11134,
+   "county_share": 0.0051,
+   "isolation_residence": 0.0149,
+   "isolation_distance": 0.006,
+   "isolation_activity_space": 0.0104,
+   "isolation_away_from_home": 0.0072,
+   "times_county_share_residence": 2.93,
+   "times_county_share_activity": 2.05
+  },
+  "United Kingdom (inc. Crown Dependencies)": {
+   "residents": 10576,
+   "county_share": 0.0048,
+   "isolation_residence": 0.0114,
+   "isolation_distance": 0.0053,
+   "isolation_activity_space": 0.0081,
+   "isolation_away_from_home": 0.0055,
+   "times_county_share_residence": 2.36,
+   "times_county_share_activity": 1.68
+  },
+  "Japan": {
+   "residents": 10022,
+   "county_share": 0.0046,
+   "isolation_residence": 0.012,
+   "isolation_distance": 0.0051,
+   "isolation_activity_space": 0.0083,
+   "isolation_away_from_home": 0.0062,
+   "times_county_share_residence": 2.64,
+   "times_county_share_activity": 1.81
+  },
+  "Russia": {
+   "residents": 8578,
+   "county_share": 0.0039,
+   "isolation_residence": 0.0118,
+   "isolation_distance": 0.0042,
+   "isolation_activity_space": 0.0074,
+   "isolation_away_from_home": 0.0046,
+   "times_county_share_residence": 3.03,
+   "times_county_share_activity": 1.9
+  },
+  "Hong Kong": {
+   "residents": 7235,
+   "county_share": 0.0033,
+   "isolation_residence": 0.0122,
+   "isolation_distance": 0.0038,
+   "isolation_activity_space": 0.0075,
+   "isolation_away_from_home": 0.0043,
+   "times_county_share_residence": 3.69,
+   "times_county_share_activity": 2.26
+  },
+  "Somalia": {
+   "residents": 7115,
+   "county_share": 0.0032,
+   "isolation_residence": 0.0458,
+   "isolation_distance": 0.0066,
+   "isolation_activity_space": 0.0248,
+   "isolation_away_from_home": 0.0094,
+   "times_county_share_residence": 14.13,
+   "times_county_share_activity": 7.65
+  }
+ },
+ "neighborhood_patterns_comparison": {
+  "corr_pair_shares_away_from_home": 0.678,
+  "corr_pair_shares_log": 0.652,
+  "corr_tract_away_exposure": 0.928
+ },
+ "time_away_by_destination_type": {
+  "time_away_from_home": {
+   "enclave": {
+    "enclave": 0.4031,
+    "mixed": 0.4726,
+    "native": 0.1243
+   },
+   "mixed": {
+    "enclave": 0.2902,
+    "mixed": 0.5368,
+    "native": 0.173
+   },
+   "native": {
+    "enclave": 0.1968,
+    "mixed": 0.4685,
+    "native": 0.3347
+   }
+  },
+  "distance_only": {
+   "enclave": {
+    "enclave": 0.3331,
+    "mixed": 0.4833,
+    "native": 0.1837
+   },
+   "mixed": {
+    "enclave": 0.2712,
+    "mixed": 0.5137,
+    "native": 0.2151
+   },
+   "native": {
+    "enclave": 0.2375,
+    "mixed": 0.484,
+    "native": 0.2785
+   }
+  }
+ },
+ "corr_tract_measures": {
+  "res": {
+   "res": 1.0,
+   "dist": 0.628,
+   "act": 0.953,
+   "away": 0.702
+  },
+  "dist": {
+   "res": 0.628,
+   "dist": 1.0,
+   "act": 0.727,
+   "away": 0.833
+  },
+  "act": {
+   "res": 0.953,
+   "dist": 0.727,
+   "act": 1.0,
+   "away": 0.853
+  },
+  "away": {
+   "res": 0.702,
+   "dist": 0.833,
+   "act": 0.853,
+   "away": 1.0
+  }
+ }
+}

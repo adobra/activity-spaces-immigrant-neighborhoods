@@ -1,0 +1,5 @@
+Run finished: 2026-12-11 17:48
+R version 4.6.1 (2026-06-24); amen 1.4.5; coda 0.19.4.1
+fits summarized: m7, m8, m9, m10, m5s2, m5s3, m5s4, m6s2, m6s3, m6s4, m5rrl, m6rrl, m5s1, m6s1
+minutes: m7 24.4; m8 25.8; m9 27.6; m10 33.0; m5s2 22.7; m5s3 22.6; m5s4 22.3; m6s2 31.3; m6s3 31.4; m6s4 31.4; m5rrl 25.4; m6rrl 35.4; m5s1 31.3; m6s1 45.9
+largest R-hat: model 5 1.001; model 6 1.002
