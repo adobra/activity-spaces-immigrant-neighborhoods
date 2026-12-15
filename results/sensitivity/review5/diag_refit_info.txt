@@ -1,0 +1,75 @@
+Summary: 2026-12-14 02:37
+R version 4.6.1 (2026-06-24); amen 1.4.5; coda 0.19.4.1
+
+Posterior means over samples 101-1000. diagonal: unchanged = amen's tobit update, as in the paper (the diagonal
+of Z stays at its starting values, mean 11.00); redrawn = drawn at every iteration (diag_Z: its mean).
+         run  diagonal psi_EN psi_MN psi_EM    E2N    N2E   dist   race   va
+  paper_full unchanged  0.646  0.396 -0.078 -0.169 -0.272 -2.085     NA 2.46
+   paper_typ unchanged  0.152 -0.093 -0.077  0.235  0.120 -2.086     NA 1.17
+  paper_race unchanged  0.223  0.257 -0.195  0.123  0.022 -2.062 -0.132 2.54
+ paper_types unchanged  2.161  0.933  0.451 -0.328  0.187     NA     NA 1.77
+     full_d1   redrawn  0.530  0.280 -0.079 -0.053 -0.164 -2.082     NA 1.18
+     full_d2   redrawn  0.530  0.278 -0.078 -0.051 -0.162 -2.082     NA 1.18
+      typ_d1   redrawn  0.527  0.279 -0.078 -0.051 -0.163 -2.082     NA 1.18
+      typ_d2   redrawn  0.527  0.281 -0.079 -0.052 -0.163 -2.082     NA 1.18
+     race_d1   redrawn  0.040  0.113 -0.215  0.287  0.180 -2.056 -0.154 1.19
+    types_d1   redrawn  2.024  0.795  0.452 -0.190  0.324     NA     NA 0.98
+   vb     ve abar_N bbar_N diag_Z
+ 6.33  7.902  -1.95  -3.24     NA
+ 2.10  8.064   0.00   0.00     NA
+ 6.55  7.891  -1.99  -3.32     NA
+ 8.93 12.087  -1.53  -3.65     NA
+ 2.11  7.882   0.00   0.00   3.08
+ 2.11  7.882   0.00   0.00   3.09
+ 2.10  7.883   0.00   0.00   2.81
+ 2.10  7.882   0.00  -0.01   2.81
+ 2.13  7.870   0.01   0.00   2.91
+ 4.46 12.089   0.00   0.01   2.46
+
+Log odds ratios: posterior means and 95% intervals
+         run  diagonal             psi_EN              psi_MN
+  paper_full unchanged  0.65 [0.53, 0.77]   0.40 [0.30, 0.49]
+   paper_typ unchanged  0.15 [0.02, 0.28] -0.09 [-0.19, 0.00]
+  paper_race unchanged  0.22 [0.08, 0.37]   0.26 [0.16, 0.35]
+ paper_types unchanged  2.16 [1.98, 2.32]   0.93 [0.80, 1.07]
+     full_d1   redrawn  0.53 [0.40, 0.66]   0.28 [0.18, 0.38]
+     full_d2   redrawn  0.53 [0.41, 0.65]   0.28 [0.18, 0.37]
+      typ_d1   redrawn  0.53 [0.41, 0.65]   0.28 [0.18, 0.37]
+      typ_d2   redrawn  0.53 [0.41, 0.65]   0.28 [0.18, 0.38]
+     race_d1   redrawn 0.04 [-0.11, 0.20]   0.11 [0.01, 0.21]
+    types_d1   redrawn  2.02 [1.86, 2.20]   0.80 [0.67, 0.92]
+               psi_EM
+  -0.08 [-0.17, 0.01]
+  -0.08 [-0.17, 0.01]
+ -0.20 [-0.29, -0.11]
+    0.45 [0.32, 0.59]
+  -0.08 [-0.17, 0.01]
+  -0.08 [-0.16, 0.01]
+  -0.08 [-0.17, 0.01]
+  -0.08 [-0.17, 0.01]
+ -0.21 [-0.31, -0.12]
+    0.45 [0.33, 0.58]
+
+Fixed-effects tobit (pairs of two different tracts only): adjusted psi_EN 0.53, psi_MN 0.28, psi_EM -0.08;
+race-adjusted psi_EN 0.03, psi_MN 0.11, psi_EM -0.22.
+
+R-hat of psi_EN, redrawn_full (2 chains): 1.000
+R-hat of psi_MN, redrawn_full (2 chains): 1.000
+R-hat of psi_EM, redrawn_full (2 chains): 1.000
+R-hat of va, redrawn_full (2 chains): 1.001
+R-hat of vb, redrawn_full (2 chains): 1.001
+R-hat of psi_EN, redrawn_typ (2 chains): 1.001
+R-hat of psi_MN, redrawn_typ (2 chains): 1.000
+R-hat of psi_EM, redrawn_typ (2 chains): 1.000
+R-hat of va, redrawn_typ (2 chains): 1.000
+R-hat of vb, redrawn_typ (2 chains): 1.000
+R-hat of psi_EN, redrawn_both (4 chains): 1.000
+R-hat of psi_MN, redrawn_both (4 chains): 1.000
+R-hat of psi_EM, redrawn_both (4 chains): 1.000
+R-hat of va, redrawn_both (4 chains): 1.000
+R-hat of vb, redrawn_both (4 chains): 1.000
+R-hat of psi_EN, unchanged_both (2 chains): 9.555
+R-hat of psi_MN, unchanged_both (2 chains): 12.423
+R-hat of psi_EM, unchanged_both (2 chains): 1.000
+R-hat of va, unchanged_both (2 chains): 9.425
+R-hat of vb, unchanged_both (2 chains): 11.821

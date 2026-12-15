@@ -1,9 +1,12 @@
-"""fig_ping_times_rev11.py - S2 Appendix, Fig B: pings by local time of day and day of the week.
+"""fig_ping_times_rev40.py - S2 Appendix, Fig B: pings by local time of day and day of the week.
+Revision 40 (review 7): panel A leaves out the same holidays as the periods of the day and week (Thanksgiving and the
+day after, December 24, 25, and 31, January 1, and Martin Luther King Jr. Day), and the days are told apart by gray
+levels and line styles rather than the blue and orange of the tract types.
 
-Run:  python3 fig_ping_times_rev11.py PINGS_BY_LOCAL_TIME_CSV OUT_DIR
+Run:  python3 fig_ping_times_rev40.py PINGS_BY_LOCAL_TIME_CSV OUT_DIR
   PINGS_BY_LOCAL_TIME_CSV  from ping_times.py combine (local date, weekday, 10-minute interval, pings)
 Days used: complete local days only (the first and last dates of the data are partial), without the day daylight
-saving time ended (2018-11-04, 25 hours long) and without Thanksgiving, Christmas Day and New Year's Day.
+saving time ended (2018-11-04, 25 hours long) and without the holidays listed above.
 Writes OUT_DIR/fig_ping_times.pdf and .png. Needs numpy, pandas and matplotlib.
 """
 import sys, os
@@ -21,7 +24,8 @@ plosfig.style()
 plt.rcParams.update({'font.size': 8, 'font.size': 8, 'axes.edgecolor': AXIS, 'axes.labelcolor': INK2,
                      'xtick.color': INK2, 'ytick.color': INK2, 'axes.titlecolor': INK, 'axes.titlesize': 8.5,
                      'axes.titlelocation': 'left', 'legend.frameon': False})
-DROP = {'2018-10-31', '2018-11-04', '2018-11-22', '2018-12-25', '2019-01-01', '2019-01-30'}
+DROP = {'2018-10-31', '2018-11-04', '2018-11-22', '2018-11-23', '2018-12-24', '2018-12-25', '2018-12-31',
+        '2019-01-01', '2019-01-21', '2019-01-30'}
 WEEKDAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday']
 
 
@@ -37,10 +41,10 @@ def main(path, out):
     ax = fig.add_axes([0.075, 0.16, 0.58, 0.72])
     for d in WEEKDAYS:
         ax.plot(x, mean([d]), color=AXIS, lw=0.7, zorder=1)
-    series = [('Monday to Friday', mean(WEEKDAYS), BLUE), ('Saturday', mean(['Saturday']), ORANGE),
-              ('Sunday', mean(['Sunday']), AQUA)]
-    for lab, y, c in series:
-        ax.plot(x, y, color=c, lw=1.8, zorder=3, label=lab, solid_capstyle='round')
+    series = [('Monday to Friday', mean(WEEKDAYS), INK, '-'), ('Saturday', mean(['Saturday']), '#8a8a8a', '-'),
+              ('Sunday', mean(['Sunday']), INK, (0, (3, 1.5)))]
+    for lab, y, c, ls in series:
+        ax.plot(x, y, color=c, lw=1.6, ls=ls, zorder=3, label=lab, solid_capstyle='round')
     ax.set_xlim(0, 24); ax.set_xticks(range(0, 25, 3))
     ax.set_xticklabels(['0', '3', '6', '9', '12', '15', '18', '21', '24'])
     ax.set_xlabel('Hour of the day (Pacific time)')
@@ -63,8 +67,9 @@ def main(path, out):
     full = daily[~daily.local_date.isin({'2018-10-31', '2019-01-30'})]
     we = full.weekday.isin(['Saturday', 'Sunday'])
     bx.plot(full.date, full.pings / 1e6, color=AXIS, lw=0.8, zorder=1)
-    bx.plot(full.date[~we], full.pings[~we] / 1e6, 'o', ms=2.6, color=BLUE, zorder=2, label='Monday to Friday')
-    bx.plot(full.date[we], full.pings[we] / 1e6, 'o', ms=2.6, color=ORANGE, zorder=2, label='Saturday or Sunday')
+    bx.plot(full.date[~we], full.pings[~we] / 1e6, 'o', ms=2.6, color=INK, zorder=2, label='Monday to Friday')
+    bx.plot(full.date[we], full.pings[we] / 1e6, 'o', ms=2.8, mfc='white', mec=INK, mew=0.7, zorder=2,
+            label='Saturday or Sunday')
     bx.set_ylim(0, None)
     bx.set_ylabel('Pings per day (millions)')
     ticks = pd.to_datetime(['2018-11-01', '2018-12-01', '2019-01-01'])
@@ -81,7 +86,7 @@ def main(path, out):
     plt.close(fig)
 
     # numbers for the text
-    wk, sa, su = (s[1] for s in series)
+    wk, sa, su = (s_[1] for s_ in series)
     hr = lambda y: '%02d:%02d' % divmod(int(np.argmax(y)) * 10, 60)
     am, pm = slice(0, 72), slice(72, 144)
     print('days used per weekday:', dict(ndays))

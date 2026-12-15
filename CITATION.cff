@@ -24,6 +24,7 @@ abstract: >-
   Washington, estimated from the mobile phone locations of 75,314 residents
   (SafeGraph, November 2018 to January 2019), with tract-level exposure measures,
   covariates, aggregate results, and the Python and R code of the analysis.
+  Version 1.1.0 accompanies the revised manuscript.
 keywords:
   - activity space
   - segregation
@@ -32,7 +33,10 @@ keywords:
   - network regression
   - gravity model
   - King County
-version: "1.0.0"
-doi: 10.5281/zenodo.25114816
-date-released: 2026-12-11
+version: "1.1.0"
+date-released: 2026-12-14
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25114816
+    description: "DOI of version 1.0.0. The Zenodo record lists the DOI of each later version."
 repository-code: "https://github.com/adobra/activity-spaces-immigrant-neighborhoods"

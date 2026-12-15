@@ -1,0 +1,7 @@
+Road distances written 2026-12-14 12:02
+R version 4.6.1 (2026-06-24); sf 1.1.4; dodgr 0.5.0
+pairs with the distance of the reverse direction (one-way streets): 0
+road segments 213908, graph edges 2377062
+island tracts 2, ferry crossing 5.22 km
+road distance / distance between centers of population: median 1.29, 10th percentile 1.13, 90th 1.58
+pairs crossing Lake Washington: median ratio 1.34

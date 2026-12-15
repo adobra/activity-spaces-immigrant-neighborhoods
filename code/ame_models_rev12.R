@@ -11,13 +11,18 @@
 #
 # Run from a terminal (each fit takes from several minutes to about an hour; several can run at once in separate
 # terminals):
-#   cd <project folder>        # or set PROJECT_DIR and SAFEGRAPH_DIR (see the README)
+#   cd <repository folder>        # with PROJECT_DIR and SAFEGRAPH_DIR set (see the README)
 #   Rscript code/ame_models_rev12.R m7 m8 m9 m10
 #   Rscript code/ame_models_rev12.R m6s2 m6s3 m6s4
 #   Rscript code/ame_models_rev12.R m5s2 m5s3 m5s4
 #   Rscript code/ame_models_rev12.R m5rrl m6rrl
 #   Rscript code/ame_models_rev12.R summary
 # The summary step reads every fit that exists and writes the summaries; it can be run at any time.
+# With AME_DIAG=1 in the environment, as in
+#   AME_DIAG=1 Rscript code/ame_models_rev12.R ...
+# the fits redraw the diagonal of the latent matrix at every iteration (see the change to amen::ame below), and the
+# fits and outputs go to diag/ under the private folder and under Analysis, so the earlier ones are kept.
+# code/run_diag_refits.sh runs every such fit.
 # It needs the amen and coda packages:  install.packages(c("amen", "coda"))
 #
 # Inputs (the same as ame_models.R)
@@ -67,8 +72,13 @@ for (p in c("amen", "coda")) {
 }
 P <- path.expand(CONFIG$project)
 Q <- path.expand(CONFIG$private)
-OUT <- file.path(P, "Analysis", "ame", "rev12")
-FITS <- file.path(Q, "rev12")
+# With AME_DIAG=1 the diagonal of Z is redrawn at every iteration (see the change to amen::ame below), and the fits
+# and outputs go to diag/ under the private folder and under Analysis. The row-rank likelihood redraws the diagonal
+# already, so its two fits are not repeated: the earlier ones are read.
+DIAG <- Sys.getenv("AME_DIAG") == "1"
+QR <- if (DIAG) file.path(dirname(Q), "diag", "ame") else Q
+OUT <- if (DIAG) file.path(P, "Analysis", "diag", "ame", "rev12") else file.path(P, "Analysis", "ame", "rev12")
+FITS <- file.path(QR, "rev12")
 for (d in c(OUT, FITS)) dir.create(d, recursive = TRUE, showWarnings = FALSE)
 if (grepl("dropbox", tolower(FITS))) stop("The fits must stay outside Dropbox.", call. = FALSE)
 say <- function(...) message(sprintf(...))
@@ -86,6 +96,13 @@ patch_line <- function(src, pattern, before = "", after = "") {
 src <- patch_line(src, "^\\s*APS\\s*<-\\s*BPS\\s*<-", after = "; ADRAWS <- NULL; BDRAWS <- NULL")
 src <- patch_line(src, "^\\s*APS\\s*<-\\s*APS\\s*\\+\\s*a\\s*$", after = "; ADRAWS <- rbind(ADRAWS, a); BDRAWS <- rbind(BDRAWS, b)")
 src <- patch_line(src, "^\\s*class\\(fit\\)\\s*<-", before = "fit$ADRAWS <- ADRAWS; fit$BDRAWS <- BDRAWS; ")
+# With AME_DIAG=1 only: the tobit sampler treats the diagonal of Z as missing data. A tract paired with itself has no
+# outcome, and amen's tobit update (rZ_tob_fc) never changes the diagonal of Z, which keeps its starting value (the mean
+# outcome plus the row and column means of the tract) for the whole run and acts as fixed data. After every tobit update
+# the diagonal is drawn from its model distribution, normal with mean diag(EZ) and variance s2 (1 + rho), as amen does for
+# its normal family (code/review5/review5_diag_refit.R tests this change).
+if (DIAG) src <- patch_line(src, "^\\s*Z\\s*<-\\s*rZ_tob_fc\\(",
+                            after = "; diag(Z) <- rnorm(nrow(Z), diag(EZ), sqrt(s2 * (1 + rho)))")
 AME <- eval(parse(text = src), envir = asNamespace("amen"))
 
 # ---- data (as in ame_models.R) ----------------------------------------------------------------------------------------
@@ -146,7 +163,8 @@ outcome <- function(family) {
 }
 
 # ---- fit -------------------------------------------------------------------------------------------------------------
-fit_file <- function(run) file.path(FITS, paste0(run, ".rds"))
+fit_file <- function(run) file.path(if (DIAG && identical(RUNS[[run]]$family, "rrl")) file.path(Q, "rev12") else FITS,
+                                    paste0(run, ".rds"))
 for (run in setdiff(args, "summary")) {
   r <- RUNS[[run]]; s <- SPECS[[r$spec]]
   if (file.exists(fit_file(run))) { say("%s: already fitted, skipped (delete %s to refit)", run, fit_file(run)); next }
@@ -191,7 +209,7 @@ draws_of <- function(fit) {
   }
   out
 }
-first_chain <- function(k) file.path(Q, "fits", sprintf("model%d_tob.rds", k))
+first_chain <- function(k) file.path(QR, "fits", sprintf("model%d_tob.rds", k))
 fits <- list()
 for (run in names(RUNS)) if (file.exists(fit_file(run))) fits[[run]] <- readRDS(fit_file(run))
 for (k in 5:6) if (file.exists(first_chain(k))) fits[[sprintf("m%ds1", k)]] <- readRDS(first_chain(k))
@@ -232,6 +250,7 @@ if (length(gr)) write.csv(do.call(rbind, gr), file.path(OUT, "gelman_rubin_rev12
 info <- c(sprintf("Run finished: %s", format(Sys.time(), "%Y-%m-%d %H:%M")),
           sprintf("%s; amen %s; coda %s", R.version.string, as.character(utils::packageVersion("amen")),
                   as.character(utils::packageVersion("coda"))),
+          sprintf("diagonal of Z redrawn at every iteration (AME_DIAG=1): %s", DIAG),
           sprintf("fits summarized: %s", paste(names(fits), collapse = ", ")),
           sprintf("minutes: %s", paste(sapply(names(fits), function(r) {
             m <- fits[[r]]$settings$minutes; sprintf("%s %s", r, if (is.null(m)) "NA" else sprintf("%.1f", m)) }),

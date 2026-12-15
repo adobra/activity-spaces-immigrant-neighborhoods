@@ -1,0 +1,1379 @@
+run,parameter,hypothesis,n,n_h1,bayes_factor,evidence
+dif_6,cyclic,cyclic > 0,900,441,0.9607843137254902,None (B < 1)
+dif_6,cyclic,cyclic < 0,900,459,1.0408163265306123,Not worth more than a bare mention
+dif_6,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+dif_6,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+dif_6,delta_E2M,delta_E2M > 0,900,891,99.0,Strong
+dif_6,delta_E2M,delta_E2M < 0,900,9,0.010101010101010102,None (B < 1)
+dif_6,delta_E2N,delta_E2N > 0,900,666,2.8461538461538463,Not worth more than a bare mention
+dif_6,delta_E2N,delta_E2N < 0,900,234,0.35135135135135137,None (B < 1)
+dif_6,delta_M2E,delta_M2E > 0,900,887,68.23076923076923,Strong
+dif_6,delta_M2E,delta_M2E < 0,900,13,0.014656144306651634,None (B < 1)
+dif_6,delta_M2M,delta_M2M > 0,900,3,0.0033444816053511705,None (B < 1)
+dif_6,delta_M2M,delta_M2M < 0,900,897,299.0,Decisive
+dif_6,delta_M2N,delta_M2N > 0,900,4,0.004464285714285714,None (B < 1)
+dif_6,delta_M2N,delta_M2N < 0,900,896,224.0,Decisive
+dif_6,delta_N2E,delta_N2E > 0,900,154,0.2064343163538874,None (B < 1)
+dif_6,delta_N2E,delta_N2E < 0,900,746,4.8441558441558445,Substantial
+dif_6,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+dif_6,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+dif_6,n2e_minus_e2n,n2e_minus_e2n > 0,900,80,0.0975609756097561,None (B < 1)
+dif_6,n2e_minus_e2n,n2e_minus_e2n < 0,900,820,10.25,Strong
+dif_6,psi_EM,psi_EM > 0,900,53,0.06257378984651712,None (B < 1)
+dif_6,psi_EM,psi_EM < 0,900,847,15.981132075471699,Strong
+dif_6,psi_EN,psi_EN > 0,900,900,inf,Decisive
+dif_6,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+dif_6,psi_MN,psi_MN > 0,900,900,inf,Decisive
+dif_6,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+dif_r,cyclic,cyclic > 0,900,446,0.9823788546255506,None (B < 1)
+dif_r,cyclic,cyclic < 0,900,454,1.0179372197309418,Not worth more than a bare mention
+dif_r,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+dif_r,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+dif_r,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+dif_r,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+dif_r,delta_E2N,delta_E2N > 0,900,899,899.0,Decisive
+dif_r,delta_E2N,delta_E2N < 0,900,1,0.0011123470522803114,None (B < 1)
+dif_r,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+dif_r,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+dif_r,delta_M2M,delta_M2M > 0,900,7,0.007838745800671893,None (B < 1)
+dif_r,delta_M2M,delta_M2M < 0,900,893,127.57142857142857,Decisive
+dif_r,delta_M2N,delta_M2N > 0,900,35,0.04046242774566474,None (B < 1)
+dif_r,delta_M2N,delta_M2N < 0,900,865,24.714285714285715,Strong
+dif_r,delta_N2E,delta_N2E > 0,900,722,4.056179775280899,Substantial
+dif_r,delta_N2E,delta_N2E < 0,900,178,0.24653739612188366,None (B < 1)
+dif_r,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+dif_r,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+dif_r,n2e_minus_e2n,n2e_minus_e2n > 0,900,90,0.1111111111111111,None (B < 1)
+dif_r,n2e_minus_e2n,n2e_minus_e2n < 0,900,810,9.0,Substantial
+dif_r,psi_EM,psi_EM > 0,900,2,0.0022271714922048997,None (B < 1)
+dif_r,psi_EM,psi_EM < 0,900,898,449.0,Decisive
+dif_r,psi_EN,psi_EN > 0,900,899,899.0,Decisive
+dif_r,psi_EN,psi_EN < 0,900,1,0.0011123470522803114,None (B < 1)
+dif_r,psi_MN,psi_MN > 0,900,894,149.0,Decisive
+dif_r,psi_MN,psi_MN < 0,900,6,0.006711409395973154,None (B < 1)
+f4_6,cyclic,cyclic > 0,900,143,0.18890356671070013,None (B < 1)
+f4_6,cyclic,cyclic < 0,900,757,5.293706293706293,Substantial
+f4_6,delta_E2E,delta_E2E > 0,900,39,0.04529616724738676,None (B < 1)
+f4_6,delta_E2E,delta_E2E < 0,900,861,22.076923076923077,Strong
+f4_6,delta_E2M,delta_E2M > 0,900,0,0.0,None (B < 1)
+f4_6,delta_E2M,delta_E2M < 0,900,900,inf,Decisive
+f4_6,delta_E2N,delta_E2N > 0,900,0,0.0,None (B < 1)
+f4_6,delta_E2N,delta_E2N < 0,900,900,inf,Decisive
+f4_6,delta_M2E,delta_M2E > 0,900,0,0.0,None (B < 1)
+f4_6,delta_M2E,delta_M2E < 0,900,900,inf,Decisive
+f4_6,delta_M2M,delta_M2M > 0,900,0,0.0,None (B < 1)
+f4_6,delta_M2M,delta_M2M < 0,900,900,inf,Decisive
+f4_6,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+f4_6,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+f4_6,delta_N2E,delta_N2E > 0,900,0,0.0,None (B < 1)
+f4_6,delta_N2E,delta_N2E < 0,900,900,inf,Decisive
+f4_6,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+f4_6,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+f4_6,n2e_minus_e2n,n2e_minus_e2n > 0,900,3,0.0033444816053511705,None (B < 1)
+f4_6,n2e_minus_e2n,n2e_minus_e2n < 0,900,897,299.0,Decisive
+f4_6,psi_EM,psi_EM > 0,900,536,1.4725274725274726,Not worth more than a bare mention
+f4_6,psi_EM,psi_EM < 0,900,364,0.6791044776119403,None (B < 1)
+f4_6,psi_EN,psi_EN > 0,900,900,inf,Decisive
+f4_6,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+f4_6,psi_MN,psi_MN > 0,900,900,inf,Decisive
+f4_6,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+f4_r,cyclic,cyclic > 0,900,105,0.1320754716981132,None (B < 1)
+f4_r,cyclic,cyclic < 0,900,795,7.571428571428571,Substantial
+f4_r,delta_E2E,delta_E2E > 0,900,749,4.960264900662252,Substantial
+f4_r,delta_E2E,delta_E2E < 0,900,151,0.20160213618157544,None (B < 1)
+f4_r,delta_E2M,delta_E2M > 0,900,113,0.14358322744599747,None (B < 1)
+f4_r,delta_E2M,delta_E2M < 0,900,787,6.964601769911504,Substantial
+f4_r,delta_E2N,delta_E2N > 0,900,711,3.761904761904762,Substantial
+f4_r,delta_E2N,delta_E2N < 0,900,189,0.26582278481012656,None (B < 1)
+f4_r,delta_M2E,delta_M2E > 0,900,283,0.4586709886547812,None (B < 1)
+f4_r,delta_M2E,delta_M2E < 0,900,617,2.1802120141342756,Not worth more than a bare mention
+f4_r,delta_M2M,delta_M2M > 0,900,0,0.0,None (B < 1)
+f4_r,delta_M2M,delta_M2M < 0,900,900,inf,Decisive
+f4_r,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+f4_r,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+f4_r,delta_N2E,delta_N2E > 0,900,18,0.02040816326530612,None (B < 1)
+f4_r,delta_N2E,delta_N2E < 0,900,882,49.0,Strong
+f4_r,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+f4_r,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+f4_r,n2e_minus_e2n,n2e_minus_e2n > 0,900,2,0.0022271714922048997,None (B < 1)
+f4_r,n2e_minus_e2n,n2e_minus_e2n < 0,900,898,449.0,Decisive
+f4_r,psi_EM,psi_EM > 0,900,7,0.007838745800671893,None (B < 1)
+f4_r,psi_EM,psi_EM < 0,900,893,127.57142857142857,Decisive
+f4_r,psi_EN,psi_EN > 0,900,880,44.0,Strong
+f4_r,psi_EN,psi_EN < 0,900,20,0.022727272727272728,None (B < 1)
+f4_r,psi_MN,psi_MN > 0,900,895,179.0,Decisive
+f4_r,psi_MN,psi_MN < 0,900,5,0.00558659217877095,None (B < 1)
+f5_6,cyclic,cyclic > 0,900,224,0.33136094674556216,None (B < 1)
+f5_6,cyclic,cyclic < 0,900,676,3.017857142857143,Not worth more than a bare mention
+f5_6,delta_E2E,delta_E2E > 0,900,847,15.981132075471699,Strong
+f5_6,delta_E2E,delta_E2E < 0,900,53,0.06257378984651712,None (B < 1)
+f5_6,delta_E2M,delta_E2M > 0,900,52,0.06132075471698113,None (B < 1)
+f5_6,delta_E2M,delta_E2M < 0,900,848,16.307692307692307,Strong
+f5_6,delta_E2N,delta_E2N > 0,900,0,0.0,None (B < 1)
+f5_6,delta_E2N,delta_E2N < 0,900,900,inf,Decisive
+f5_6,delta_M2E,delta_M2E > 0,900,193,0.272984441301273,None (B < 1)
+f5_6,delta_M2E,delta_M2E < 0,900,707,3.6632124352331608,Substantial
+f5_6,delta_M2M,delta_M2M > 0,900,0,0.0,None (B < 1)
+f5_6,delta_M2M,delta_M2M < 0,900,900,inf,Decisive
+f5_6,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+f5_6,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+f5_6,delta_N2E,delta_N2E > 0,900,0,0.0,None (B < 1)
+f5_6,delta_N2E,delta_N2E < 0,900,900,inf,Decisive
+f5_6,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+f5_6,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+f5_6,n2e_minus_e2n,n2e_minus_e2n > 0,900,10,0.011235955056179775,None (B < 1)
+f5_6,n2e_minus_e2n,n2e_minus_e2n < 0,900,890,89.0,Strong
+f5_6,psi_EM,psi_EM > 0,900,221,0.32547864506627394,None (B < 1)
+f5_6,psi_EM,psi_EM < 0,900,679,3.072398190045249,Not worth more than a bare mention
+f5_6,psi_EN,psi_EN > 0,900,900,inf,Decisive
+f5_6,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+f5_6,psi_MN,psi_MN > 0,900,900,inf,Decisive
+f5_6,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+f5_r,cyclic,cyclic > 0,900,233,0.3493253373313343,None (B < 1)
+f5_r,cyclic,cyclic < 0,900,667,2.8626609442060085,Not worth more than a bare mention
+f5_r,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+f5_r,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+f5_r,delta_E2M,delta_E2M > 0,900,899,899.0,Decisive
+f5_r,delta_E2M,delta_E2M < 0,900,1,0.0011123470522803114,None (B < 1)
+f5_r,delta_E2N,delta_E2N > 0,900,900,inf,Decisive
+f5_r,delta_E2N,delta_E2N < 0,900,0,0.0,None (B < 1)
+f5_r,delta_M2E,delta_M2E > 0,900,898,449.0,Decisive
+f5_r,delta_M2E,delta_M2E < 0,900,2,0.0022271714922048997,None (B < 1)
+f5_r,delta_M2M,delta_M2M > 0,900,2,0.0022271714922048997,None (B < 1)
+f5_r,delta_M2M,delta_M2M < 0,900,898,449.0,Decisive
+f5_r,delta_M2N,delta_M2N > 0,900,73,0.08827085852478839,None (B < 1)
+f5_r,delta_M2N,delta_M2N < 0,900,827,11.32876712328767,Strong
+f5_r,delta_N2E,delta_N2E > 0,900,625,2.272727272727273,Not worth more than a bare mention
+f5_r,delta_N2E,delta_N2E < 0,900,275,0.44,None (B < 1)
+f5_r,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+f5_r,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+f5_r,n2e_minus_e2n,n2e_minus_e2n > 0,900,7,0.007838745800671893,None (B < 1)
+f5_r,n2e_minus_e2n,n2e_minus_e2n < 0,900,893,127.57142857142857,Decisive
+f5_r,psi_EM,psi_EM > 0,900,0,0.0,None (B < 1)
+f5_r,psi_EM,psi_EM < 0,900,900,inf,Decisive
+f5_r,psi_EN,psi_EN > 0,900,774,6.142857142857143,Substantial
+f5_r,psi_EN,psi_EN < 0,900,126,0.16279069767441862,None (B < 1)
+f5_r,psi_MN,psi_MN > 0,900,891,99.0,Strong
+f5_r,psi_MN,psi_MN < 0,900,9,0.010101010101010102,None (B < 1)
+f7_6,cyclic,cyclic > 0,900,659,2.7344398340248963,Not worth more than a bare mention
+f7_6,cyclic,cyclic < 0,900,241,0.36570561456752654,None (B < 1)
+f7_6,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+f7_6,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+f7_6,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+f7_6,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+f7_6,delta_E2N,delta_E2N > 0,900,817,9.843373493975903,Substantial
+f7_6,delta_E2N,delta_E2N < 0,900,83,0.10159118727050184,None (B < 1)
+f7_6,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+f7_6,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+f7_6,delta_M2M,delta_M2M > 0,900,273,0.4354066985645933,None (B < 1)
+f7_6,delta_M2M,delta_M2M < 0,900,627,2.2967032967032965,Not worth more than a bare mention
+f7_6,delta_M2N,delta_M2N > 0,900,14,0.01580135440180587,None (B < 1)
+f7_6,delta_M2N,delta_M2N < 0,900,886,63.285714285714285,Strong
+f7_6,delta_N2E,delta_N2E > 0,900,375,0.7142857142857143,None (B < 1)
+f7_6,delta_N2E,delta_N2E < 0,900,525,1.4,Not worth more than a bare mention
+f7_6,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+f7_6,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+f7_6,n2e_minus_e2n,n2e_minus_e2n > 0,900,145,0.19205298013245034,None (B < 1)
+f7_6,n2e_minus_e2n,n2e_minus_e2n < 0,900,755,5.206896551724138,Substantial
+f7_6,psi_EM,psi_EM > 0,900,14,0.01580135440180587,None (B < 1)
+f7_6,psi_EM,psi_EM < 0,900,886,63.285714285714285,Strong
+f7_6,psi_EN,psi_EN > 0,900,900,inf,Decisive
+f7_6,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+f7_6,psi_MN,psi_MN > 0,900,900,inf,Decisive
+f7_6,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+f7_r,cyclic,cyclic > 0,900,681,3.1095890410958904,Not worth more than a bare mention
+f7_r,cyclic,cyclic < 0,900,219,0.32158590308370044,None (B < 1)
+f7_r,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+f7_r,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+f7_r,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+f7_r,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+f7_r,delta_E2N,delta_E2N > 0,900,900,inf,Decisive
+f7_r,delta_E2N,delta_E2N < 0,900,0,0.0,None (B < 1)
+f7_r,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+f7_r,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+f7_r,delta_M2M,delta_M2M > 0,900,834,12.636363636363637,Strong
+f7_r,delta_M2M,delta_M2M < 0,900,66,0.07913669064748201,None (B < 1)
+f7_r,delta_M2N,delta_M2N > 0,900,775,6.2,Substantial
+f7_r,delta_M2N,delta_M2N < 0,900,125,0.16129032258064516,None (B < 1)
+f7_r,delta_N2E,delta_N2E > 0,900,900,inf,Decisive
+f7_r,delta_N2E,delta_N2E < 0,900,0,0.0,None (B < 1)
+f7_r,delta_N2M,delta_N2M > 0,900,136,0.17801047120418848,None (B < 1)
+f7_r,delta_N2M,delta_N2M < 0,900,764,5.617647058823529,Substantial
+f7_r,n2e_minus_e2n,n2e_minus_e2n > 0,900,174,0.2396694214876033,None (B < 1)
+f7_r,n2e_minus_e2n,n2e_minus_e2n < 0,900,726,4.172413793103448,Substantial
+f7_r,psi_EM,psi_EM > 0,900,0,0.0,None (B < 1)
+f7_r,psi_EM,psi_EM < 0,900,900,inf,Decisive
+f7_r,psi_EN,psi_EN > 0,900,369,0.6949152542372882,None (B < 1)
+f7_r,psi_EN,psi_EN < 0,900,531,1.4390243902439024,Not worth more than a bare mention
+f7_r,psi_MN,psi_MN > 0,900,872,31.142857142857142,Strong
+f7_r,psi_MN,psi_MN < 0,900,28,0.03211009174311927,None (B < 1)
+fo_6,cyclic,cyclic > 0,900,246,0.3761467889908257,None (B < 1)
+fo_6,cyclic,cyclic < 0,900,654,2.658536585365854,Not worth more than a bare mention
+fo_6,delta_E2E,delta_E2E > 0,900,0,0.0,None (B < 1)
+fo_6,delta_E2E,delta_E2E < 0,900,900,inf,Decisive
+fo_6,delta_E2M,delta_E2M > 0,900,0,0.0,None (B < 1)
+fo_6,delta_E2M,delta_E2M < 0,900,900,inf,Decisive
+fo_6,delta_E2N,delta_E2N > 0,900,0,0.0,None (B < 1)
+fo_6,delta_E2N,delta_E2N < 0,900,900,inf,Decisive
+fo_6,delta_M2E,delta_M2E > 0,900,0,0.0,None (B < 1)
+fo_6,delta_M2E,delta_M2E < 0,900,900,inf,Decisive
+fo_6,delta_M2M,delta_M2M > 0,900,0,0.0,None (B < 1)
+fo_6,delta_M2M,delta_M2M < 0,900,900,inf,Decisive
+fo_6,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+fo_6,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+fo_6,delta_N2E,delta_N2E > 0,900,0,0.0,None (B < 1)
+fo_6,delta_N2E,delta_N2E < 0,900,900,inf,Decisive
+fo_6,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+fo_6,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+fo_6,n2e_minus_e2n,n2e_minus_e2n > 0,900,8,0.008968609865470852,None (B < 1)
+fo_6,n2e_minus_e2n,n2e_minus_e2n < 0,900,892,111.5,Decisive
+fo_6,psi_EM,psi_EM > 0,900,263,0.41287284144427,None (B < 1)
+fo_6,psi_EM,psi_EM < 0,900,637,2.4220532319391634,Not worth more than a bare mention
+fo_6,psi_EN,psi_EN > 0,900,900,inf,Decisive
+fo_6,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+fo_6,psi_MN,psi_MN > 0,900,900,inf,Decisive
+fo_6,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+fo_r,cyclic,cyclic > 0,900,241,0.36570561456752654,None (B < 1)
+fo_r,cyclic,cyclic < 0,900,659,2.7344398340248963,Not worth more than a bare mention
+fo_r,delta_E2E,delta_E2E > 0,900,31,0.03567318757192175,None (B < 1)
+fo_r,delta_E2E,delta_E2E < 0,900,869,28.032258064516128,Strong
+fo_r,delta_E2M,delta_E2M > 0,900,0,0.0,None (B < 1)
+fo_r,delta_E2M,delta_E2M < 0,900,900,inf,Decisive
+fo_r,delta_E2N,delta_E2N > 0,900,183,0.25523012552301255,None (B < 1)
+fo_r,delta_E2N,delta_E2N < 0,900,717,3.918032786885246,Substantial
+fo_r,delta_M2E,delta_M2E > 0,900,18,0.02040816326530612,None (B < 1)
+fo_r,delta_M2E,delta_M2E < 0,900,882,49.0,Strong
+fo_r,delta_M2M,delta_M2M > 0,900,0,0.0,None (B < 1)
+fo_r,delta_M2M,delta_M2M < 0,900,900,inf,Decisive
+fo_r,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+fo_r,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+fo_r,delta_N2E,delta_N2E > 0,900,3,0.0033444816053511705,None (B < 1)
+fo_r,delta_N2E,delta_N2E < 0,900,897,299.0,Decisive
+fo_r,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+fo_r,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+fo_r,n2e_minus_e2n,n2e_minus_e2n > 0,900,15,0.01694915254237288,None (B < 1)
+fo_r,n2e_minus_e2n,n2e_minus_e2n < 0,900,885,59.0,Strong
+fo_r,psi_EM,psi_EM > 0,900,0,0.0,None (B < 1)
+fo_r,psi_EM,psi_EM < 0,900,900,inf,Decisive
+fo_r,psi_EN,psi_EN > 0,900,825,11.0,Strong
+fo_r,psi_EN,psi_EN < 0,900,75,0.09090909090909091,None (B < 1)
+fo_r,psi_MN,psi_MN > 0,900,892,111.5,Decisive
+fo_r,psi_MN,psi_MN < 0,900,8,0.008968609865470852,None (B < 1)
+g0_6,cyclic,cyclic > 0,900,455,1.0224719101123596,Not worth more than a bare mention
+g0_6,cyclic,cyclic < 0,900,445,0.978021978021978,None (B < 1)
+g0_6,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+g0_6,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+g0_6,delta_E2M,delta_E2M > 0,900,884,55.25,Strong
+g0_6,delta_E2M,delta_E2M < 0,900,16,0.01809954751131222,None (B < 1)
+g0_6,delta_E2N,delta_E2N > 0,900,98,0.12219451371571072,None (B < 1)
+g0_6,delta_E2N,delta_E2N < 0,900,802,8.183673469387756,Substantial
+g0_6,delta_M2E,delta_M2E > 0,900,869,28.032258064516128,Strong
+g0_6,delta_M2E,delta_M2E < 0,900,31,0.03567318757192175,None (B < 1)
+g0_6,delta_M2M,delta_M2M > 0,900,4,0.004464285714285714,None (B < 1)
+g0_6,delta_M2M,delta_M2M < 0,900,896,224.0,Decisive
+g0_6,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+g0_6,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+g0_6,delta_N2E,delta_N2E > 0,900,9,0.010101010101010102,None (B < 1)
+g0_6,delta_N2E,delta_N2E < 0,900,891,99.0,Strong
+g0_6,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+g0_6,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+g0_6,n2e_minus_e2n,n2e_minus_e2n > 0,900,48,0.056338028169014086,None (B < 1)
+g0_6,n2e_minus_e2n,n2e_minus_e2n < 0,900,852,17.75,Strong
+g0_6,psi_EM,psi_EM > 0,900,54,0.06382978723404255,None (B < 1)
+g0_6,psi_EM,psi_EM < 0,900,846,15.666666666666666,Strong
+g0_6,psi_EN,psi_EN > 0,900,900,inf,Decisive
+g0_6,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+g0_6,psi_MN,psi_MN > 0,900,900,inf,Decisive
+g0_6,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+g0_r,cyclic,cyclic > 0,900,444,0.9736842105263158,None (B < 1)
+g0_r,cyclic,cyclic < 0,900,456,1.027027027027027,Not worth more than a bare mention
+g0_r,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+g0_r,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+g0_r,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+g0_r,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+g0_r,delta_E2N,delta_E2N > 0,900,900,inf,Decisive
+g0_r,delta_E2N,delta_E2N < 0,900,0,0.0,None (B < 1)
+g0_r,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+g0_r,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+g0_r,delta_M2M,delta_M2M > 0,900,227,0.337295690936107,None (B < 1)
+g0_r,delta_M2M,delta_M2M < 0,900,673,2.9647577092511015,Not worth more than a bare mention
+g0_r,delta_M2N,delta_M2N > 0,900,382,0.7374517374517374,None (B < 1)
+g0_r,delta_M2N,delta_M2N < 0,900,518,1.356020942408377,Not worth more than a bare mention
+g0_r,delta_N2E,delta_N2E > 0,900,891,99.0,Strong
+g0_r,delta_N2E,delta_N2E < 0,900,9,0.010101010101010102,None (B < 1)
+g0_r,delta_N2M,delta_N2M > 0,900,8,0.008968609865470852,None (B < 1)
+g0_r,delta_N2M,delta_N2M < 0,900,892,111.5,Decisive
+g0_r,n2e_minus_e2n,n2e_minus_e2n > 0,900,57,0.06761565836298933,None (B < 1)
+g0_r,n2e_minus_e2n,n2e_minus_e2n < 0,900,843,14.789473684210526,Strong
+g0_r,psi_EM,psi_EM > 0,900,0,0.0,None (B < 1)
+g0_r,psi_EM,psi_EM < 0,900,900,inf,Decisive
+g0_r,psi_EN,psi_EN > 0,900,610,2.103448275862069,Not worth more than a bare mention
+g0_r,psi_EN,psi_EN < 0,900,290,0.47540983606557374,None (B < 1)
+g0_r,psi_MN,psi_MN > 0,900,894,149.0,Decisive
+g0_r,psi_MN,psi_MN < 0,900,6,0.006711409395973154,None (B < 1)
+m10,cyclic,cyclic > 0,900,444,0.9736842105263158,None (B < 1)
+m10,cyclic,cyclic < 0,900,456,1.027027027027027,Not worth more than a bare mention
+m10,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+m10,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+m10,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+m10,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+m10,delta_E2N,delta_E2N > 0,900,900,inf,Decisive
+m10,delta_E2N,delta_E2N < 0,900,0,0.0,None (B < 1)
+m10,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+m10,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+m10,delta_M2M,delta_M2M > 0,900,227,0.337295690936107,None (B < 1)
+m10,delta_M2M,delta_M2M < 0,900,673,2.9647577092511015,Not worth more than a bare mention
+m10,delta_M2N,delta_M2N > 0,900,382,0.7374517374517374,None (B < 1)
+m10,delta_M2N,delta_M2N < 0,900,518,1.356020942408377,Not worth more than a bare mention
+m10,delta_N2E,delta_N2E > 0,900,891,99.0,Strong
+m10,delta_N2E,delta_N2E < 0,900,9,0.010101010101010102,None (B < 1)
+m10,delta_N2M,delta_N2M > 0,900,8,0.008968609865470852,None (B < 1)
+m10,delta_N2M,delta_N2M < 0,900,892,111.5,Decisive
+m10,n2e_minus_e2n,n2e_minus_e2n > 0,900,57,0.06761565836298933,None (B < 1)
+m10,n2e_minus_e2n,n2e_minus_e2n < 0,900,843,14.789473684210526,Strong
+m10,psi_EM,psi_EM > 0,900,0,0.0,None (B < 1)
+m10,psi_EM,psi_EM < 0,900,900,inf,Decisive
+m10,psi_EN,psi_EN > 0,900,610,2.103448275862069,Not worth more than a bare mention
+m10,psi_EN,psi_EN < 0,900,290,0.47540983606557374,None (B < 1)
+m10,psi_MN,psi_MN > 0,900,894,149.0,Decisive
+m10,psi_MN,psi_MN < 0,900,6,0.006711409395973154,None (B < 1)
+m5,cyclic,cyclic > 0,900,508,1.2959183673469388,Not worth more than a bare mention
+m5,cyclic,cyclic < 0,900,392,0.7716535433070866,None (B < 1)
+m5,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+m5,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+m5,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+m5,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+m5,delta_E2N,delta_E2N > 0,900,0,0.0,None (B < 1)
+m5,delta_E2N,delta_E2N < 0,900,900,inf,Decisive
+m5,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+m5,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+m5,delta_M2M,delta_M2M > 0,900,900,inf,Decisive
+m5,delta_M2M,delta_M2M < 0,900,0,0.0,None (B < 1)
+m5,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+m5,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+m5,delta_N2E,delta_N2E > 0,900,900,inf,Decisive
+m5,delta_N2E,delta_N2E < 0,900,0,0.0,None (B < 1)
+m5,delta_N2M,delta_N2M > 0,900,39,0.04529616724738676,None (B < 1)
+m5,delta_N2M,delta_N2M < 0,900,861,22.076923076923077,Strong
+m5,n2e_minus_e2n,n2e_minus_e2n > 0,900,900,inf,Decisive
+m5,n2e_minus_e2n,n2e_minus_e2n < 0,900,0,0.0,None (B < 1)
+m5,psi_EM,psi_EM > 0,900,900,inf,Decisive
+m5,psi_EM,psi_EM < 0,900,0,0.0,None (B < 1)
+m5,psi_EN,psi_EN > 0,900,900,inf,Decisive
+m5,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+m5,psi_MN,psi_MN > 0,900,900,inf,Decisive
+m5,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+m5rrl,cyclic,cyclic > 0,900,580,1.8125,Not worth more than a bare mention
+m5rrl,cyclic,cyclic < 0,900,320,0.5517241379310345,None (B < 1)
+m5rrl,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+m5rrl,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+m5rrl,delta_E2M,delta_E2M > 0,900,243,0.3698630136986301,None (B < 1)
+m5rrl,delta_E2M,delta_E2M < 0,900,657,2.7037037037037037,Not worth more than a bare mention
+m5rrl,delta_E2N,delta_E2N > 0,900,0,0.0,None (B < 1)
+m5rrl,delta_E2N,delta_E2N < 0,900,900,inf,Decisive
+m5rrl,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+m5rrl,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+m5rrl,delta_M2M,delta_M2M > 0,900,689,3.265402843601896,Substantial
+m5rrl,delta_M2M,delta_M2M < 0,900,211,0.3062409288824383,None (B < 1)
+m5rrl,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+m5rrl,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+m5rrl,delta_N2E,delta_N2E > 0,900,900,inf,Decisive
+m5rrl,delta_N2E,delta_N2E < 0,900,0,0.0,None (B < 1)
+m5rrl,delta_N2M,delta_N2M > 0,900,217,0.31771595900439237,None (B < 1)
+m5rrl,delta_N2M,delta_N2M < 0,900,683,3.1474654377880182,Not worth more than a bare mention
+m5rrl,n2e_minus_e2n,n2e_minus_e2n > 0,900,900,inf,Decisive
+m5rrl,n2e_minus_e2n,n2e_minus_e2n < 0,900,0,0.0,None (B < 1)
+m5rrl,psi_EM,psi_EM > 0,900,900,inf,Decisive
+m5rrl,psi_EM,psi_EM < 0,900,0,0.0,None (B < 1)
+m5rrl,psi_EN,psi_EN > 0,900,900,inf,Decisive
+m5rrl,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+m5rrl,psi_MN,psi_MN > 0,900,900,inf,Decisive
+m5rrl,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+m5s2,cyclic,cyclic > 0,900,505,1.2784810126582278,Not worth more than a bare mention
+m5s2,cyclic,cyclic < 0,900,395,0.7821782178217822,None (B < 1)
+m5s2,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+m5s2,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+m5s2,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+m5s2,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+m5s2,delta_E2N,delta_E2N > 0,900,0,0.0,None (B < 1)
+m5s2,delta_E2N,delta_E2N < 0,900,900,inf,Decisive
+m5s2,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+m5s2,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+m5s2,delta_M2M,delta_M2M > 0,900,900,inf,Decisive
+m5s2,delta_M2M,delta_M2M < 0,900,0,0.0,None (B < 1)
+m5s2,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+m5s2,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+m5s2,delta_N2E,delta_N2E > 0,900,900,inf,Decisive
+m5s2,delta_N2E,delta_N2E < 0,900,0,0.0,None (B < 1)
+m5s2,delta_N2M,delta_N2M > 0,900,44,0.0514018691588785,None (B < 1)
+m5s2,delta_N2M,delta_N2M < 0,900,856,19.454545454545453,Strong
+m5s2,n2e_minus_e2n,n2e_minus_e2n > 0,900,900,inf,Decisive
+m5s2,n2e_minus_e2n,n2e_minus_e2n < 0,900,0,0.0,None (B < 1)
+m5s2,psi_EM,psi_EM > 0,900,900,inf,Decisive
+m5s2,psi_EM,psi_EM < 0,900,0,0.0,None (B < 1)
+m5s2,psi_EN,psi_EN > 0,900,900,inf,Decisive
+m5s2,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+m5s2,psi_MN,psi_MN > 0,900,900,inf,Decisive
+m5s2,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+m5s3,cyclic,cyclic > 0,900,494,1.2167487684729064,Not worth more than a bare mention
+m5s3,cyclic,cyclic < 0,900,406,0.8218623481781376,None (B < 1)
+m5s3,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+m5s3,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+m5s3,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+m5s3,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+m5s3,delta_E2N,delta_E2N > 0,900,0,0.0,None (B < 1)
+m5s3,delta_E2N,delta_E2N < 0,900,900,inf,Decisive
+m5s3,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+m5s3,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+m5s3,delta_M2M,delta_M2M > 0,900,900,inf,Decisive
+m5s3,delta_M2M,delta_M2M < 0,900,0,0.0,None (B < 1)
+m5s3,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+m5s3,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+m5s3,delta_N2E,delta_N2E > 0,900,900,inf,Decisive
+m5s3,delta_N2E,delta_N2E < 0,900,0,0.0,None (B < 1)
+m5s3,delta_N2M,delta_N2M > 0,900,36,0.041666666666666664,None (B < 1)
+m5s3,delta_N2M,delta_N2M < 0,900,864,24.0,Strong
+m5s3,n2e_minus_e2n,n2e_minus_e2n > 0,900,900,inf,Decisive
+m5s3,n2e_minus_e2n,n2e_minus_e2n < 0,900,0,0.0,None (B < 1)
+m5s3,psi_EM,psi_EM > 0,900,900,inf,Decisive
+m5s3,psi_EM,psi_EM < 0,900,0,0.0,None (B < 1)
+m5s3,psi_EN,psi_EN > 0,900,900,inf,Decisive
+m5s3,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+m5s3,psi_MN,psi_MN > 0,900,900,inf,Decisive
+m5s3,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+m5s4,cyclic,cyclic > 0,900,498,1.2388059701492538,Not worth more than a bare mention
+m5s4,cyclic,cyclic < 0,900,402,0.8072289156626506,None (B < 1)
+m5s4,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+m5s4,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+m5s4,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+m5s4,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+m5s4,delta_E2N,delta_E2N > 0,900,1,0.0011123470522803114,None (B < 1)
+m5s4,delta_E2N,delta_E2N < 0,900,899,899.0,Decisive
+m5s4,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+m5s4,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+m5s4,delta_M2M,delta_M2M > 0,900,900,inf,Decisive
+m5s4,delta_M2M,delta_M2M < 0,900,0,0.0,None (B < 1)
+m5s4,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+m5s4,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+m5s4,delta_N2E,delta_N2E > 0,900,900,inf,Decisive
+m5s4,delta_N2E,delta_N2E < 0,900,0,0.0,None (B < 1)
+m5s4,delta_N2M,delta_N2M > 0,900,49,0.057579318448883664,None (B < 1)
+m5s4,delta_N2M,delta_N2M < 0,900,851,17.367346938775512,Strong
+m5s4,n2e_minus_e2n,n2e_minus_e2n > 0,900,900,inf,Decisive
+m5s4,n2e_minus_e2n,n2e_minus_e2n < 0,900,0,0.0,None (B < 1)
+m5s4,psi_EM,psi_EM > 0,900,900,inf,Decisive
+m5s4,psi_EM,psi_EM < 0,900,0,0.0,None (B < 1)
+m5s4,psi_EN,psi_EN > 0,900,900,inf,Decisive
+m5s4,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+m5s4,psi_MN,psi_MN > 0,900,900,inf,Decisive
+m5s4,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+m6,cyclic,cyclic > 0,900,455,1.0224719101123596,Not worth more than a bare mention
+m6,cyclic,cyclic < 0,900,445,0.978021978021978,None (B < 1)
+m6,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+m6,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+m6,delta_E2M,delta_E2M > 0,900,884,55.25,Strong
+m6,delta_E2M,delta_E2M < 0,900,16,0.01809954751131222,None (B < 1)
+m6,delta_E2N,delta_E2N > 0,900,98,0.12219451371571072,None (B < 1)
+m6,delta_E2N,delta_E2N < 0,900,802,8.183673469387756,Substantial
+m6,delta_M2E,delta_M2E > 0,900,869,28.032258064516128,Strong
+m6,delta_M2E,delta_M2E < 0,900,31,0.03567318757192175,None (B < 1)
+m6,delta_M2M,delta_M2M > 0,900,4,0.004464285714285714,None (B < 1)
+m6,delta_M2M,delta_M2M < 0,900,896,224.0,Decisive
+m6,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+m6,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+m6,delta_N2E,delta_N2E > 0,900,9,0.010101010101010102,None (B < 1)
+m6,delta_N2E,delta_N2E < 0,900,891,99.0,Strong
+m6,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+m6,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+m6,n2e_minus_e2n,n2e_minus_e2n > 0,900,48,0.056338028169014086,None (B < 1)
+m6,n2e_minus_e2n,n2e_minus_e2n < 0,900,852,17.75,Strong
+m6,psi_EM,psi_EM > 0,900,54,0.06382978723404255,None (B < 1)
+m6,psi_EM,psi_EM < 0,900,846,15.666666666666666,Strong
+m6,psi_EN,psi_EN > 0,900,900,inf,Decisive
+m6,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+m6,psi_MN,psi_MN > 0,900,900,inf,Decisive
+m6,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+m6rrl,cyclic,cyclic > 0,900,572,1.7439024390243902,Not worth more than a bare mention
+m6rrl,cyclic,cyclic < 0,900,328,0.5734265734265734,None (B < 1)
+m6rrl,delta_E2E,delta_E2E > 0,900,0,0.0,None (B < 1)
+m6rrl,delta_E2E,delta_E2E < 0,900,900,inf,Decisive
+m6rrl,delta_E2M,delta_E2M > 0,900,0,0.0,None (B < 1)
+m6rrl,delta_E2M,delta_E2M < 0,900,900,inf,Decisive
+m6rrl,delta_E2N,delta_E2N > 0,900,0,0.0,None (B < 1)
+m6rrl,delta_E2N,delta_E2N < 0,900,900,inf,Decisive
+m6rrl,delta_M2E,delta_M2E > 0,900,0,0.0,None (B < 1)
+m6rrl,delta_M2E,delta_M2E < 0,900,900,inf,Decisive
+m6rrl,delta_M2M,delta_M2M > 0,900,0,0.0,None (B < 1)
+m6rrl,delta_M2M,delta_M2M < 0,900,900,inf,Decisive
+m6rrl,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+m6rrl,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+m6rrl,delta_N2E,delta_N2E > 0,900,0,0.0,None (B < 1)
+m6rrl,delta_N2E,delta_N2E < 0,900,900,inf,Decisive
+m6rrl,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+m6rrl,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+m6rrl,n2e_minus_e2n,n2e_minus_e2n > 0,900,900,inf,Decisive
+m6rrl,n2e_minus_e2n,n2e_minus_e2n < 0,900,0,0.0,None (B < 1)
+m6rrl,psi_EM,psi_EM > 0,900,878,39.90909090909091,Strong
+m6rrl,psi_EM,psi_EM < 0,900,22,0.025056947608200455,None (B < 1)
+m6rrl,psi_EN,psi_EN > 0,900,900,inf,Decisive
+m6rrl,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+m6rrl,psi_MN,psi_MN > 0,900,900,inf,Decisive
+m6rrl,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+m6s2,cyclic,cyclic > 0,900,473,1.1077283372365339,Not worth more than a bare mention
+m6s2,cyclic,cyclic < 0,900,427,0.9027484143763214,None (B < 1)
+m6s2,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+m6s2,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+m6s2,delta_E2M,delta_E2M > 0,900,889,80.81818181818181,Strong
+m6s2,delta_E2M,delta_E2M < 0,900,11,0.012373453318335208,None (B < 1)
+m6s2,delta_E2N,delta_E2N > 0,900,112,0.14213197969543148,None (B < 1)
+m6s2,delta_E2N,delta_E2N < 0,900,788,7.035714285714286,Substantial
+m6s2,delta_M2E,delta_M2E > 0,900,888,74.0,Strong
+m6s2,delta_M2E,delta_M2E < 0,900,12,0.013513513513513514,None (B < 1)
+m6s2,delta_M2M,delta_M2M > 0,900,2,0.0022271714922048997,None (B < 1)
+m6s2,delta_M2M,delta_M2M < 0,900,898,449.0,Decisive
+m6s2,delta_M2N,delta_M2N > 0,900,1,0.0011123470522803114,None (B < 1)
+m6s2,delta_M2N,delta_M2N < 0,900,899,899.0,Decisive
+m6s2,delta_N2E,delta_N2E > 0,900,14,0.01580135440180587,None (B < 1)
+m6s2,delta_N2E,delta_N2E < 0,900,886,63.285714285714285,Strong
+m6s2,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+m6s2,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+m6s2,n2e_minus_e2n,n2e_minus_e2n > 0,900,66,0.07913669064748201,None (B < 1)
+m6s2,n2e_minus_e2n,n2e_minus_e2n < 0,900,834,12.636363636363637,Strong
+m6s2,psi_EM,psi_EM > 0,900,45,0.05263157894736842,None (B < 1)
+m6s2,psi_EM,psi_EM < 0,900,855,19.0,Strong
+m6s2,psi_EN,psi_EN > 0,900,900,inf,Decisive
+m6s2,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+m6s2,psi_MN,psi_MN > 0,900,900,inf,Decisive
+m6s2,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+m6s3,cyclic,cyclic > 0,900,464,1.0642201834862386,Not worth more than a bare mention
+m6s3,cyclic,cyclic < 0,900,436,0.9396551724137931,None (B < 1)
+m6s3,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+m6s3,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+m6s3,delta_E2M,delta_E2M > 0,900,885,59.0,Strong
+m6s3,delta_E2M,delta_E2M < 0,900,15,0.01694915254237288,None (B < 1)
+m6s3,delta_E2N,delta_E2N > 0,900,115,0.1464968152866242,None (B < 1)
+m6s3,delta_E2N,delta_E2N < 0,900,785,6.826086956521739,Substantial
+m6s3,delta_M2E,delta_M2E > 0,900,876,36.5,Strong
+m6s3,delta_M2E,delta_M2E < 0,900,24,0.0273972602739726,None (B < 1)
+m6s3,delta_M2M,delta_M2M > 0,900,2,0.0022271714922048997,None (B < 1)
+m6s3,delta_M2M,delta_M2M < 0,900,898,449.0,Decisive
+m6s3,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+m6s3,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+m6s3,delta_N2E,delta_N2E > 0,900,3,0.0033444816053511705,None (B < 1)
+m6s3,delta_N2E,delta_N2E < 0,900,897,299.0,Decisive
+m6s3,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+m6s3,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+m6s3,n2e_minus_e2n,n2e_minus_e2n > 0,900,46,0.053864168618266976,None (B < 1)
+m6s3,n2e_minus_e2n,n2e_minus_e2n < 0,900,854,18.565217391304348,Strong
+m6s3,psi_EM,psi_EM > 0,900,36,0.041666666666666664,None (B < 1)
+m6s3,psi_EM,psi_EM < 0,900,864,24.0,Strong
+m6s3,psi_EN,psi_EN > 0,900,900,inf,Decisive
+m6s3,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+m6s3,psi_MN,psi_MN > 0,900,900,inf,Decisive
+m6s3,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+m6s4,cyclic,cyclic > 0,900,447,0.9867549668874173,None (B < 1)
+m6s4,cyclic,cyclic < 0,900,453,1.0134228187919463,Not worth more than a bare mention
+m6s4,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+m6s4,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+m6s4,delta_E2M,delta_E2M > 0,900,881,46.36842105263158,Strong
+m6s4,delta_E2M,delta_E2M < 0,900,19,0.021566401816118047,None (B < 1)
+m6s4,delta_E2N,delta_E2N > 0,900,110,0.13924050632911392,None (B < 1)
+m6s4,delta_E2N,delta_E2N < 0,900,790,7.181818181818182,Substantial
+m6s4,delta_M2E,delta_M2E > 0,900,880,44.0,Strong
+m6s4,delta_M2E,delta_M2E < 0,900,20,0.022727272727272728,None (B < 1)
+m6s4,delta_M2M,delta_M2M > 0,900,3,0.0033444816053511705,None (B < 1)
+m6s4,delta_M2M,delta_M2M < 0,900,897,299.0,Decisive
+m6s4,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+m6s4,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+m6s4,delta_N2E,delta_N2E > 0,900,13,0.014656144306651634,None (B < 1)
+m6s4,delta_N2E,delta_N2E < 0,900,887,68.23076923076923,Strong
+m6s4,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+m6s4,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+m6s4,n2e_minus_e2n,n2e_minus_e2n > 0,900,61,0.07270560190703218,None (B < 1)
+m6s4,n2e_minus_e2n,n2e_minus_e2n < 0,900,839,13.754098360655737,Strong
+m6s4,psi_EM,psi_EM > 0,900,46,0.053864168618266976,None (B < 1)
+m6s4,psi_EM,psi_EM < 0,900,854,18.565217391304348,Strong
+m6s4,psi_EN,psi_EN > 0,900,900,inf,Decisive
+m6s4,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+m6s4,psi_MN,psi_MN > 0,900,900,inf,Decisive
+m6s4,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+m7,cyclic,cyclic > 0,900,445,0.978021978021978,None (B < 1)
+m7,cyclic,cyclic < 0,900,455,1.0224719101123596,Not worth more than a bare mention
+m7,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+m7,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+m7,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+m7,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+m7,delta_E2N,delta_E2N > 0,900,24,0.0273972602739726,None (B < 1)
+m7,delta_E2N,delta_E2N < 0,900,876,36.5,Strong
+m7,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+m7,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+m7,delta_M2M,delta_M2M > 0,900,898,449.0,Decisive
+m7,delta_M2M,delta_M2M < 0,900,2,0.0022271714922048997,None (B < 1)
+m7,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+m7,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+m7,delta_N2E,delta_N2E > 0,900,900,inf,Decisive
+m7,delta_N2E,delta_N2E < 0,900,0,0.0,None (B < 1)
+m7,delta_N2M,delta_N2M > 0,900,234,0.35135135135135137,None (B < 1)
+m7,delta_N2M,delta_N2M < 0,900,666,2.8461538461538463,Not worth more than a bare mention
+m7,n2e_minus_e2n,n2e_minus_e2n > 0,900,900,inf,Decisive
+m7,n2e_minus_e2n,n2e_minus_e2n < 0,900,0,0.0,None (B < 1)
+m7,psi_EM,psi_EM > 0,900,53,0.06257378984651712,None (B < 1)
+m7,psi_EM,psi_EM < 0,900,847,15.981132075471699,Strong
+m7,psi_EN,psi_EN > 0,900,900,inf,Decisive
+m7,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+m7,psi_MN,psi_MN > 0,900,900,inf,Decisive
+m7,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+m8,cyclic,cyclic > 0,900,453,1.0134228187919463,Not worth more than a bare mention
+m8,cyclic,cyclic < 0,900,447,0.9867549668874173,None (B < 1)
+m8,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+m8,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+m8,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+m8,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+m8,delta_E2N,delta_E2N > 0,900,93,0.11524163568773234,None (B < 1)
+m8,delta_E2N,delta_E2N < 0,900,807,8.67741935483871,Substantial
+m8,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+m8,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+m8,delta_M2M,delta_M2M > 0,900,884,55.25,Strong
+m8,delta_M2M,delta_M2M < 0,900,16,0.01809954751131222,None (B < 1)
+m8,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+m8,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+m8,delta_N2E,delta_N2E > 0,900,900,inf,Decisive
+m8,delta_N2E,delta_N2E < 0,900,0,0.0,None (B < 1)
+m8,delta_N2M,delta_N2M > 0,900,54,0.06382978723404255,None (B < 1)
+m8,delta_N2M,delta_N2M < 0,900,846,15.666666666666666,Strong
+m8,n2e_minus_e2n,n2e_minus_e2n > 0,900,900,inf,Decisive
+m8,n2e_minus_e2n,n2e_minus_e2n < 0,900,0,0.0,None (B < 1)
+m8,psi_EM,psi_EM > 0,900,48,0.056338028169014086,None (B < 1)
+m8,psi_EM,psi_EM < 0,900,852,17.75,Strong
+m8,psi_EN,psi_EN > 0,900,900,inf,Decisive
+m8,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+m8,psi_MN,psi_MN > 0,900,900,inf,Decisive
+m8,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+m9,cyclic,cyclic > 0,900,441,0.9607843137254902,None (B < 1)
+m9,cyclic,cyclic < 0,900,459,1.0408163265306123,Not worth more than a bare mention
+m9,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+m9,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+m9,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+m9,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+m9,delta_E2N,delta_E2N > 0,900,110,0.13924050632911392,None (B < 1)
+m9,delta_E2N,delta_E2N < 0,900,790,7.181818181818182,Substantial
+m9,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+m9,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+m9,delta_M2M,delta_M2M > 0,900,73,0.08827085852478839,None (B < 1)
+m9,delta_M2M,delta_M2M < 0,900,827,11.32876712328767,Strong
+m9,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+m9,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+m9,delta_N2E,delta_N2E > 0,900,825,11.0,Strong
+m9,delta_N2E,delta_N2E < 0,900,75,0.09090909090909091,None (B < 1)
+m9,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+m9,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+m9,n2e_minus_e2n,n2e_minus_e2n > 0,900,884,55.25,Strong
+m9,n2e_minus_e2n,n2e_minus_e2n < 0,900,16,0.01809954751131222,None (B < 1)
+m9,psi_EM,psi_EM > 0,900,40,0.046511627906976744,None (B < 1)
+m9,psi_EM,psi_EM < 0,900,860,21.5,Strong
+m9,psi_EN,psi_EN > 0,900,900,inf,Decisive
+m9,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+m9,psi_MN,psi_MN > 0,900,900,inf,Decisive
+m9,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+pc_6,cyclic,cyclic > 0,900,427,0.9027484143763214,None (B < 1)
+pc_6,cyclic,cyclic < 0,900,473,1.1077283372365339,Not worth more than a bare mention
+pc_6,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+pc_6,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+pc_6,delta_E2M,delta_E2M > 0,900,897,299.0,Decisive
+pc_6,delta_E2M,delta_E2M < 0,900,3,0.0033444816053511705,None (B < 1)
+pc_6,delta_E2N,delta_E2N > 0,900,270,0.42857142857142855,None (B < 1)
+pc_6,delta_E2N,delta_E2N < 0,900,630,2.3333333333333335,Not worth more than a bare mention
+pc_6,delta_M2E,delta_M2E > 0,900,898,449.0,Decisive
+pc_6,delta_M2E,delta_M2E < 0,900,2,0.0022271714922048997,None (B < 1)
+pc_6,delta_M2M,delta_M2M > 0,900,211,0.3062409288824383,None (B < 1)
+pc_6,delta_M2M,delta_M2M < 0,900,689,3.265402843601896,Substantial
+pc_6,delta_M2N,delta_M2N > 0,900,2,0.0022271714922048997,None (B < 1)
+pc_6,delta_M2N,delta_M2N < 0,900,898,449.0,Decisive
+pc_6,delta_N2E,delta_N2E > 0,900,33,0.03806228373702422,None (B < 1)
+pc_6,delta_N2E,delta_N2E < 0,900,867,26.272727272727273,Strong
+pc_6,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+pc_6,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+pc_6,n2e_minus_e2n,n2e_minus_e2n > 0,900,56,0.06635071090047394,None (B < 1)
+pc_6,n2e_minus_e2n,n2e_minus_e2n < 0,900,844,15.071428571428571,Strong
+pc_6,psi_EM,psi_EM > 0,900,29,0.03329506314580941,None (B < 1)
+pc_6,psi_EM,psi_EM < 0,900,871,30.03448275862069,Strong
+pc_6,psi_EN,psi_EN > 0,900,900,inf,Decisive
+pc_6,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+pc_6,psi_MN,psi_MN > 0,900,900,inf,Decisive
+pc_6,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+pc_r,cyclic,cyclic > 0,900,424,0.8907563025210085,None (B < 1)
+pc_r,cyclic,cyclic < 0,900,476,1.1226415094339623,Not worth more than a bare mention
+pc_r,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+pc_r,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+pc_r,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+pc_r,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+pc_r,delta_E2N,delta_E2N > 0,900,900,inf,Decisive
+pc_r,delta_E2N,delta_E2N < 0,900,0,0.0,None (B < 1)
+pc_r,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+pc_r,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+pc_r,delta_M2M,delta_M2M > 0,900,849,16.647058823529413,Strong
+pc_r,delta_M2M,delta_M2M < 0,900,51,0.06007067137809187,None (B < 1)
+pc_r,delta_M2N,delta_M2N > 0,900,807,8.67741935483871,Substantial
+pc_r,delta_M2N,delta_M2N < 0,900,93,0.11524163568773234,None (B < 1)
+pc_r,delta_N2E,delta_N2E > 0,900,900,inf,Decisive
+pc_r,delta_N2E,delta_N2E < 0,900,0,0.0,None (B < 1)
+pc_r,delta_N2M,delta_N2M > 0,900,75,0.09090909090909091,None (B < 1)
+pc_r,delta_N2M,delta_N2M < 0,900,825,11.0,Strong
+pc_r,n2e_minus_e2n,n2e_minus_e2n > 0,900,69,0.08303249097472924,None (B < 1)
+pc_r,n2e_minus_e2n,n2e_minus_e2n < 0,900,831,12.043478260869565,Strong
+pc_r,psi_EM,psi_EM > 0,900,0,0.0,None (B < 1)
+pc_r,psi_EM,psi_EM < 0,900,900,inf,Decisive
+pc_r,psi_EN,psi_EN > 0,900,88,0.10837438423645321,None (B < 1)
+pc_r,psi_EN,psi_EN < 0,900,812,9.227272727272727,Substantial
+pc_r,psi_MN,psi_MN > 0,900,895,179.0,Decisive
+pc_r,psi_MN,psi_MN < 0,900,5,0.00558659217877095,None (B < 1)
+ps_6,cyclic,cyclic > 0,900,452,1.0089285714285714,Not worth more than a bare mention
+ps_6,cyclic,cyclic < 0,900,448,0.9911504424778761,None (B < 1)
+ps_6,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+ps_6,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+ps_6,delta_E2M,delta_E2M > 0,900,885,59.0,Strong
+ps_6,delta_E2M,delta_E2M < 0,900,15,0.01694915254237288,None (B < 1)
+ps_6,delta_E2N,delta_E2N > 0,900,116,0.14795918367346939,None (B < 1)
+ps_6,delta_E2N,delta_E2N < 0,900,784,6.758620689655173,Substantial
+ps_6,delta_M2E,delta_M2E > 0,900,866,25.470588235294116,Strong
+ps_6,delta_M2E,delta_M2E < 0,900,34,0.03926096997690531,None (B < 1)
+ps_6,delta_M2M,delta_M2M > 0,900,1,0.0011123470522803114,None (B < 1)
+ps_6,delta_M2M,delta_M2M < 0,900,899,899.0,Decisive
+ps_6,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+ps_6,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+ps_6,delta_N2E,delta_N2E > 0,900,12,0.013513513513513514,None (B < 1)
+ps_6,delta_N2E,delta_N2E < 0,900,888,74.0,Strong
+ps_6,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+ps_6,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+ps_6,n2e_minus_e2n,n2e_minus_e2n > 0,900,38,0.04408352668213457,None (B < 1)
+ps_6,n2e_minus_e2n,n2e_minus_e2n < 0,900,862,22.68421052631579,Strong
+ps_6,psi_EM,psi_EM > 0,900,37,0.04287369640787949,None (B < 1)
+ps_6,psi_EM,psi_EM < 0,900,863,23.324324324324323,Strong
+ps_6,psi_EN,psi_EN > 0,900,900,inf,Decisive
+ps_6,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+ps_6,psi_MN,psi_MN > 0,900,900,inf,Decisive
+ps_6,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+pw_6,cyclic,cyclic > 0,900,428,0.9067796610169492,None (B < 1)
+pw_6,cyclic,cyclic < 0,900,472,1.102803738317757,Not worth more than a bare mention
+pw_6,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+pw_6,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+pw_6,delta_E2M,delta_E2M > 0,900,883,51.94117647058823,Strong
+pw_6,delta_E2M,delta_E2M < 0,900,17,0.01925254813137033,None (B < 1)
+pw_6,delta_E2N,delta_E2N > 0,900,124,0.15979381443298968,None (B < 1)
+pw_6,delta_E2N,delta_E2N < 0,900,776,6.258064516129032,Substantial
+pw_6,delta_M2E,delta_M2E > 0,900,876,36.5,Strong
+pw_6,delta_M2E,delta_M2E < 0,900,24,0.0273972602739726,None (B < 1)
+pw_6,delta_M2M,delta_M2M > 0,900,5,0.00558659217877095,None (B < 1)
+pw_6,delta_M2M,delta_M2M < 0,900,895,179.0,Decisive
+pw_6,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+pw_6,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+pw_6,delta_N2E,delta_N2E > 0,900,16,0.01809954751131222,None (B < 1)
+pw_6,delta_N2E,delta_N2E < 0,900,884,55.25,Strong
+pw_6,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+pw_6,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+pw_6,n2e_minus_e2n,n2e_minus_e2n > 0,900,71,0.0856453558504222,None (B < 1)
+pw_6,n2e_minus_e2n,n2e_minus_e2n < 0,900,829,11.67605633802817,Strong
+pw_6,psi_EM,psi_EM > 0,900,46,0.053864168618266976,None (B < 1)
+pw_6,psi_EM,psi_EM < 0,900,854,18.565217391304348,Strong
+pw_6,psi_EN,psi_EN > 0,900,900,inf,Decisive
+pw_6,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+pw_6,psi_MN,psi_MN > 0,900,900,inf,Decisive
+pw_6,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+r1_6,cyclic,cyclic > 0,900,512,1.3195876288659794,Not worth more than a bare mention
+r1_6,cyclic,cyclic < 0,900,388,0.7578125,None (B < 1)
+r1_6,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+r1_6,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+r1_6,delta_E2M,delta_E2M > 0,900,895,179.0,Decisive
+r1_6,delta_E2M,delta_E2M < 0,900,5,0.00558659217877095,None (B < 1)
+r1_6,delta_E2N,delta_E2N > 0,900,44,0.0514018691588785,None (B < 1)
+r1_6,delta_E2N,delta_E2N < 0,900,856,19.454545454545453,Strong
+r1_6,delta_M2E,delta_M2E > 0,900,885,59.0,Strong
+r1_6,delta_M2E,delta_M2E < 0,900,15,0.01694915254237288,None (B < 1)
+r1_6,delta_M2M,delta_M2M > 0,900,5,0.00558659217877095,None (B < 1)
+r1_6,delta_M2M,delta_M2M < 0,900,895,179.0,Decisive
+r1_6,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+r1_6,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+r1_6,delta_N2E,delta_N2E > 0,900,13,0.014656144306651634,None (B < 1)
+r1_6,delta_N2E,delta_N2E < 0,900,887,68.23076923076923,Strong
+r1_6,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+r1_6,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+r1_6,n2e_minus_e2n,n2e_minus_e2n > 0,900,77,0.09356014580801944,None (B < 1)
+r1_6,n2e_minus_e2n,n2e_minus_e2n < 0,900,823,10.688311688311689,Strong
+r1_6,psi_EM,psi_EM > 0,900,268,0.4240506329113924,None (B < 1)
+r1_6,psi_EM,psi_EM < 0,900,632,2.3582089552238807,Not worth more than a bare mention
+r1_6,psi_EN,psi_EN > 0,900,900,inf,Decisive
+r1_6,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+r1_6,psi_MN,psi_MN > 0,900,900,inf,Decisive
+r1_6,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+r1_r,cyclic,cyclic > 0,900,496,1.2277227722772277,Not worth more than a bare mention
+r1_r,cyclic,cyclic < 0,900,404,0.8145161290322581,None (B < 1)
+r1_r,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+r1_r,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+r1_r,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+r1_r,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+r1_r,delta_E2N,delta_E2N > 0,900,899,899.0,Decisive
+r1_r,delta_E2N,delta_E2N < 0,900,1,0.0011123470522803114,None (B < 1)
+r1_r,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+r1_r,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+r1_r,delta_M2M,delta_M2M > 0,900,121,0.15532734274711169,None (B < 1)
+r1_r,delta_M2M,delta_M2M < 0,900,779,6.43801652892562,Substantial
+r1_r,delta_M2N,delta_M2N > 0,900,58,0.0688836104513064,None (B < 1)
+r1_r,delta_M2N,delta_M2N < 0,900,842,14.517241379310345,Strong
+r1_r,delta_N2E,delta_N2E > 0,900,690,3.2857142857142856,Substantial
+r1_r,delta_N2E,delta_N2E < 0,900,210,0.30434782608695654,None (B < 1)
+r1_r,delta_N2M,delta_N2M > 0,900,1,0.0011123470522803114,None (B < 1)
+r1_r,delta_N2M,delta_N2M < 0,900,899,899.0,Decisive
+r1_r,n2e_minus_e2n,n2e_minus_e2n > 0,900,78,0.0948905109489051,None (B < 1)
+r1_r,n2e_minus_e2n,n2e_minus_e2n < 0,900,822,10.538461538461538,Strong
+r1_r,psi_EM,psi_EM > 0,900,3,0.0033444816053511705,None (B < 1)
+r1_r,psi_EM,psi_EM < 0,900,897,299.0,Decisive
+r1_r,psi_EN,psi_EN > 0,900,899,899.0,Decisive
+r1_r,psi_EN,psi_EN < 0,900,1,0.0011123470522803114,None (B < 1)
+r1_r,psi_MN,psi_MN > 0,900,900,inf,Decisive
+r1_r,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+r2_6,cyclic,cyclic > 0,900,539,1.4930747922437673,Not worth more than a bare mention
+r2_6,cyclic,cyclic < 0,900,361,0.6697588126159555,None (B < 1)
+r2_6,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+r2_6,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+r2_6,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+r2_6,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+r2_6,delta_E2N,delta_E2N > 0,900,275,0.44,None (B < 1)
+r2_6,delta_E2N,delta_E2N < 0,900,625,2.272727272727273,Not worth more than a bare mention
+r2_6,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+r2_6,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+r2_6,delta_M2M,delta_M2M > 0,900,373,0.7077798861480076,None (B < 1)
+r2_6,delta_M2M,delta_M2M < 0,900,527,1.4128686327077749,Not worth more than a bare mention
+r2_6,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+r2_6,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+r2_6,delta_N2E,delta_N2E > 0,900,54,0.06382978723404255,None (B < 1)
+r2_6,delta_N2E,delta_N2E < 0,900,846,15.666666666666666,Strong
+r2_6,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+r2_6,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+r2_6,n2e_minus_e2n,n2e_minus_e2n > 0,900,80,0.0975609756097561,None (B < 1)
+r2_6,n2e_minus_e2n,n2e_minus_e2n < 0,900,820,10.25,Strong
+r2_6,psi_EM,psi_EM > 0,900,787,6.964601769911504,Substantial
+r2_6,psi_EM,psi_EM < 0,900,113,0.14358322744599747,None (B < 1)
+r2_6,psi_EN,psi_EN > 0,900,900,inf,Decisive
+r2_6,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+r2_6,psi_MN,psi_MN > 0,900,900,inf,Decisive
+r2_6,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+r2_r,cyclic,cyclic > 0,900,556,1.6162790697674418,Not worth more than a bare mention
+r2_r,cyclic,cyclic < 0,900,344,0.6187050359712231,None (B < 1)
+r2_r,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+r2_r,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+r2_r,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+r2_r,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+r2_r,delta_E2N,delta_E2N > 0,900,900,inf,Decisive
+r2_r,delta_E2N,delta_E2N < 0,900,0,0.0,None (B < 1)
+r2_r,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+r2_r,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+r2_r,delta_M2M,delta_M2M > 0,900,843,14.789473684210526,Strong
+r2_r,delta_M2M,delta_M2M < 0,900,57,0.06761565836298933,None (B < 1)
+r2_r,delta_M2N,delta_M2N > 0,900,334,0.5901060070671378,None (B < 1)
+r2_r,delta_M2N,delta_M2N < 0,900,566,1.6946107784431137,Not worth more than a bare mention
+r2_r,delta_N2E,delta_N2E > 0,900,866,25.470588235294116,Strong
+r2_r,delta_N2E,delta_N2E < 0,900,34,0.03926096997690531,None (B < 1)
+r2_r,delta_N2M,delta_N2M > 0,900,8,0.008968609865470852,None (B < 1)
+r2_r,delta_N2M,delta_N2M < 0,900,892,111.5,Decisive
+r2_r,n2e_minus_e2n,n2e_minus_e2n > 0,900,71,0.0856453558504222,None (B < 1)
+r2_r,n2e_minus_e2n,n2e_minus_e2n < 0,900,829,11.67605633802817,Strong
+r2_r,psi_EM,psi_EM > 0,900,81,0.0989010989010989,None (B < 1)
+r2_r,psi_EM,psi_EM < 0,900,819,10.11111111111111,Strong
+r2_r,psi_EN,psi_EN > 0,900,900,inf,Decisive
+r2_r,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+r2_r,psi_MN,psi_MN > 0,900,900,inf,Decisive
+r2_r,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+r_s2,cyclic,cyclic > 0,900,422,0.8828451882845189,None (B < 1)
+r_s2,cyclic,cyclic < 0,900,478,1.132701421800948,Not worth more than a bare mention
+r_s2,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+r_s2,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+r_s2,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+r_s2,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+r_s2,delta_E2N,delta_E2N > 0,900,900,inf,Decisive
+r_s2,delta_E2N,delta_E2N < 0,900,0,0.0,None (B < 1)
+r_s2,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+r_s2,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+r_s2,delta_M2M,delta_M2M > 0,900,234,0.35135135135135137,None (B < 1)
+r_s2,delta_M2M,delta_M2M < 0,900,666,2.8461538461538463,Not worth more than a bare mention
+r_s2,delta_M2N,delta_M2N > 0,900,367,0.6885553470919324,None (B < 1)
+r_s2,delta_M2N,delta_M2N < 0,900,533,1.452316076294278,Not worth more than a bare mention
+r_s2,delta_N2E,delta_N2E > 0,900,891,99.0,Strong
+r_s2,delta_N2E,delta_N2E < 0,900,9,0.010101010101010102,None (B < 1)
+r_s2,delta_N2M,delta_N2M > 0,900,6,0.006711409395973154,None (B < 1)
+r_s2,delta_N2M,delta_N2M < 0,900,894,149.0,Decisive
+r_s2,n2e_minus_e2n,n2e_minus_e2n > 0,900,65,0.07784431137724551,None (B < 1)
+r_s2,n2e_minus_e2n,n2e_minus_e2n < 0,900,835,12.846153846153847,Strong
+r_s2,psi_EM,psi_EM > 0,900,0,0.0,None (B < 1)
+r_s2,psi_EM,psi_EM < 0,900,900,inf,Decisive
+r_s2,psi_EN,psi_EN > 0,900,644,2.515625,Not worth more than a bare mention
+r_s2,psi_EN,psi_EN < 0,900,256,0.39751552795031053,None (B < 1)
+r_s2,psi_MN,psi_MN > 0,900,891,99.0,Strong
+r_s2,psi_MN,psi_MN < 0,900,9,0.010101010101010102,None (B < 1)
+r_s3,cyclic,cyclic > 0,900,450,1.0,Not worth more than a bare mention
+r_s3,cyclic,cyclic < 0,900,450,1.0,Not worth more than a bare mention
+r_s3,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+r_s3,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+r_s3,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+r_s3,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+r_s3,delta_E2N,delta_E2N > 0,900,900,inf,Decisive
+r_s3,delta_E2N,delta_E2N < 0,900,0,0.0,None (B < 1)
+r_s3,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+r_s3,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+r_s3,delta_M2M,delta_M2M > 0,900,222,0.3274336283185841,None (B < 1)
+r_s3,delta_M2M,delta_M2M < 0,900,678,3.054054054054054,Not worth more than a bare mention
+r_s3,delta_M2N,delta_M2N > 0,900,374,0.7110266159695817,None (B < 1)
+r_s3,delta_M2N,delta_M2N < 0,900,526,1.4064171122994653,Not worth more than a bare mention
+r_s3,delta_N2E,delta_N2E > 0,900,889,80.81818181818181,Strong
+r_s3,delta_N2E,delta_N2E < 0,900,11,0.012373453318335208,None (B < 1)
+r_s3,delta_N2M,delta_N2M > 0,900,3,0.0033444816053511705,None (B < 1)
+r_s3,delta_N2M,delta_N2M < 0,900,897,299.0,Decisive
+r_s3,n2e_minus_e2n,n2e_minus_e2n > 0,900,62,0.07398568019093078,None (B < 1)
+r_s3,n2e_minus_e2n,n2e_minus_e2n < 0,900,838,13.516129032258064,Strong
+r_s3,psi_EM,psi_EM > 0,900,0,0.0,None (B < 1)
+r_s3,psi_EM,psi_EM < 0,900,900,inf,Decisive
+r_s3,psi_EN,psi_EN > 0,900,614,2.1468531468531467,Not worth more than a bare mention
+r_s3,psi_EN,psi_EN < 0,900,286,0.46579804560260585,None (B < 1)
+r_s3,psi_MN,psi_MN > 0,900,892,111.5,Decisive
+r_s3,psi_MN,psi_MN < 0,900,8,0.008968609865470852,None (B < 1)
+r_s4,cyclic,cyclic > 0,900,435,0.9354838709677419,None (B < 1)
+r_s4,cyclic,cyclic < 0,900,465,1.0689655172413792,Not worth more than a bare mention
+r_s4,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+r_s4,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+r_s4,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+r_s4,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+r_s4,delta_E2N,delta_E2N > 0,900,900,inf,Decisive
+r_s4,delta_E2N,delta_E2N < 0,900,0,0.0,None (B < 1)
+r_s4,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+r_s4,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+r_s4,delta_M2M,delta_M2M > 0,900,244,0.3719512195121951,None (B < 1)
+r_s4,delta_M2M,delta_M2M < 0,900,656,2.6885245901639343,Not worth more than a bare mention
+r_s4,delta_M2N,delta_M2N > 0,900,391,0.768172888015717,None (B < 1)
+r_s4,delta_M2N,delta_M2N < 0,900,509,1.3017902813299234,Not worth more than a bare mention
+r_s4,delta_N2E,delta_N2E > 0,900,894,149.0,Decisive
+r_s4,delta_N2E,delta_N2E < 0,900,6,0.006711409395973154,None (B < 1)
+r_s4,delta_N2M,delta_N2M > 0,900,5,0.00558659217877095,None (B < 1)
+r_s4,delta_N2M,delta_N2M < 0,900,895,179.0,Decisive
+r_s4,n2e_minus_e2n,n2e_minus_e2n > 0,900,54,0.06382978723404255,None (B < 1)
+r_s4,n2e_minus_e2n,n2e_minus_e2n < 0,900,846,15.666666666666666,Strong
+r_s4,psi_EM,psi_EM > 0,900,0,0.0,None (B < 1)
+r_s4,psi_EM,psi_EM < 0,900,900,inf,Decisive
+r_s4,psi_EN,psi_EN > 0,900,623,2.2490974729241877,Not worth more than a bare mention
+r_s4,psi_EN,psi_EN < 0,900,277,0.4446227929373997,None (B < 1)
+r_s4,psi_MN,psi_MN > 0,900,894,149.0,Decisive
+r_s4,psi_MN,psi_MN < 0,900,6,0.006711409395973154,None (B < 1)
+s7_2,cyclic,cyclic > 0,900,457,1.0316027088036117,Not worth more than a bare mention
+s7_2,cyclic,cyclic < 0,900,443,0.9693654266958425,None (B < 1)
+s7_2,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+s7_2,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+s7_2,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+s7_2,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+s7_2,delta_E2N,delta_E2N > 0,900,27,0.030927835051546393,None (B < 1)
+s7_2,delta_E2N,delta_E2N < 0,900,873,32.333333333333336,Strong
+s7_2,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+s7_2,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+s7_2,delta_M2M,delta_M2M > 0,900,899,899.0,Decisive
+s7_2,delta_M2M,delta_M2M < 0,900,1,0.0011123470522803114,None (B < 1)
+s7_2,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+s7_2,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+s7_2,delta_N2E,delta_N2E > 0,900,900,inf,Decisive
+s7_2,delta_N2E,delta_N2E < 0,900,0,0.0,None (B < 1)
+s7_2,delta_N2M,delta_N2M > 0,900,235,0.3533834586466165,None (B < 1)
+s7_2,delta_N2M,delta_N2M < 0,900,665,2.8297872340425534,Not worth more than a bare mention
+s7_2,n2e_minus_e2n,n2e_minus_e2n > 0,900,900,inf,Decisive
+s7_2,n2e_minus_e2n,n2e_minus_e2n < 0,900,0,0.0,None (B < 1)
+s7_2,psi_EM,psi_EM > 0,900,40,0.046511627906976744,None (B < 1)
+s7_2,psi_EM,psi_EM < 0,900,860,21.5,Strong
+s7_2,psi_EN,psi_EN > 0,900,900,inf,Decisive
+s7_2,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+s7_2,psi_MN,psi_MN > 0,900,900,inf,Decisive
+s7_2,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+s7_3,cyclic,cyclic > 0,900,447,0.9867549668874173,None (B < 1)
+s7_3,cyclic,cyclic < 0,900,453,1.0134228187919463,Not worth more than a bare mention
+s7_3,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+s7_3,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+s7_3,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+s7_3,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+s7_3,delta_E2N,delta_E2N > 0,900,27,0.030927835051546393,None (B < 1)
+s7_3,delta_E2N,delta_E2N < 0,900,873,32.333333333333336,Strong
+s7_3,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+s7_3,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+s7_3,delta_M2M,delta_M2M > 0,900,898,449.0,Decisive
+s7_3,delta_M2M,delta_M2M < 0,900,2,0.0022271714922048997,None (B < 1)
+s7_3,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+s7_3,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+s7_3,delta_N2E,delta_N2E > 0,900,900,inf,Decisive
+s7_3,delta_N2E,delta_N2E < 0,900,0,0.0,None (B < 1)
+s7_3,delta_N2M,delta_N2M > 0,900,252,0.3888888888888889,None (B < 1)
+s7_3,delta_N2M,delta_N2M < 0,900,648,2.5714285714285716,Not worth more than a bare mention
+s7_3,n2e_minus_e2n,n2e_minus_e2n > 0,900,900,inf,Decisive
+s7_3,n2e_minus_e2n,n2e_minus_e2n < 0,900,0,0.0,None (B < 1)
+s7_3,psi_EM,psi_EM > 0,900,42,0.04895104895104895,None (B < 1)
+s7_3,psi_EM,psi_EM < 0,900,858,20.428571428571427,Strong
+s7_3,psi_EN,psi_EN > 0,900,900,inf,Decisive
+s7_3,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+s7_3,psi_MN,psi_MN > 0,900,900,inf,Decisive
+s7_3,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+s7_4,cyclic,cyclic > 0,900,457,1.0316027088036117,Not worth more than a bare mention
+s7_4,cyclic,cyclic < 0,900,443,0.9693654266958425,None (B < 1)
+s7_4,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+s7_4,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+s7_4,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+s7_4,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+s7_4,delta_E2N,delta_E2N > 0,900,23,0.026225769669327253,None (B < 1)
+s7_4,delta_E2N,delta_E2N < 0,900,877,38.130434782608695,Strong
+s7_4,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+s7_4,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+s7_4,delta_M2M,delta_M2M > 0,900,897,299.0,Decisive
+s7_4,delta_M2M,delta_M2M < 0,900,3,0.0033444816053511705,None (B < 1)
+s7_4,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+s7_4,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+s7_4,delta_N2E,delta_N2E > 0,900,900,inf,Decisive
+s7_4,delta_N2E,delta_N2E < 0,900,0,0.0,None (B < 1)
+s7_4,delta_N2M,delta_N2M > 0,900,239,0.3615733736762481,None (B < 1)
+s7_4,delta_N2M,delta_N2M < 0,900,661,2.7656903765690375,Not worth more than a bare mention
+s7_4,n2e_minus_e2n,n2e_minus_e2n > 0,900,900,inf,Decisive
+s7_4,n2e_minus_e2n,n2e_minus_e2n < 0,900,0,0.0,None (B < 1)
+s7_4,psi_EM,psi_EM > 0,900,68,0.08173076923076923,None (B < 1)
+s7_4,psi_EM,psi_EM < 0,900,832,12.235294117647058,Strong
+s7_4,psi_EN,psi_EN > 0,900,900,inf,Decisive
+s7_4,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+s7_4,psi_MN,psi_MN > 0,900,900,inf,Decisive
+s7_4,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+s8_2,cyclic,cyclic > 0,900,471,1.097902097902098,Not worth more than a bare mention
+s8_2,cyclic,cyclic < 0,900,429,0.910828025477707,None (B < 1)
+s8_2,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+s8_2,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+s8_2,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+s8_2,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+s8_2,delta_E2N,delta_E2N > 0,900,113,0.14358322744599747,None (B < 1)
+s8_2,delta_E2N,delta_E2N < 0,900,787,6.964601769911504,Substantial
+s8_2,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+s8_2,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+s8_2,delta_M2M,delta_M2M > 0,900,875,35.0,Strong
+s8_2,delta_M2M,delta_M2M < 0,900,25,0.02857142857142857,None (B < 1)
+s8_2,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+s8_2,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+s8_2,delta_N2E,delta_N2E > 0,900,900,inf,Decisive
+s8_2,delta_N2E,delta_N2E < 0,900,0,0.0,None (B < 1)
+s8_2,delta_N2M,delta_N2M > 0,900,39,0.04529616724738676,None (B < 1)
+s8_2,delta_N2M,delta_N2M < 0,900,861,22.076923076923077,Strong
+s8_2,n2e_minus_e2n,n2e_minus_e2n > 0,900,900,inf,Decisive
+s8_2,n2e_minus_e2n,n2e_minus_e2n < 0,900,0,0.0,None (B < 1)
+s8_2,psi_EM,psi_EM > 0,900,61,0.07270560190703218,None (B < 1)
+s8_2,psi_EM,psi_EM < 0,900,839,13.754098360655737,Strong
+s8_2,psi_EN,psi_EN > 0,900,900,inf,Decisive
+s8_2,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+s8_2,psi_MN,psi_MN > 0,900,900,inf,Decisive
+s8_2,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+s8_3,cyclic,cyclic > 0,900,481,1.1479713603818615,Not worth more than a bare mention
+s8_3,cyclic,cyclic < 0,900,419,0.8711018711018711,None (B < 1)
+s8_3,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+s8_3,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+s8_3,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+s8_3,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+s8_3,delta_E2N,delta_E2N > 0,900,97,0.12079701120797011,None (B < 1)
+s8_3,delta_E2N,delta_E2N < 0,900,803,8.278350515463918,Substantial
+s8_3,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+s8_3,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+s8_3,delta_M2M,delta_M2M > 0,900,882,49.0,Strong
+s8_3,delta_M2M,delta_M2M < 0,900,18,0.02040816326530612,None (B < 1)
+s8_3,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+s8_3,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+s8_3,delta_N2E,delta_N2E > 0,900,900,inf,Decisive
+s8_3,delta_N2E,delta_N2E < 0,900,0,0.0,None (B < 1)
+s8_3,delta_N2M,delta_N2M > 0,900,42,0.04895104895104895,None (B < 1)
+s8_3,delta_N2M,delta_N2M < 0,900,858,20.428571428571427,Strong
+s8_3,n2e_minus_e2n,n2e_minus_e2n > 0,900,900,inf,Decisive
+s8_3,n2e_minus_e2n,n2e_minus_e2n < 0,900,0,0.0,None (B < 1)
+s8_3,psi_EM,psi_EM > 0,900,47,0.05509964830011723,None (B < 1)
+s8_3,psi_EM,psi_EM < 0,900,853,18.148936170212767,Strong
+s8_3,psi_EN,psi_EN > 0,900,900,inf,Decisive
+s8_3,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+s8_3,psi_MN,psi_MN > 0,900,900,inf,Decisive
+s8_3,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+s8_4,cyclic,cyclic > 0,900,462,1.0547945205479452,Not worth more than a bare mention
+s8_4,cyclic,cyclic < 0,900,438,0.948051948051948,None (B < 1)
+s8_4,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+s8_4,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+s8_4,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+s8_4,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+s8_4,delta_E2N,delta_E2N > 0,900,121,0.15532734274711169,None (B < 1)
+s8_4,delta_E2N,delta_E2N < 0,900,779,6.43801652892562,Substantial
+s8_4,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+s8_4,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+s8_4,delta_M2M,delta_M2M > 0,900,880,44.0,Strong
+s8_4,delta_M2M,delta_M2M < 0,900,20,0.022727272727272728,None (B < 1)
+s8_4,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+s8_4,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+s8_4,delta_N2E,delta_N2E > 0,900,900,inf,Decisive
+s8_4,delta_N2E,delta_N2E < 0,900,0,0.0,None (B < 1)
+s8_4,delta_N2M,delta_N2M > 0,900,51,0.06007067137809187,None (B < 1)
+s8_4,delta_N2M,delta_N2M < 0,900,849,16.647058823529413,Strong
+s8_4,n2e_minus_e2n,n2e_minus_e2n > 0,900,900,inf,Decisive
+s8_4,n2e_minus_e2n,n2e_minus_e2n < 0,900,0,0.0,None (B < 1)
+s8_4,psi_EM,psi_EM > 0,900,36,0.041666666666666664,None (B < 1)
+s8_4,psi_EM,psi_EM < 0,900,864,24.0,Strong
+s8_4,psi_EN,psi_EN > 0,900,900,inf,Decisive
+s8_4,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+s8_4,psi_MN,psi_MN > 0,900,900,inf,Decisive
+s8_4,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+s9_2,cyclic,cyclic > 0,900,425,0.8947368421052632,None (B < 1)
+s9_2,cyclic,cyclic < 0,900,475,1.1176470588235294,Not worth more than a bare mention
+s9_2,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+s9_2,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+s9_2,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+s9_2,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+s9_2,delta_E2N,delta_E2N > 0,900,119,0.1523687580025608,None (B < 1)
+s9_2,delta_E2N,delta_E2N < 0,900,781,6.563025210084033,Substantial
+s9_2,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+s9_2,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+s9_2,delta_M2M,delta_M2M > 0,900,92,0.11386138613861387,None (B < 1)
+s9_2,delta_M2M,delta_M2M < 0,900,808,8.782608695652174,Substantial
+s9_2,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+s9_2,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+s9_2,delta_N2E,delta_N2E > 0,900,825,11.0,Strong
+s9_2,delta_N2E,delta_N2E < 0,900,75,0.09090909090909091,None (B < 1)
+s9_2,delta_N2M,delta_N2M > 0,900,1,0.0011123470522803114,None (B < 1)
+s9_2,delta_N2M,delta_N2M < 0,900,899,899.0,Decisive
+s9_2,n2e_minus_e2n,n2e_minus_e2n > 0,900,884,55.25,Strong
+s9_2,n2e_minus_e2n,n2e_minus_e2n < 0,900,16,0.01809954751131222,None (B < 1)
+s9_2,psi_EM,psi_EM > 0,900,48,0.056338028169014086,None (B < 1)
+s9_2,psi_EM,psi_EM < 0,900,852,17.75,Strong
+s9_2,psi_EN,psi_EN > 0,900,900,inf,Decisive
+s9_2,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+s9_2,psi_MN,psi_MN > 0,900,900,inf,Decisive
+s9_2,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+s9_3,cyclic,cyclic > 0,900,446,0.9823788546255506,None (B < 1)
+s9_3,cyclic,cyclic < 0,900,454,1.0179372197309418,Not worth more than a bare mention
+s9_3,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+s9_3,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+s9_3,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+s9_3,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+s9_3,delta_E2N,delta_E2N > 0,900,115,0.1464968152866242,None (B < 1)
+s9_3,delta_E2N,delta_E2N < 0,900,785,6.826086956521739,Substantial
+s9_3,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+s9_3,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+s9_3,delta_M2M,delta_M2M > 0,900,74,0.08958837772397095,None (B < 1)
+s9_3,delta_M2M,delta_M2M < 0,900,826,11.162162162162161,Strong
+s9_3,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+s9_3,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+s9_3,delta_N2E,delta_N2E > 0,900,820,10.25,Strong
+s9_3,delta_N2E,delta_N2E < 0,900,80,0.0975609756097561,None (B < 1)
+s9_3,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+s9_3,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+s9_3,n2e_minus_e2n,n2e_minus_e2n > 0,900,885,59.0,Strong
+s9_3,n2e_minus_e2n,n2e_minus_e2n < 0,900,15,0.01694915254237288,None (B < 1)
+s9_3,psi_EM,psi_EM > 0,900,36,0.041666666666666664,None (B < 1)
+s9_3,psi_EM,psi_EM < 0,900,864,24.0,Strong
+s9_3,psi_EN,psi_EN > 0,900,900,inf,Decisive
+s9_3,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+s9_3,psi_MN,psi_MN > 0,900,900,inf,Decisive
+s9_3,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+s9_4,cyclic,cyclic > 0,900,440,0.9565217391304348,None (B < 1)
+s9_4,cyclic,cyclic < 0,900,460,1.0454545454545454,Not worth more than a bare mention
+s9_4,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+s9_4,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+s9_4,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+s9_4,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+s9_4,delta_E2N,delta_E2N > 0,900,106,0.13350125944584382,None (B < 1)
+s9_4,delta_E2N,delta_E2N < 0,900,794,7.490566037735849,Substantial
+s9_4,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+s9_4,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+s9_4,delta_M2M,delta_M2M > 0,900,80,0.0975609756097561,None (B < 1)
+s9_4,delta_M2M,delta_M2M < 0,900,820,10.25,Strong
+s9_4,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+s9_4,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+s9_4,delta_N2E,delta_N2E > 0,900,808,8.782608695652174,Substantial
+s9_4,delta_N2E,delta_N2E < 0,900,92,0.11386138613861387,None (B < 1)
+s9_4,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+s9_4,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+s9_4,n2e_minus_e2n,n2e_minus_e2n > 0,900,884,55.25,Strong
+s9_4,n2e_minus_e2n,n2e_minus_e2n < 0,900,16,0.01809954751131222,None (B < 1)
+s9_4,psi_EM,psi_EM > 0,900,54,0.06382978723404255,None (B < 1)
+s9_4,psi_EM,psi_EM < 0,900,846,15.666666666666666,Strong
+s9_4,psi_EN,psi_EN > 0,900,900,inf,Decisive
+s9_4,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+s9_4,psi_MN,psi_MN > 0,900,900,inf,Decisive
+s9_4,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+spl_6,cyclic,cyclic > 0,900,441,0.9607843137254902,None (B < 1)
+spl_6,cyclic,cyclic < 0,900,459,1.0408163265306123,Not worth more than a bare mention
+spl_6,delta_E2E,delta_E2E > 0,900,773,6.086614173228346,Substantial
+spl_6,delta_E2E,delta_E2E < 0,900,127,0.16429495472186287,None (B < 1)
+spl_6,delta_E2M,delta_E2M > 0,900,25,0.02857142857142857,None (B < 1)
+spl_6,delta_E2M,delta_E2M < 0,900,875,35.0,Strong
+spl_6,delta_E2N,delta_E2N > 0,900,0,0.0,None (B < 1)
+spl_6,delta_E2N,delta_E2N < 0,900,900,inf,Decisive
+spl_6,delta_M2E,delta_M2E > 0,900,124,0.15979381443298968,None (B < 1)
+spl_6,delta_M2E,delta_M2E < 0,900,776,6.258064516129032,Substantial
+spl_6,delta_M2M,delta_M2M > 0,900,0,0.0,None (B < 1)
+spl_6,delta_M2M,delta_M2M < 0,900,900,inf,Decisive
+spl_6,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+spl_6,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+spl_6,delta_N2E,delta_N2E > 0,900,0,0.0,None (B < 1)
+spl_6,delta_N2E,delta_N2E < 0,900,900,inf,Decisive
+spl_6,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+spl_6,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+spl_6,n2e_minus_e2n,n2e_minus_e2n > 0,900,87,0.1070110701107011,None (B < 1)
+spl_6,n2e_minus_e2n,n2e_minus_e2n < 0,900,813,9.344827586206897,Substantial
+spl_6,psi_EM,psi_EM > 0,900,214,0.3119533527696793,None (B < 1)
+spl_6,psi_EM,psi_EM < 0,900,686,3.205607476635514,Substantial
+spl_6,psi_EN,psi_EN > 0,900,900,inf,Decisive
+spl_6,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+spl_6,psi_MN,psi_MN > 0,900,900,inf,Decisive
+spl_6,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+spl_r,cyclic,cyclic > 0,900,463,1.0594965675057209,Not worth more than a bare mention
+spl_r,cyclic,cyclic < 0,900,437,0.9438444924406048,None (B < 1)
+spl_r,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+spl_r,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+spl_r,delta_E2M,delta_E2M > 0,900,838,13.516129032258064,Strong
+spl_r,delta_E2M,delta_E2M < 0,900,62,0.07398568019093078,None (B < 1)
+spl_r,delta_E2N,delta_E2N > 0,900,830,11.857142857142858,Strong
+spl_r,delta_E2N,delta_E2N < 0,900,70,0.08433734939759036,None (B < 1)
+spl_r,delta_M2E,delta_M2E > 0,900,855,19.0,Strong
+spl_r,delta_M2E,delta_M2E < 0,900,45,0.05263157894736842,None (B < 1)
+spl_r,delta_M2M,delta_M2M > 0,900,0,0.0,None (B < 1)
+spl_r,delta_M2M,delta_M2M < 0,900,900,inf,Decisive
+spl_r,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+spl_r,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+spl_r,delta_N2E,delta_N2E > 0,900,402,0.8072289156626506,None (B < 1)
+spl_r,delta_N2E,delta_N2E < 0,900,498,1.2388059701492538,Not worth more than a bare mention
+spl_r,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+spl_r,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+spl_r,n2e_minus_e2n,n2e_minus_e2n > 0,900,80,0.0975609756097561,None (B < 1)
+spl_r,n2e_minus_e2n,n2e_minus_e2n < 0,900,820,10.25,Strong
+spl_r,psi_EM,psi_EM > 0,900,1,0.0011123470522803114,None (B < 1)
+spl_r,psi_EM,psi_EM < 0,900,899,899.0,Decisive
+spl_r,psi_EN,psi_EN > 0,900,894,149.0,Decisive
+spl_r,psi_EN,psi_EN < 0,900,6,0.006711409395973154,None (B < 1)
+spl_r,psi_MN,psi_MN > 0,900,900,inf,Decisive
+spl_r,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+t120_6,cyclic,cyclic > 0,900,473,1.1077283372365339,Not worth more than a bare mention
+t120_6,cyclic,cyclic < 0,900,427,0.9027484143763214,None (B < 1)
+t120_6,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+t120_6,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+t120_6,delta_E2M,delta_E2M > 0,900,817,9.843373493975903,Substantial
+t120_6,delta_E2M,delta_E2M < 0,900,83,0.10159118727050184,None (B < 1)
+t120_6,delta_E2N,delta_E2N > 0,900,24,0.0273972602739726,None (B < 1)
+t120_6,delta_E2N,delta_E2N < 0,900,876,36.5,Strong
+t120_6,delta_M2E,delta_M2E > 0,900,798,7.823529411764706,Substantial
+t120_6,delta_M2E,delta_M2E < 0,900,102,0.12781954887218044,None (B < 1)
+t120_6,delta_M2M,delta_M2M > 0,900,1,0.0011123470522803114,None (B < 1)
+t120_6,delta_M2M,delta_M2M < 0,900,899,899.0,Decisive
+t120_6,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+t120_6,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+t120_6,delta_N2E,delta_N2E > 0,900,0,0.0,None (B < 1)
+t120_6,delta_N2E,delta_N2E < 0,900,900,inf,Decisive
+t120_6,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+t120_6,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+t120_6,n2e_minus_e2n,n2e_minus_e2n > 0,900,21,0.023890784982935155,None (B < 1)
+t120_6,n2e_minus_e2n,n2e_minus_e2n < 0,900,879,41.857142857142854,Strong
+t120_6,psi_EM,psi_EM > 0,900,51,0.06007067137809187,None (B < 1)
+t120_6,psi_EM,psi_EM < 0,900,849,16.647058823529413,Strong
+t120_6,psi_EN,psi_EN > 0,900,900,inf,Decisive
+t120_6,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+t120_6,psi_MN,psi_MN > 0,900,900,inf,Decisive
+t120_6,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+t120_r,cyclic,cyclic > 0,900,506,1.284263959390863,Not worth more than a bare mention
+t120_r,cyclic,cyclic < 0,900,394,0.7786561264822134,None (B < 1)
+t120_r,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+t120_r,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+t120_r,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+t120_r,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+t120_r,delta_E2N,delta_E2N > 0,900,900,inf,Decisive
+t120_r,delta_E2N,delta_E2N < 0,900,0,0.0,None (B < 1)
+t120_r,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+t120_r,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+t120_r,delta_M2M,delta_M2M > 0,900,94,0.11662531017369727,None (B < 1)
+t120_r,delta_M2M,delta_M2M < 0,900,806,8.574468085106384,Substantial
+t120_r,delta_M2N,delta_M2N > 0,900,308,0.5202702702702703,None (B < 1)
+t120_r,delta_M2N,delta_M2N < 0,900,592,1.922077922077922,Not worth more than a bare mention
+t120_r,delta_N2E,delta_N2E > 0,900,865,24.714285714285715,Strong
+t120_r,delta_N2E,delta_N2E < 0,900,35,0.04046242774566474,None (B < 1)
+t120_r,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+t120_r,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+t120_r,n2e_minus_e2n,n2e_minus_e2n > 0,900,19,0.021566401816118047,None (B < 1)
+t120_r,n2e_minus_e2n,n2e_minus_e2n < 0,900,881,46.36842105263158,Strong
+t120_r,psi_EM,psi_EM > 0,900,0,0.0,None (B < 1)
+t120_r,psi_EM,psi_EM < 0,900,900,inf,Decisive
+t120_r,psi_EN,psi_EN > 0,900,704,3.5918367346938775,Substantial
+t120_r,psi_EN,psi_EN < 0,900,196,0.2784090909090909,None (B < 1)
+t120_r,psi_MN,psi_MN > 0,900,894,149.0,Decisive
+t120_r,psi_MN,psi_MN < 0,900,6,0.006711409395973154,None (B < 1)
+t20_6,cyclic,cyclic > 0,900,601,2.0100334448160537,Not worth more than a bare mention
+t20_6,cyclic,cyclic < 0,900,299,0.49750415973377704,None (B < 1)
+t20_6,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+t20_6,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+t20_6,delta_E2M,delta_E2M > 0,900,891,99.0,Strong
+t20_6,delta_E2M,delta_E2M < 0,900,9,0.010101010101010102,None (B < 1)
+t20_6,delta_E2N,delta_E2N > 0,900,49,0.057579318448883664,None (B < 1)
+t20_6,delta_E2N,delta_E2N < 0,900,851,17.367346938775512,Strong
+t20_6,delta_M2E,delta_M2E > 0,900,887,68.23076923076923,Strong
+t20_6,delta_M2E,delta_M2E < 0,900,13,0.014656144306651634,None (B < 1)
+t20_6,delta_M2M,delta_M2M > 0,900,4,0.004464285714285714,None (B < 1)
+t20_6,delta_M2M,delta_M2M < 0,900,896,224.0,Decisive
+t20_6,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+t20_6,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+t20_6,delta_N2E,delta_N2E > 0,900,68,0.08173076923076923,None (B < 1)
+t20_6,delta_N2E,delta_N2E < 0,900,832,12.235294117647058,Strong
+t20_6,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+t20_6,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+t20_6,n2e_minus_e2n,n2e_minus_e2n > 0,900,310,0.5254237288135594,None (B < 1)
+t20_6,n2e_minus_e2n,n2e_minus_e2n < 0,900,590,1.903225806451613,Not worth more than a bare mention
+t20_6,psi_EM,psi_EM > 0,900,62,0.07398568019093078,None (B < 1)
+t20_6,psi_EM,psi_EM < 0,900,838,13.516129032258064,Strong
+t20_6,psi_EN,psi_EN > 0,900,900,inf,Decisive
+t20_6,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+t20_6,psi_MN,psi_MN > 0,900,900,inf,Decisive
+t20_6,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)
+t20_r,cyclic,cyclic > 0,900,581,1.8213166144200628,Not worth more than a bare mention
+t20_r,cyclic,cyclic < 0,900,319,0.5490533562822719,None (B < 1)
+t20_r,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+t20_r,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+t20_r,delta_E2M,delta_E2M > 0,900,900,inf,Decisive
+t20_r,delta_E2M,delta_E2M < 0,900,0,0.0,None (B < 1)
+t20_r,delta_E2N,delta_E2N > 0,900,900,inf,Decisive
+t20_r,delta_E2N,delta_E2N < 0,900,0,0.0,None (B < 1)
+t20_r,delta_M2E,delta_M2E > 0,900,900,inf,Decisive
+t20_r,delta_M2E,delta_M2E < 0,900,0,0.0,None (B < 1)
+t20_r,delta_M2M,delta_M2M > 0,900,290,0.47540983606557374,None (B < 1)
+t20_r,delta_M2M,delta_M2M < 0,900,610,2.103448275862069,Not worth more than a bare mention
+t20_r,delta_M2N,delta_M2N > 0,900,195,0.2765957446808511,None (B < 1)
+t20_r,delta_M2N,delta_M2N < 0,900,705,3.6153846153846154,Substantial
+t20_r,delta_N2E,delta_N2E > 0,900,899,899.0,Decisive
+t20_r,delta_N2E,delta_N2E < 0,900,1,0.0011123470522803114,None (B < 1)
+t20_r,delta_N2M,delta_N2M > 0,900,19,0.021566401816118047,None (B < 1)
+t20_r,delta_N2M,delta_N2M < 0,900,881,46.36842105263158,Strong
+t20_r,n2e_minus_e2n,n2e_minus_e2n > 0,900,290,0.47540983606557374,None (B < 1)
+t20_r,n2e_minus_e2n,n2e_minus_e2n < 0,900,610,2.103448275862069,Not worth more than a bare mention
+t20_r,psi_EM,psi_EM > 0,900,0,0.0,None (B < 1)
+t20_r,psi_EM,psi_EM < 0,900,900,inf,Decisive
+t20_r,psi_EN,psi_EN > 0,900,599,1.9900332225913622,Not worth more than a bare mention
+t20_r,psi_EN,psi_EN < 0,900,301,0.5025041736227045,None (B < 1)
+t20_r,psi_MN,psi_MN > 0,900,892,111.5,Decisive
+t20_r,psi_MN,psi_MN < 0,900,8,0.008968609865470852,None (B < 1)
+typ_6,cyclic,cyclic > 0,900,436,0.9396551724137931,None (B < 1)
+typ_6,cyclic,cyclic < 0,900,464,1.0642201834862386,Not worth more than a bare mention
+typ_6,delta_E2E,delta_E2E > 0,900,900,inf,Decisive
+typ_6,delta_E2E,delta_E2E < 0,900,0,0.0,None (B < 1)
+typ_6,delta_E2M,delta_E2M > 0,900,886,63.285714285714285,Strong
+typ_6,delta_E2M,delta_E2M < 0,900,14,0.01580135440180587,None (B < 1)
+typ_6,delta_E2N,delta_E2N > 0,900,106,0.13350125944584382,None (B < 1)
+typ_6,delta_E2N,delta_E2N < 0,900,794,7.490566037735849,Substantial
+typ_6,delta_M2E,delta_M2E > 0,900,878,39.90909090909091,Strong
+typ_6,delta_M2E,delta_M2E < 0,900,22,0.025056947608200455,None (B < 1)
+typ_6,delta_M2M,delta_M2M > 0,900,2,0.0022271714922048997,None (B < 1)
+typ_6,delta_M2M,delta_M2M < 0,900,898,449.0,Decisive
+typ_6,delta_M2N,delta_M2N > 0,900,0,0.0,None (B < 1)
+typ_6,delta_M2N,delta_M2N < 0,900,900,inf,Decisive
+typ_6,delta_N2E,delta_N2E > 0,900,9,0.010101010101010102,None (B < 1)
+typ_6,delta_N2E,delta_N2E < 0,900,891,99.0,Strong
+typ_6,delta_N2M,delta_N2M > 0,900,0,0.0,None (B < 1)
+typ_6,delta_N2M,delta_N2M < 0,900,900,inf,Decisive
+typ_6,n2e_minus_e2n,n2e_minus_e2n > 0,900,42,0.04895104895104895,None (B < 1)
+typ_6,n2e_minus_e2n,n2e_minus_e2n < 0,900,858,20.428571428571427,Strong
+typ_6,psi_EM,psi_EM > 0,900,56,0.06635071090047394,None (B < 1)
+typ_6,psi_EM,psi_EM < 0,900,844,15.071428571428571,Strong
+typ_6,psi_EN,psi_EN > 0,900,900,inf,Decisive
+typ_6,psi_EN,psi_EN < 0,900,0,0.0,None (B < 1)
+typ_6,psi_MN,psi_MN > 0,900,900,inf,Decisive
+typ_6,psi_MN,psi_MN < 0,900,0,0.0,None (B < 1)

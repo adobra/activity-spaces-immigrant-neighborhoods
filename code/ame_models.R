@@ -9,6 +9,11 @@
 # Each model can take from several minutes to an hour, depending on the computer. Every model is saved as soon as it
 # finishes, and a re-run skips models already fitted (delete a model's .rds file to refit it), so re-running the
 # script after all six are saved only rebuilds the summaries below, in under a minute.
+# With AME_DIAG=1 in the environment, as in
+#   AME_DIAG=1 Rscript code/ame_models.R ...
+# the fits redraw the diagonal of the latent matrix at every iteration (see the change to amen::ame below), and the
+# fits and outputs go to diag/ under the private folder and under Analysis, so the earlier ones are kept.
+# code/run_diag_refits.sh runs every such fit.
 #
 # Inputs (written by ame_inputs.py)
 #   ~/safegraph2_data/derived/ame/theta_397.csv           outcome matrix (SafeGraph-derived, kept outside Dropbox)
@@ -60,15 +65,18 @@ for (p in c("amen", "coda")) {
 }
 P <- path.expand(CONFIG$project)
 Q <- path.expand(CONFIG$private)
-OUT <- file.path(P, "Analysis", "ame")
-FIG <- file.path(OUT, "figures")
-FITS <- file.path(Q, "fits")
-for (d in c(OUT, FIG, FITS)) dir.create(d, recursive = TRUE, showWarnings = FALSE)
-if (grepl("dropbox", tolower(Q))) stop("CONFIG$private is inside Dropbox; SafeGraph-derived files must stay outside it.")
+OUT <- file.path(P, "Analysis", "ame")                                  # inputs in OUT/inputs
+DIAG <- Sys.getenv("AME_DIAG") == "1"                                   # change 3 to amen::ame below
+RES <- if (DIAG) file.path(P, "Analysis", "diag", "ame") else OUT       # summaries and figures
+QR <- if (DIAG) file.path(dirname(Q), "diag", "ame") else Q             # fits and tract effects
+FIG <- file.path(RES, "figures")
+FITS <- file.path(QR, "fits")
+for (d in c(RES, FIG, FITS)) dir.create(d, recursive = TRUE, showWarnings = FALSE)
+if (grepl("dropbox", tolower(QR))) stop("CONFIG$private is inside Dropbox; SafeGraph-derived files must stay outside it.")
 say <- function(...) message(sprintf(...))
 
-# Two changes to a local copy of amen::ame; nothing else in the sampler changes and no random numbers are added, so a
-# fit with the same seed gives the same draws as before.
+# Two changes to a local copy of amen::ame, and a third with AME_DIAG=1. The first two change nothing else in the
+# sampler and add no random numbers, so a fit with the same seed gives the same draws as before.
 #  1. amen 1.4.x sets the tobit starting values with `!is.na(Z) && Z<0`, an `&&` on a whole matrix, which R 4.3 and
 #     later reject ("'length = ...' in coercion to 'logical(1)'"); that `&&` becomes `&` (for non-negative Y the
 #     corrected line selects no entries, as intended).
@@ -89,9 +97,17 @@ patch_line <- function(src, pattern, before = "", after = "") {
 src <- patch_line(src, "^\\s*APS\\s*<-\\s*BPS\\s*<-", after = "; ADRAWS <- NULL; BDRAWS <- NULL")
 src <- patch_line(src, "^\\s*APS\\s*<-\\s*APS\\s*\\+\\s*a\\s*$", after = "; ADRAWS <- rbind(ADRAWS, a); BDRAWS <- rbind(BDRAWS, b)")
 src <- patch_line(src, "^\\s*class\\(fit\\)\\s*<-", before = "fit$ADRAWS <- ADRAWS; fit$BDRAWS <- BDRAWS; ")
+#  3. With AME_DIAG=1 only: the tobit sampler treats the diagonal of Z as missing data. A tract paired with itself has no
+#     outcome, and amen's tobit update (rZ_tob_fc) never changes the diagonal of Z, which keeps its starting value (the
+#     mean outcome plus the row and column means of the tract) for the whole run and acts as fixed data. After every
+#     tobit update the diagonal is drawn from its model distribution, normal with mean diag(EZ) and variance
+#     s2 (1 + rho), as amen does for its normal family (code/review5/review5_diag_refit.R tests this change).
+if (DIAG) src <- patch_line(src, "^\\s*Z\\s*<-\\s*rZ_tob_fc\\(",
+                            after = "; diag(Z) <- rnorm(nrow(Z), diag(EZ), sqrt(s2 * (1 + rho)))")
 AME <- eval(parse(text = src), envir = asNamespace("amen"))
-say("Using a copy of amen::ame that keeps the sender and receiver effects of each saved iteration%s.",
-    if (PATCHED) ", with the tobit starting-value line fixed for R >= 4.3 (&& -> &)" else "")
+say("Using a copy of amen::ame that keeps the sender and receiver effects of each saved iteration%s%s.",
+    if (PATCHED) ", with the tobit starting-value line fixed for R >= 4.3 (&& -> &)" else "",
+    if (DIAG) ", with the diagonal of Z redrawn at every iteration (fits and outputs in diag/)" else "")
 
 # ---- data -------------------------------------------------------------------------------------------------------
 raw <- read.csv(file.path(Q, "theta_397.csv"), check.names = FALSE, colClasses = "character")
@@ -227,11 +243,11 @@ for (k in seq_along(SPECS)) {
   dev.off()
 }
 S <- do.call(rbind, summ)
-write.csv(S, file.path(OUT, "posterior_summaries.csv"), row.names = FALSE)
-con <- gzfile(file.path(OUT, "posterior_draws.csv.gz"), "w")
+write.csv(S, file.path(RES, "posterior_summaries.csv"), row.names = FALSE)
+con <- gzfile(file.path(RES, "posterior_draws.csv.gz"), "w")
 write.csv(do.call(rbind, draws), con, row.names = FALSE)
 close(con)
-write.csv(do.call(rbind, eff), file.path(Q, "tract_effects.csv"), row.names = FALSE)   # tract-level, kept with the fits
+write.csv(do.call(rbind, eff), file.path(QR, "tract_effects.csv"), row.names = FALSE)   # tract-level, kept with the fits
 
 # ---- Table 2 ---------------------------------------------------------------------------------------------------
 # The manuscript's table and coefficient figure come from ame_from_rds.py and ame_report.py, which report the
@@ -244,12 +260,13 @@ info <- c(sprintf("Run finished: %s", format(Sys.time(), "%Y-%m-%d %H:%M")),
           sprintf("family = %s, floor = %g, nscan = %d, burn = %d, odens = %d, seed = %d", CONFIG$family, CONFIG$floor,
                   CONFIG$nscan, CONFIG$burn, CONFIG$odens, CONFIG$seed),
           sprintf("amen::ame tobit starting-value fix (&& -> &) applied: %s", PATCHED),
+          sprintf("diagonal of Z redrawn at every iteration (AME_DIAG=1): %s", DIAG),
           sprintf("tracts = %d, tract pairs = %d, censored pairs = %d", n, pairs_obs, pairs_cens),
           sprintf("minutes per model: %s", paste(sprintf("%s %.1f", names(mins), mins), collapse = "; ")),
           sprintf("correlation of observed and posterior mean fitted values: %s",
                   paste(sprintf("%s %.3f", names(rfit), rfit), collapse = "; ")),
           sprintf("lowest effective sample size: %.0f; largest |Geweke z|: %.2f",
                   min(S$ess, na.rm = TRUE), max(abs(S$geweke_z), na.rm = TRUE)))
-writeLines(info, file.path(OUT, "run_info.txt"))
+writeLines(info, file.path(RES, "run_info.txt"))
 say("%s", paste(info, collapse = "\n"))
-say("Done. Next: python3 code/ame_from_rds.py %s Analysis/ame", FITS)
+say("Done. Next: python3 code/ame_from_rds.py %s %s", FITS, if (DIAG) "Analysis/diag/ame" else "Analysis/ame")

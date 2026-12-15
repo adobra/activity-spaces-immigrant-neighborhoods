@@ -1,0 +1,10 @@
+{
+ "tableG_devices": {
+  "cpt30": 67939,
+  "cpt60_min5": 46635,
+  "cpt60_min10": 36427,
+  "cpt60_min25": 26650,
+  "cpt60_check": 75314
+ },
+ "check_theta_all_vs_cpt60": 1.5395989337863014e-06
+}

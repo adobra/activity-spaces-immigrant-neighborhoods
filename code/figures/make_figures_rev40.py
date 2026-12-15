@@ -1,6 +1,12 @@
-"""make_figures_rev11.py - figures and maps for the revised manuscript (PLOS ONE sizes: 7.5 in wide at most).
+"""make_figures_rev40.py - maps and S2 figures for revision 40 (from make_figures_rev32.py, PLOS ONE sizes).
+Revision 40 (review 7): Fig 2B and the exposure maps are titled "Seattle, the inner Eastside, and south King County"; the
+exposure map draws the whole county as a panel D of its own, below panel C, instead of an inset that hid tracts; the
+class within 0.5 points is the lightest of the diverging scale, and every class limit is labeled; the y axis of the
+Facebook figure is marked as logarithmic.
+Main text: the map of tract types (Fig 2) and the exposure maps (Fig 5). S2 Appendix: devices and residents (Fig C),
+agreement with Neighborhood Patterns Plus (Fig D), and Facebook ties (Fig F). Figs 3, 4, and 6: figs_rev40.py.
 
-Run:  python3 make_figures_rev11.py PROJECT_DIR OUT_DIR
+Run:  python3 make_figures_rev40.py PROJECT_DIR OUT_DIR
   PROJECT_DIR  the project folder (reads Data/tiger, Analysis/exposure, Analysis/ame, Data/Facebook ...)
 Also reads Analysis/sensitivity/benchmarks_by_tract.csv and robustness_tract.json (robustness_tract.py) for the
 gravity benchmark of the exposure map and of the figure of trips out and visitors in, and benchmarks_by_tract_rev8.csv
@@ -27,7 +33,7 @@ import plosfig
 from matplotlib.patheffects import withStroke
 
 INK, INK2, GRID, AXIS = '#191919', '#666666', '#e7e7e7', '#c2c2c2'
-COL = {'enclave': '#257de0', 'mixed': '#f47230', 'native': '#00b894'}
+COL, FILL, EDGE = plosfig.COL, plosfig.FILL, plosfig.EDGE
 NAME = {'enclave': 'Enclave', 'mixed': 'Mixed', 'native': 'Native'}
 BLUES = ['#cce3fd', '#9dc8f7', '#6aabf1', '#338ced', '#2370cd', '#1757ac', '#0e3d7e']
 DIVERGE = ['#0f4a96', '#2370cd', '#6aabf1', '#b6d5f8', '#efefef', '#f6c1bd', '#ef8a84', '#e0484a', '#a8282a']
@@ -165,176 +171,130 @@ def plain_log(axis, ticks):
     axis.set_major_locator(FixedLocator(ticks)); axis.set_minor_locator(NullLocator())
     axis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f'{v:,.0f}' if v >= 1 else f'{v:g}'))
 rate = 1000 * t.devices / t['pop']
-fig = plt.figure(figsize=(6.5, 3.4))
-ax2 = fig.add_axes([0.0, 0.16, 0.47, 0.80])
-bounds = [0, 20, 25, 30, 35, 45, 1000]
-cm = ListedColormap(BLUES[1:])
-norm = BoundaryNorm(bounds, cm.N)
-draw_map(ax2, colorize(rate.to_dict(), cm, norm))
-label_places(ax2, [p for p in PLACES_COUNTY if p[0] in ('Seattle', 'Bellevue', 'Kent', 'Federal Way', 'North Bend', 'Enumclaw')])
-scale_bar(ax2, 10, xfrac=0.62, yfrac=0.04)
-cax = fig.add_axes([0.07, 0.11, 0.33, 0.028])
-cbm = plt.cm.ScalarMappable(norm=norm, cmap=cm)
-cb_ = fig.colorbar(cbm, cax=cax, orientation='horizontal', ticks=bounds[:-1], spacing='uniform')
-cb_.ax.set_xticklabels(['0', '20', '25', '30', '35', '45+'])
-cb_.set_label('Devices per 1,000 residents', color=INK2); cb_.outline.set_visible(False)
-panel_letter(ax2, 'A', x=0.04, y=0.97)
-ax = fig.add_axes([0.58, 0.16, 0.40, 0.76])
+fig = plt.figure(figsize=(6.5, 3.1))
+ax = fig.add_axes([0.10, 0.17, 0.37, 0.75])
 for g in ('enclave', 'mixed', 'native'):
     d = t[t.group == g]
-    ax.scatter(100 * d.pi, 1000 * d.devices / d['pop'], s=10, color=COL[g], edgecolor='white', linewidth=0.3,
-               label=NAME[g], zorder=3)
-x_, y_ = 100 * t.pi, np.log(rate)
-bb1, bb0 = np.polyfit(x_, y_, 1)
-xx = np.linspace(x_.min(), x_.max(), 50)
-ax.plot(xx, np.exp(bb0 + bb1 * xx), color=INK2, lw=1, zorder=2)
-ax.set_yscale('log'); plain_log(ax.yaxis, [10, 20, 30, 50, 100, 200, 500])
-ax.set_ylim(8, max(600, rate.max() * 1.1))
-ax.set_xlabel('Foreign-born share of residents (%)'); ax.set_ylabel('Devices per 1,000 residents (log scale)')
-ax.grid(color=GRID, lw=0.6); ax.set_axisbelow(True)
-for sp in ('top', 'right'):
-    ax.spines[sp].set_visible(False)
-rho = pd.Series(rate.values).corr(pd.Series(t.pi.values), method='spearman')
-ax.text(0.97, 0.95, 'Rank correlation %.2f' % rho, transform=ax.transAxes, color=INK, va='top', ha='right')
-ax.legend(loc='upper left', handletextpad=0.2, borderaxespad=0.2)
-panel_letter(ax, 'B', x=-0.16)
-save(fig, 'fig_coverage')
-by = rate.groupby(t.group).median()
-print('coverage: devices per 1,000 residents, median by type: enclave %.1f, mixed %.1f, native %.1f; Spearman with '
-      'foreign-born share %.3f; slope of log rate per point %.4f' % (by['enclave'], by['mixed'], by['native'], rho, bb1))
-fig = plt.figure(figsize=(3.7, 3.2))
-ax = fig.add_axes([0.20, 0.16, 0.76, 0.80])
-for g in ('enclave', 'mixed', 'native'):
-    d = t[t.group == g]
-    ax.scatter(d['pop'], d.devices, s=9, color=COL[g], edgecolor='white', linewidth=0.3, label=NAME[g], zorder=3)
+    ax.scatter(d['pop'], d.devices, s=9, color=COL[g], edgecolor=EDGE[g], linewidth=0.3, label=NAME[g], zorder=3)
 ax.set_xscale('log'); ax.set_yscale('log')
 plain_log(ax.xaxis, [1000, 2000, 5000, 10000]); plain_log(ax.yaxis, [30, 100, 300, 1000, 3000])
 lx, ly = np.log(t['pop']), np.log(t.devices)
 b1, b0 = np.polyfit(lx, ly, 1); r = np.corrcoef(lx, ly)[0, 1]
 xx = np.linspace(lx.min(), lx.max(), 50)
 ax.plot(np.exp(xx), np.exp(b0 + b1 * xx), color=INK2, lw=1, zorder=2)
-ax.set_xlabel('Residents (ACS 2015–2019)'); ax.set_ylabel('Devices with a home in the tract')
+ax.set_xlabel('Residents (ACS 2015\u20132019, log scale)'); ax.set_ylabel('Devices with a home in the tract (log scale)')
 ax.grid(color=GRID, lw=0.6); ax.set_axisbelow(True)
 for sp in ('top', 'right'):
     ax.spines[sp].set_visible(False)
-ax.text(0.03, 0.95, 'r = %.2f (log scales)' % r, transform=ax.transAxes, color=INK, va='top')
+ax.text(0.03, 0.96, 'r = %.2f (logarithms)' % r, transform=ax.transAxes, color=INK, va='top')
 ax.legend(loc='lower right', handletextpad=0.2, borderaxespad=0.2)
+panel_letter(ax, 'A', x=-0.16)
+ax = fig.add_axes([0.61, 0.17, 0.37, 0.75])
+for g in ('enclave', 'mixed', 'native'):
+    d = t[t.group == g]
+    ax.scatter(100 * d.pi, 1000 * d.devices / d['pop'], s=9, color=COL[g], edgecolor=EDGE[g], linewidth=0.3, zorder=3)
+x_, y_ = 100 * t.pi, np.log(rate)
+bb1, bb0 = np.polyfit(x_, y_, 1)
+xx = np.linspace(x_.min(), x_.max(), 50)
+ax.plot(xx, np.exp(bb0 + bb1 * xx), color=INK2, lw=1, zorder=2)
+ax.set_yscale('log'); plain_log(ax.yaxis, [10, 20, 30, 50, 100, 200, 500])
+ax.set_ylim(min(8, rate.min() * 0.85), max(600, rate.max() * 1.1))
+ax.set_xlabel('Foreign-born share of residents (%)'); ax.set_ylabel('Devices per 1,000 residents (log scale)')
+ax.grid(color=GRID, lw=0.6); ax.set_axisbelow(True)
+for sp in ('top', 'right'):
+    ax.spines[sp].set_visible(False)
+rho = pd.Series(rate.values).corr(pd.Series(t.pi.values), method='spearman')
+ax.text(0.97, 0.96, 'Rank correlation %.2f' % rho, transform=ax.transAxes, color=INK, va='top', ha='right')
+panel_letter(ax, 'B', x=-0.16)
 save(fig, 'figS2_devices_residents')
-print('devices vs residents: r(log) = %.3f, slope %.2f; devices per 1,000 residents: median %.1f, IQR %.1f-%.1f'
-      % (r, b1, rate.median(), rate.quantile(.25), rate.quantile(.75)))
+by = rate.groupby(t.group).median()
+print('devices vs residents: r(log) = %.3f, slope %.2f; coverage median by type: enclave %.1f, mixed %.1f, native %.1f; '
+      'Spearman with foreign-born share %.3f; max %.0f, median %.1f'
+      % (r, b1, by['enclave'], by['mixed'], by['native'], rho, rate.max(), rate.median()))
 
 # ---- Fig: tract types -----------------------------------------------------------------------------------------------------
 fig = plt.figure(figsize=(6.5, 4.0))
 ax = fig.add_axes([0.0, 0.02, 0.62, 0.86])
-draw_map(ax, {g: COL[v] for g, v in t.group.items()})
+draw_map(ax, {g: FILL[v] for g, v in t.group.items()})
 ax.set_title('A  King County', fontsize=9, fontweight='bold', loc='left', pad=2)
 ax.plot([-122.46 * KX, -121.98 * KX, -121.98 * KX, -122.46 * KX, -122.46 * KX], [47.33, 47.33, 47.78, 47.78, 47.33],
         color=INK2, lw=0.8, ls='--')
 label_places(ax, [p for p in PLACES_COUNTY if p[0] not in ('Bellevue', 'Renton', 'Redmond')])
 scale_bar(ax, 10, xfrac=0.62, yfrac=0.04)
 axz = fig.add_axes([0.63, 0.02, 0.37, 0.86])
-draw_map(axz, {g: COL[v] for g, v in t.group.items()}, lw=0.25)
+draw_map(axz, {g: FILL[v] for g, v in t.group.items()}, lw=0.25)
 zoom_box(axz)
 label_places(axz, PLACES_ZOOM)
 scale_bar(axz, 5, xfrac=0.06, yfrac=0.03)
-axz.set_title('B  Seattle and the inner Eastside', fontsize=9, fontweight='bold', loc='left', pad=2)
-handles = [plt.Line2D([], [], marker='s', ls='', markersize=8, color=COL[g],
+axz.set_title('B  Seattle, the inner Eastside,\n    and south King County', fontsize=9, fontweight='bold', loc='left', pad=2)
+handles = [plt.Line2D([], [], marker='s', ls='', markersize=8, color=FILL[g], markeredgecolor=EDGE[g], markeredgewidth=0.5,
                       label='%s (%d tracts)' % (NAME[g], (t.group == g).sum())) for g in ('enclave', 'mixed', 'native')]
 fig.legend(handles=handles, loc='upper center', ncol=3, bbox_to_anchor=(0.5, 1.0), handletextpad=0.3,
            columnspacing=1.5)
 save(fig, 'fig_map_tract_types')
 
 # ---- Fig: exposure maps -------------------------------------------------------------------------------------------------
-fig = plt.figure(figsize=(6.5, 3.9))
+fig = plt.figure(figsize=(6.5, 4.75))
 w = 0.325
 bounds = [0, 0.10, 0.15, 0.20, 0.25, 0.30, 0.40, 0.70]
 cms = ListedColormap(BLUES)
 nrm = BoundaryNorm(bounds, cms.N)
 specs = [('res', 'A  Where residents live'), ('away', 'B  Where residents spend time\n    away from home')]
 for i, (k, title) in enumerate(specs):
-    ax = fig.add_axes([0.005 + i * (w + 0.008), 0.19, w, 0.70])
+    ax = fig.add_axes([0.005 + i * (w + 0.008), 0.335, w, 0.585])
     draw_map(ax, colorize(t[k].to_dict(), cms, nrm), lw=0.2)
     zoom_box(ax)
     ax.set_title(title, fontsize=8.5, fontweight='bold', loc='left', pad=3)
     if i == 0:
         label_places(ax, [p for p in PLACES_ZOOM if p[0] in ('Seattle', 'Bellevue', 'Redmond', 'Renton', 'Burien', 'Kent')])
         scale_bar(ax, 5, xfrac=0.06, yfrac=0.03)
-cax = fig.add_axes([0.06, 0.12, 0.55, 0.03])
+cax = fig.add_axes([0.06, 0.255, 0.55, 0.025])
 cb_ = fig.colorbar(plt.cm.ScalarMappable(norm=nrm, cmap=cms), cax=cax, orientation='horizontal', ticks=bounds,
                    spacing='uniform')
 cb_.ax.set_xticklabels(['0%', '10%', '15%', '20%', '25%', '30%', '40%', '70%'])
 cb_.set_label('Foreign-born share', color=INK2); cb_.outline.set_visible(False)
 dep = 100 * (t.away - t.grav_out)
-dbounds = [-10, -6, -4, -2, -0.5, 0.5, 2, 4, 6, 10]
-DIV = list(DIVERGE); DIV[4] = '#d4d4d4'      # neutral class in gray, apart from the white lakes
-cmd = ListedColormap(DIV)
+# departures: green where the places visited are less foreign-born than the gravity benchmark predicts, purple where more
+# (ColorBrewer PRGn), gray within 0.5 points; no tract departs by 6 points or more upward, so the scale stops at +6
+assert dep.max() < 6 and dep.min() > -10, (dep.min(), dep.max())
+dbounds = [-10, -6, -4, -2, -0.5, 0.5, 2, 4, 6]
+DIVPG = ['#1b7837', '#5aae61', '#a6dba0', '#d9f0d3', '#f2f2f2', '#e7d4e8', '#c2a5cf', '#9970ab']
+cmd = ListedColormap(DIVPG)
 nd = BoundaryNorm(dbounds, cmd.N)
-ax = fig.add_axes([0.005 + 2 * (w + 0.008), 0.19, w, 0.70])
-draw_map(ax, colorize(dep.clip(-9.99, 9.99).to_dict(), cmd, nd), lw=0.2)
+ax = fig.add_axes([0.005 + 2 * (w + 0.008), 0.335, w, 0.585])
+draw_map(ax, colorize(dep.to_dict(), cmd, nd), lw=0.2)
+for g in t.index[t.group == 'enclave']:
+    if g in PATHS:
+        ax.add_patch(PathPatch(PATHS[g], facecolor='none', edgecolor=INK, linewidth=0.55, zorder=2.5))
 zoom_box(ax)
+label_places(ax, [p for p in PLACES_ZOOM if p[0] in ('Kirkland', 'Bellevue', 'Redmond')])
 ax.set_title('C  Away from home, minus\n    the gravity benchmark', fontsize=8.5, fontweight='bold', loc='left', pad=3)
-cax = fig.add_axes([0.685, 0.12, 0.30, 0.03])
-cb_ = fig.colorbar(plt.cm.ScalarMappable(norm=nd, cmap=cmd), cax=cax, orientation='horizontal',
-                   ticks=[-6, -2, -0.5, 0.5, 2, 6], spacing='uniform')
-cb_.ax.set_xticklabels(['−6', '−2', '', '', '+2', '+6'])
-cb_.ax.text(0.5, 1.35, '±0.5', transform=cb_.ax.transAxes, ha='center', va='bottom', color=INK2)
+# panel D: the whole county, departures as in C, with the area of panels A to C dashed as in Fig 2A
+axi = fig.add_axes([0.805, 0.0, 0.19, 0.158])
+draw_map(axi, colorize(dep.to_dict(), cmd, nd), lw=0.03)
+for g in t.index[t.group == 'enclave']:
+    if g in PATHS:
+        axi.add_patch(PathPatch(PATHS[g], facecolor='none', edgecolor=INK, linewidth=0.2, zorder=2.5))
+axi.plot([-122.46 * KX, -121.98 * KX, -121.98 * KX, -122.46 * KX, -122.46 * KX], [47.33, 47.33, 47.78, 47.78, 47.33],
+         color=INK2, lw=0.8, ls='--', zorder=6)
+fig.text(0.685, 0.135, 'D  Whole\n    county', fontsize=8.5, fontweight='bold', color=INK, va='top', linespacing=1.1)
+cax = fig.add_axes([0.685, 0.255, 0.30, 0.025])
+cb_ = fig.colorbar(plt.cm.ScalarMappable(norm=nd, cmap=cmd), cax=cax, orientation='horizontal', ticks=dbounds,
+                   spacing='uniform')
+cb_.ax.set_xticklabels(['\u221210', '\u22126', '\u22124', '\u22122', '', '', '+2', '+4', '+6'])
+cb_.ax.text(4.5 / 8, 1.35, '\u00b10.5', transform=cb_.ax.transAxes, ha='center', va='bottom', color=INK2)
 cb_.set_label('Percentage points', color=INK2); cb_.outline.set_visible(False)
 save(fig, 'fig_map_exposure')
 print('departure from the gravity benchmark (pp): enclave %.2f, mixed %.2f, native %.2f; tracts above +2: %d, below -2: %d; min %.2f, max %.2f'
       % tuple([dep[t.group == g].mean() for g in ('enclave', 'mixed', 'native')] + [(dep > 2).sum(), (dep < -2).sum(), dep.min(), dep.max()]))
-
-# ---- Fig: where residents go and who visits ------------------------------------------------------------------------
-tt = pd.read_csv(os.path.join(PROJ, 'Analysis', 'exposure', 'table_time_away_by_destination_type.csv'))
-rows = [('enclave', 'Enclave'), ('mixed', 'Mixed'), ('native', 'Native')]
-fig = plt.figure(figsize=(6.5, 3.6))
-ax2 = fig.add_axes([0.14, 0.15, 0.36, 0.66])
-y = np.arange(3)[::-1]
-for i, (g, lab) in enumerate(rows):
-    obs = tt[(tt.measure == 'time_away_from_home') & (tt.origin_type == g)].iloc[0]
-    ben = pd.Series({dg: RT['calibrated_time_away_by_type'][KEY[g]][KEY[dg]] for dg, _ in rows})
-    for j, (dg, _) in enumerate(rows):
-        yy = y[i] + (1 - j) * 0.24
-        ax2.plot([100 * ben[dg], 100 * obs[dg]], [yy, yy], color='#c8c8c8', lw=2, zorder=1)
-        ax2.plot(100 * ben[dg], yy, 'o', ms=5.5, mfc='white', mec=COL[dg], mew=1.4, zorder=3)
-        ax2.plot(100 * obs[dg], yy, 'o', ms=5.5, color=COL[dg], mec='white', mew=0.6, zorder=4)
-ax2.set_yticks(y); ax2.set_yticklabels(['Residents of\n%s tracts' % l.lower() for _, l in rows], color=INK)
-ax2.set_xlim(5, 60); ax2.set_ylim(-0.6, 2.6)
-ax2.set_xlabel('Share of time away from home (%)')
-ax2.grid(axis='x', color=GRID, lw=0.6); ax2.set_axisbelow(True)
-for sp in ('top', 'right', 'left'):
-    ax2.spines[sp].set_visible(False)
-ax2.tick_params(axis='y', length=0)
-hl = [plt.Line2D([], [], marker='o', ls='', ms=5.5, color=COL[g], label='in %s tracts' % NAME[g].lower()) for g, _ in rows]
-hl += [plt.Line2D([], [], marker='o', ls='', ms=5.5, mfc='white', mec=INK2, label='as the gravity benchmark predicts')]
-ax2.legend(handles=hl, loc='lower left', ncol=2, bbox_to_anchor=(-0.30, 1.0), columnspacing=0.8,
-           handletextpad=0.1)
-panel_letter(ax2, 'A', x=-0.30, y=1.17)
-ax = fig.add_axes([0.62, 0.15, 0.36, 0.66])
-dx = 100 * (t.comp_out - t.grav_out); dyv = 100 * (t.comp_in - t.grav_in)
-lim = 11
-ax.axhline(0, color=AXIS, lw=0.8, zorder=1); ax.axvline(0, color=AXIS, lw=0.8, zorder=1)
-for g in ('enclave', 'mixed', 'native'):
-    m = t.group == g
-    ax.scatter(dx[m], dyv[m], s=9, color=COL[g], edgecolor='white', linewidth=0.3, label=NAME[g], zorder=3)
-ax.set_xlim(-lim, lim); ax.set_ylim(-lim, lim)
-ax.set_xticks([-10, -5, 0, 5, 10]); ax.set_yticks([-10, -5, 0, 5, 10])
-ax.set_xlabel('Trips out: tracts residents visit\n(percentage points above the benchmark)')
-ax.set_ylabel('Visitors in: their home tracts\n(percentage points above the benchmark)')
-ax.grid(color=GRID, lw=0.6); ax.set_axisbelow(True)
-for sp in ('top', 'right'):
-    ax.spines[sp].set_visible(False)
-ax.legend(loc='upper left', handletextpad=0.2)
-ax.text(lim - 0.4, -lim + 0.6, 'r = %.2f' % np.corrcoef(dx, dyv)[0, 1], ha='right', color=INK)
-panel_letter(ax, 'B', x=-0.25, y=1.17)
-save(fig, 'fig_trips_and_visitors')
-print('departures: corr(trips out, visitors in) = %.3f' % np.corrcoef(dx, dyv)[0, 1])
+print('classes:', np.histogram(dep, dbounds)[0])
 
 # ---- Fig: agreement with Neighborhood Patterns -----------------------------------------------------------------------
 fig = plt.figure(figsize=(4.6, 4.1))
 ax = fig.add_axes([0.17, 0.15, 0.78, 0.80])
 for g in ('enclave', 'mixed', 'native'):
     d = t[t.group == g]
-    ax.scatter(100 * d.away, 100 * d.np_away, s=11, color=COL[g], edgecolor='white', linewidth=0.3, label=NAME[g], zorder=3)
+    ax.scatter(100 * d.away, 100 * d.np_away, s=11, color=COL[g], edgecolor=EDGE[g], linewidth=0.3, label=NAME[g], zorder=3)
 lo, hi = 12, 38
 ax.plot([lo, hi], [lo, hi], color=INK2, lw=0.9, ls='--', zorder=2)
 ax.text(36.5, 37.5, 'equal', color=INK2, ha='right', va='top')
@@ -364,11 +324,11 @@ ax = fig.add_axes([0.11, 0.15, 0.38, 0.75])
 for g in ('enclave', 'mixed', 'native'):
     idx = t.index[t.group == g]
     ax.scatter(100 * t.loc[idx, 'pi'], ties.reindex(idx) / ties[t.index[t.group == 'native']].median(), s=10,
-               color=COL[g], edgecolor='white', linewidth=0.3, label=NAME[g], zorder=3)
+               color=COL[g], edgecolor=EDGE[g], linewidth=0.3, label=NAME[g], zorder=3)
 ax.set_yscale('log')
 plain_log(ax.yaxis, [0.5, 1, 2, 4])
 ax.set_xlabel('Foreign-born share of residents (%)')
-ax.set_ylabel('Friendship ties to immigrants\' origins\n(relative to the median native tract)')
+ax.set_ylabel('Friendship ties to immigrants\' origins, relative to\nthe median native tract (logarithmic scale)')
 ax.grid(color=GRID, lw=0.6); ax.set_axisbelow(True)
 for sp in ('top', 'right'):
     ax.spines[sp].set_visible(False)

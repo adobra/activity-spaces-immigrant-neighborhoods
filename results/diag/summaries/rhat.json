@@ -1,0 +1,50 @@
+{
+ "unadj": {
+  "all_max": 1.0015435357188769,
+  "all_max_up": 1.0047782011312343,
+  "all_worst": "delta_N2E",
+  "ident_max": 1.0015435357188769,
+  "ident_max_up": 1.0045572492440336,
+  "ident_worst": "delta_N2E"
+ },
+ "adj": {
+  "all_max": 1.0032302696313837,
+  "all_max_up": 1.0111097082687828,
+  "all_worst": "delta_N2E",
+  "ident_max": 1.0032302696313837,
+  "ident_max_up": 1.0111097082687828,
+  "ident_worst": "delta_N2E"
+ },
+ "race": {
+  "all_max": 1.0028708495009715,
+  "all_max_up": 1.009832889191852,
+  "all_worst": "rho",
+  "ident_max": 1.0028708495009715,
+  "ident_max_up": 1.009832889191852,
+  "ident_worst": "rho"
+ },
+ "step7": {
+  "all_max": 1.0012370732072726,
+  "all_max_up": 1.004777599441915,
+  "all_worst": "va",
+  "ident_max": 1.0012370732072726,
+  "ident_max_up": 1.004777599441915,
+  "ident_worst": "va"
+ },
+ "step8": {
+  "all_max": 1.0018957647953282,
+  "all_max_up": 1.0062538529322924,
+  "all_worst": "intercept",
+  "ident_max": 1.0012844107320107,
+  "ident_max_up": 1.0039048974492004,
+  "ident_worst": "rho"
+ },
+ "step9": {
+  "all_max": 1.0028483590869317,
+  "all_max_up": 1.0071713828498843,
+  "all_worst": "cab",
+  "ident_max": 1.0028483590869317,
+  "ident_max_up": 1.0071713828498843,
+  "ident_worst": "cab"
+ }
+}

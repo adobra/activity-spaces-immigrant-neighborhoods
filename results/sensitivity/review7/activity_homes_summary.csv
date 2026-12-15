@@ -1,0 +1,25 @@
+"version","quantity","estimate","lo","hi","devices"
+"all","size rate ratio, enclave vs native, level 50",1.01252125224121,0.980848953667384,1.04521627148288,73145
+"all","size rate ratio, mixed vs native, level 50",1.02121252353524,0.981977315552048,1.06201538641342,73145
+"all","size rate ratio, enclave vs native, level 75",1.04090529368686,0.993424627157586,1.0906552956367,73145
+"all","size rate ratio, mixed vs native, level 75",1.03386104810671,0.984815365311844,1.08534929941293,73145
+"all","size rate ratio, enclave vs native, level 95",1.08972244646925,1.0086511316937,1.1773099469436,73145
+"all","size rate ratio, mixed vs native, level 95",1.02428460365586,0.956281602917312,1.09712342691293,73145
+"all","outside the core, enclave minus native (percentage points)",9.1326298283161,8.08636354979362,10.1788961068386,68099
+"all","outside the core, mixed minus native (percentage points)",4.30947043732908,3.5213945944581,5.09754628020006,68099
+"agree","size rate ratio, enclave vs native, level 50",1.01250538179274,0.968421633854439,1.05859587634258,23829
+"agree","size rate ratio, mixed vs native, level 50",1.01514052866232,0.973036279269518,1.05906667088143,23829
+"agree","size rate ratio, enclave vs native, level 75",1.02857574218998,0.944005062040199,1.12072286470072,23829
+"agree","size rate ratio, mixed vs native, level 75",1.01970810989341,0.939558741289244,1.10669464684623,23829
+"agree","size rate ratio, enclave vs native, level 95",1.1053049324142,0.983119698167292,1.24267573510797,23829
+"agree","size rate ratio, mixed vs native, level 95",1.03024717982436,0.940105201016285,1.12903242146583,23829
+"agree","outside the core, enclave minus native (percentage points)",11.790723748833,10.8028515345122,12.7785959631538,22253
+"agree","outside the core, mixed minus native (percentage points)",5.93085246306823,5.22195212381357,6.63975280232289,22253
+"night","size rate ratio, enclave vs native, level 50",1.06995924407599,0.979881132407506,1.1683180195244,51653
+"night","size rate ratio, mixed vs native, level 50",1.0291229143973,0.977639996751014,1.08331694330967,51653
+"night","size rate ratio, enclave vs native, level 75",1.11403823140387,0.980130027693281,1.2662413618225,51653
+"night","size rate ratio, mixed vs native, level 75",1.0535188037831,0.979613307854255,1.13299999196184,51653
+"night","size rate ratio, enclave vs native, level 95",1.19227633392055,1.0316234480343,1.37794740817075,51653
+"night","size rate ratio, mixed vs native, level 95",1.12131449739786,1.0281152354863,1.22296232822568,51653
+"night","outside the core, enclave minus native (percentage points)",10.2323674076383,9.30361170093968,11.1611231143369,48795
+"night","outside the core, mixed minus native (percentage points)",5.00417257822081,4.37148858889781,5.6368565675438,48795

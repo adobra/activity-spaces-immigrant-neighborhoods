@@ -1,0 +1,6 @@
+Run finished: 2026-12-13 23:21
+R version 4.6.1 (2026-06-24); glmmTMB 1.1.15.2
+m6_pair: converged TRUE, Tweedie power 1.769, dispersion 1.02, minutes 15.1
+m6r_pair: converged TRUE, Tweedie power 1.769, dispersion 1.02, minutes 11.8
+m6_nopair: converged TRUE, Tweedie power 1.82, dispersion 2.2, minutes 6.7
+m6r_nopair: converged TRUE, Tweedie power 1.82, dispersion 2.19, minutes 6.6

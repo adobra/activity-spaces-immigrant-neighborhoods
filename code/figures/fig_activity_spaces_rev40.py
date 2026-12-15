@@ -1,6 +1,6 @@
-"""fig_activity_spaces_rev11.py - figures for the time-based activity spaces (PLOS ONE sizes, 7.5 in wide).
+"""fig_activity_spaces_rev40.py - S2 Appendix, Figs A and G: figures for the time-based activity spaces (PLOS ONE sizes, 7.5 in wide).
 
-Run:  python3 fig_activity_spaces_rev11.py ANALYSIS_DIR OUT_DIR
+Run:  python3 fig_activity_spaces_rev40.py ANALYSIS_DIR OUT_DIR
   ANALYSIS_DIR  the project's Analysis folder (reads activity_spaces/*.csv, aggregates only)
   OUT_DIR       where the PDF and PNG files go
 
@@ -27,7 +27,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import plosfig
 os.makedirs(OUT, exist_ok=True)
 INK, INK2, GRID, AXIS = '#191919', '#666666', '#e7e7e7', '#c2c2c2'
-COL = {'enclave': '#257de0', 'mixed': '#f47230', 'native': '#00b894'}
+COL, EDGE = plosfig.COL, plosfig.EDGE   # revision 32: the ordered palette of plosfig
 NAME = {'enclave': 'Enclave', 'mixed': 'Mixed', 'native': 'Native'}
 NEUTRAL = '#4d4d4d'
 plosfig.style()
@@ -79,11 +79,12 @@ ax = fig.add_axes([0.065, B0, W, H0])
 m = lo_min >= 1 / 6                                     # from 10 s (shorter intervals are listed in the caption)
 dens = 100 * h.n / tot                                  # percent of all intervals per bin of 0.05 on the log10 scale
 xs = np.r_[lo_min[m].values, hi_min[m].values[-1]]
-ax.stairs(dens[m].values, xs, color=NEUTRAL, lw=0.9, fill=True, facecolor='#d9d9d9', edgecolor=NEUTRAL)
+ax.stairs(dens[m].values, xs, fill=True, color='#9a9a9a', lw=0)   # rev 40: one filled histogram, so that the
+ax.stairs(dens[m].values, xs, fill=False, color=NEUTRAL, lw=0.6)  # narrow bins do not look like a second series
 time_axis(ax, 1 / 6, 10 * 1440)
 ax.set_ylim(0, dens[m].max() * 1.18)
 ax.set_ylabel('Share of intervals (%)')
-ax.set_xlabel('Length of the interval')
+ax.set_xlabel('Length of the interval (logarithmic scale)')
 tidy(ax, 'y'); tau_line(ax)
 for v, lab in ((47 / 60, '45 s'), (131 / 60, '2'), (5, '5'), (10, '10'), (20, '20 min')):
     i = int(np.argmin(np.abs(mid_min.values - v)))
@@ -97,7 +98,7 @@ ax.plot(mid_min[mm], share[mm], color=NEUTRAL, lw=1.4, solid_capstyle='round')
 time_axis(ax, 1 / 6, 10 * 1440)
 ax.set_ylim(0, 100); ax.set_yticks([0, 25, 50, 75, 100])
 ax.set_ylabel('Both pings in the same tract (%)')
-ax.set_xlabel('Length of the interval')
+ax.set_xlabel('Length of the interval (logarithmic scale)')
 tidy(ax, 'y'); tau_line(ax, y=0.25)
 panel_letter(ax, 'B', x=-0.10, y=1.04)
 
@@ -111,7 +112,7 @@ ax.plot(g.tau_minutes, 100 * g.share_of_no_gap_time, 'o', ms=3.2, color=INK, mec
 time_axis(ax, 1, 80 * 1440, ticks=((1, '1 min'), (60, '1 h'), (14400, '10 d')))
 ax.set_ylim(0, 100); ax.set_yticks([0, 25, 50, 75, 100])
 ax.set_ylabel('Share of the time in one tract (%)')
-ax.set_xlabel('Longest interval counted')
+ax.set_xlabel('Longest interval counted\n(logarithmic scale)')
 tidy(ax, 'y'); tau_line(ax, label=False)
 s60 = 100 * float(g.loc[g.tau_minutes == 60, 'share_of_no_gap_time'].iloc[0])
 ax.annotate('%.0f%% at 60 min' % s60, (60, s60), xytext=(-60, 36), textcoords='offset points', fontsize=7, color=INK,
@@ -139,7 +140,7 @@ ax.yaxis.set_major_locator(FixedLocator([1, 2, 5, 10, 20, 50])); ax.yaxis.set_mi
 ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: '%g' % v))
 ax.set_xticks([50, 60, 70, 80, 90, 100])
 ax.set_xlabel('Level of the activity space (%)')
-ax.set_ylabel('Cells of 250 m in the activity space')
+ax.set_ylabel('Cells of 250 m (logarithmic scale)')
 ax.legend(loc='upper left', fontsize=7, handlelength=1.4)
 tidy(ax)
 panel_letter(ax, 'A', x=-0.10, y=1.04)
@@ -149,7 +150,7 @@ ax.axhline(1, color=INK2, lw=0.9, zorder=1)
 for t, dx in (('enclave', -0.7), ('mixed', 0.7)):
     d = rr[rr.type == t]
     ax.vlines(d.gamma + dx, d.lo, d.hi, color=COL[t], lw=1.6, zorder=2)
-    ax.plot(d.gamma + dx, d.rr, 'o', ms=4.2, color=COL[t], mec='white', mew=0.6, zorder=3,
+    ax.plot(d.gamma + dx, d.rr, 'o', ms=4.2, color=COL[t], mec=EDGE[t], mew=0.6, zorder=3,
             label='%s vs native' % NAME[t])
 ax.set_xlim(47, 98); ax.set_xticks([50, 60, 70, 80, 90])
 ax.set_ylim(0.94, 1.19); ax.set_yticks([0.95, 1.0, 1.05, 1.10, 1.15])

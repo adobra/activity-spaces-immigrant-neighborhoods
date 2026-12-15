@@ -1,4 +1,4 @@
-"""Sources of exposure to the foreign-born, by tract type and income quartile.
+"""fig_sources_rev32.py - Fig 7: sources of exposure to the foreign-born, by tract type and income quartile.
 
 Adapts the decomposition display of Zhang and Cheng (2025, Demography 62(4), Fig 6):
 within-, between-, outward- and inward-community exposure by community type and income,
@@ -9,7 +9,7 @@ Inputs (tract-level aggregates, never device-level data):
   EXPOSURE   tract_exposure_measures.csv  (columns tract10, group, income_q, dec_within,
              dec_out, dec_in, comp_out, comp_in)
   BENCH      benchmarks_by_tract_rev8.csv (columns tract10, gravity_out, gravity_in)
-Usage: python3 fig_sources_rev11.py EXPOSURE BENCH OUTDIR
+Usage: python3 fig_sources_rev32.py EXPOSURE BENCH OUTDIR
 """
 import os
 import sys
@@ -27,7 +27,9 @@ os.makedirs(OUT, exist_ok=True)
 
 # Manuscript palette and inks (same as the other figures)
 INK, INK2, GRID, AXIS = '#191919', '#666666', '#e7e7e7', '#c2c2c2'
-COL = {'enclave': '#257de0', 'mixed': '#f47230', 'native': '#00b894'}
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import plosfig
+COL, EDGE = plosfig.COL, plosfig.EDGE
 NAME = {'enclave': 'Enclave', 'mixed': 'Mixed', 'native': 'Native'}
 TYPES = ['enclave', 'mixed', 'native']
 QS = ['Q1', 'Q2', 'Q3', 'Q4']
@@ -80,8 +82,8 @@ PANELS = [
     ('between', 'B', 'Between tracts (C + D)'),
     ('outward', 'C', 'Trips out (outward)'),
     ('inward', 'D', 'Visitors in (inward)'),
-    ('dep_out', 'E', 'Trips out, relative to geography'),
-    ('dep_in', 'F', 'Visitors in, relative to geography'),
+    ('dep_out', 'E', 'Trips out, relative to the gravity benchmark'),
+    ('dep_in', 'F', 'Visitors in, relative to the gravity benchmark'),
 ]
 
 fig, axes = plt.subplots(3, 2, figsize=(6.5, 6.7), sharex=True,
@@ -93,7 +95,10 @@ for ax, (v, letter, title) in zip(axes.flat, PANELS):
             n, m, lo, hi = summ[v, g, q]
             x = i + DX[g]
             ax.plot([x, x], [lo, hi], color=COL[g], lw=1.3, solid_capstyle='butt', zorder=2)
-            ax.plot(x, m, 'o', ms=4.6, color=COL[g], mec='white', mew=0.6, zorder=3)
+            if n < 10:   # few tracts: open circle
+                ax.plot(x, m, 'o', ms=4.6, mfc='white', mec=COL[g], mew=1.2, zorder=3)
+            else:
+                ax.plot(x, m, 'o', ms=4.6, color=COL[g], mec=EDGE[g], mew=0.6, zorder=3)
     ax.set_xlim(-0.5, 3.5)
     ax.set_xticks(range(4))
     ax.set_xticklabels(QS)
@@ -117,14 +122,16 @@ for ax, (v, letter, title) in zip(axes.flat, PANELS):
 axes[0, 0].set_ylabel('Contribution to exposure\n(percentage points)')
 axes[1, 0].set_ylabel('Contribution to exposure\n(percentage points)')
 axes[2, 0].set_ylabel('Observed minus gravity benchmark\n(percentage points)')
+NCELL = {q: '  '.join(str(summ['within', g, q][0]) for g in TYPES) for q in QS}
 for ax in axes[2]:
+    ax.set_xticklabels(['%s\n%s' % (q, NCELL[q]) for q in QS])
     ax.set_xlabel('Income quartile of the tract (Q1 lowest, Q4 highest)')
     ax.text(0.02, 0.97, 'More foreign-born than predicted', transform=ax.transAxes,
             fontsize=8, color=INK2, ha='left', va='top')
     ax.text(0.98, 0.03, 'Less foreign-born than predicted', transform=ax.transAxes,
             fontsize=8, color=INK2, ha='right', va='bottom')
 
-handles = [Line2D([], [], marker='o', ls='', ms=5.5, color=COL[g], mec='white', mew=0.6,
+handles = [Line2D([], [], marker='o', ls='', ms=5.5, color=COL[g], mec=EDGE[g], mew=0.6,
                   label=NAME[g] + ' tracts') for g in TYPES]
 fig.legend(handles=handles, loc='upper center', ncol=3, frameon=False, bbox_to_anchor=(0.5, 1.0),
            handletextpad=0.3, columnspacing=2.4)
@@ -132,10 +139,8 @@ fig.legend(handles=handles, loc='upper center', ncol=3, frameon=False, bbox_to_a
 for g in TYPES:
     n, m, lo, hi = summ['within', g, 'Q3']
     axes[0, 0].text(2 + DX[g] + 0.08, m, NAME[g], ha='left', va='center', fontsize=8, color=INK2)
-fig.subplots_adjust(left=0.12, right=0.985, top=0.915, bottom=0.075)
+fig.subplots_adjust(left=0.12, right=0.985, top=0.915, bottom=0.095)
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import plosfig
 plosfig.finish(fig, OUT, 'fig_sources')
 
 # Cell summaries printed for checking (not saved: they are derived from the mobility data)

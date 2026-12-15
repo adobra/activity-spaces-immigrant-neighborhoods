@@ -1,0 +1,9 @@
+Combined 100 shards, 2026-12-14 14:41
+all, period 0: 48327 devices; largest absolute difference from the matrix of the paper 1.57e-04
+all, period 1: 42305 devices; largest absolute difference from the matrix of the paper 1.28e-05
+all, period 2: 44162 devices; largest absolute difference from the matrix of the paper 5.46e-05
+all, period 3: 51904 devices; largest absolute difference from the matrix of the paper 7.75e-05
+nohw, period 0: 46436 devices
+nohw, period 1: 40787 devices
+nohw, period 2: 38559 devices
+nohw, period 3: 48992 devices

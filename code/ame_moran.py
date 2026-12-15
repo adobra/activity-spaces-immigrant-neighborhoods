@@ -1,7 +1,8 @@
 """ame_moran.py - spatial autocorrelation of the tract effects of the network regressions (aggregates only).
 
 Run:  python3 ame_moran.py FITS_DIR PROJECT_DIR OUT_JSON
-  FITS_DIR     ~/safegraph2_data/derived/ame/fits (model<k>_tob.rds; theta_397.csv one folder up), outside Dropbox
+  FITS_DIR     ~/safegraph2_data/derived/ame/fits (model<k>_tob.rds; theta_397.csv one folder up), outside Dropbox;
+               for the paper, the refits in ~/safegraph2_data/derived/diag/ame/fits (run_diag_refits.sh)
   PROJECT_DIR  the project folder (Analysis/ame/inputs/nodal_covariates.csv, Data/tiger/tl_2019_53_tract.zip)
   OUT_JSON     Moran's I of the posterior means of the sender and receiver effects (APM, BPM) of models 4 to 6, raw
                and after removing the mean of each type of tract, with six nearest neighbors (row-standardized,
@@ -23,7 +24,11 @@ def moran(x, W):
 
 
 def main(fits, proj, out_json):
-    ids = pd.read_csv(os.path.join(fits, '..', 'theta_397.csv'), dtype=str, usecols=[0]).iloc[:, 0].tolist()
+    tp = os.path.join(fits, '..', 'theta_397.csv')
+    if not os.path.exists(tp):      # the refits of run_diag_refits.sh: the matrix stays in derived/ame
+        tp = os.path.join(os.environ.get('SAFEGRAPH_DIR', os.path.expanduser('~/safegraph2_data')), 'derived',
+                          'ame', 'theta_397.csv')
+    ids = pd.read_csv(tp, dtype=str, usecols=[0]).iloc[:, 0].tolist()
     nod = pd.read_csv(os.path.join(proj, 'Analysis', 'ame', 'inputs', 'nodal_covariates.csv'),
                       dtype={'tract10': str}).set_index('tract10').loc[ids]
     typ = nod.group.values

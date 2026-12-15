@@ -1,0 +1,9 @@
+Run finished: 2026-12-14 08:42
+R version 4.6.1 (2026-06-24); amen 1.4.5; coda 0.19.4.1
+family = tob, floor = 1e-06, nscan = 10000, burn = 1000, odens = 10, seed = 2026
+amen::ame tobit starting-value fix (&& -> &) applied: TRUE
+diagonal of Z redrawn at every iteration (AME_DIAG=1): TRUE
+tracts = 397, tract pairs = 157212, censored pairs = 45238
+minutes per model: (1) Physical 28.7; (2) Economic 26.1; (3) Social 23.6; (4) Control 33.5; (5) Enclave 45.9; (6) Neighborhood 61.7
+correlation of observed and posterior mean fitted values: (1) Physical 0.727; (2) Economic 0.628; (3) Social 0.553; (4) Control 0.728; (5) Enclave 0.556; (6) Neighborhood 0.729
+lowest effective sample size: 656; largest |Geweke z|: 3.76

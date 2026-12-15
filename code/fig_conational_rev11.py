@@ -1,9 +1,11 @@
-"""fig_conational_rev11.py - co-national isolation for the 15 most common countries of birth (main text).
+"""fig_conational_rev11.py - co-national isolation for the 15 most common countries of birth (S2 Appendix, Fig E).
 
 For each country: the share of people born there in the tracts where they live, in the activity spaces of those tracts
 (home tract included), away from home, and away from home under the gravity benchmark, each relative to the country's
-share of the county population. Values are the published aggregates of S2 Appendix, Table I.
-Run: python3 fig_conational_rev11.py S2_APPENDIX_TEX OUT_DIR
+share of the county population (the uncorrected values of S2 Appendix, Table U).
+Run: python3 fig_conational_rev11.py SOURCE OUT_DIR
+  SOURCE  results/sensitivity/robustness_tract.json (its entry conational, from robustness_tract.py), or the LaTeX
+          source of the S2 Appendix (its table of co-national isolation)
 """
 import os
 import re
@@ -21,14 +23,23 @@ from matplotlib.ticker import FixedLocator, NullLocator, FuncFormatter
 S2, OUT = sys.argv[1:3]
 plosfig.style()
 INK, INK2, GRID = plosfig.INK, plosfig.INK2, plosfig.GRID
-tex = open(S2).read()
-block = tex[tex.index(r'\textbf{Table I.}'):]
-block = block[block.index(r'\midrule'):block.index(r'\bottomrule')]
 rows = []
-for line in block.split(r'\\'):
-    cells = [c.strip() for c in line.replace(r'\midrule', '').split('&')]
-    if len(cells) == 7 and cells[0]:
-        rows.append([cells[0], int(cells[1].replace(',', ''))] + [float(c) for c in cells[2:]])
+if S2.endswith('.json'):
+    import json
+    SHORT = {'China (excl. Hong Kong and Taiwan)': 'China', 'United Kingdom (inc. Crown Dependencies)': 'United Kingdom'}
+    for k, v in json.load(open(S2))['conational'].items():
+        rows.append([SHORT.get(k, k), v['residents'], v['residence'], v['activity'], v['away'], v['eq12'],
+                     v['gravity']])
+else:
+    tex = open(S2).read()
+    block = tex[re.search(r'\\textbf\{Table [A-Z]\.\} Co-national isolation', tex).start():]
+    block = block[block.index(r'\midrule'):block.index(r'\bottomrule')]
+    for line in block.split(r'\\'):
+        cells = [c.strip() for c in line.replace(r'\midrule', '').split('&')]
+        if len(cells) == 9 and cells[0]:      # the table with the values corrected for the sampling error of the ACS
+            cells = cells[:3] + [cells[4]] + cells[6:]
+        if len(cells) == 7 and cells[0]:
+            rows.append([cells[0], int(cells[1].replace(',', ''))] + [float(c) for c in cells[2:]])
 D = pd.DataFrame(rows, columns=['country', 'residents', 'res', 'act', 'away', 'invdist', 'grav'])
 assert len(D) == 15, D
 D = D.sort_values('res')

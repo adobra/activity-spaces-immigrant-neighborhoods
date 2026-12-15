@@ -1,0 +1,6 @@
+Run finished: 2026-12-13 21:57
+R version 4.6.1 (2026-06-24); fixest 0.14.2
+replicates: K40 1000; K20 500; K80 500
+seed 7 + K; clusters from k-means with random_state 7 (S2 Table Q)
+Replicates without the cluster of Vashon Island cannot identify the ferry indicator: the models of the flows
+leave it out, and the benchmarks, which predict over all destinations, use its full-data coefficient.

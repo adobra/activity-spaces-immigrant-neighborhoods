@@ -1,0 +1,57 @@
+{
+ "homes_by_type": {
+  "E": {
+   "tracts": 99,
+   "devices": 20945,
+   "night_devices": 14572,
+   "agree_devices": 6223,
+   "agree_share_of_night_devices": 0.4270518803184189,
+   "agree_share_of_all_devices": 0.29711148245404634,
+   "mean_tract_agree_share": 0.4938732706743454,
+   "mean_tract_night_home_share": 0.45553084304496133
+  },
+  "M": {
+   "tracts": 198,
+   "devices": 39359,
+   "night_devices": 27003,
+   "agree_devices": 12141,
+   "agree_share_of_night_devices": 0.4496167092545273,
+   "agree_share_of_all_devices": 0.30846820295231075,
+   "mean_tract_agree_share": 0.5460596921953728,
+   "mean_tract_night_home_share": 0.5049868948873468
+  },
+  "N": {
+   "tracts": 100,
+   "devices": 15010,
+   "night_devices": 10329,
+   "agree_devices": 5550,
+   "agree_share_of_night_devices": 0.5373221028173105,
+   "agree_share_of_all_devices": 0.3697534976682212,
+   "mean_tract_agree_share": 0.5749427816265578,
+   "mean_tract_night_home_share": 0.5343482756734299
+  }
+ },
+ "homes_all": {
+  "devices": 75314,
+  "night_devices": 51904,
+  "agree_devices": 23914,
+  "mean_tract_night_home_share": 0.5000498393362438
+ },
+ "periods_common_devices": 29517,
+ "bound": {
+  "devices": 71499,
+  "tau2": 0.00697749565593077,
+  "sigma2_per_hour": 0.0006324418997915312,
+  "median_shrinkage_weight": 0.9818490660272693,
+  "raw": {
+   "gap_random": 1.8595878858689352,
+   "gap_sorted": 16.366561876940104,
+   "mean_within_tract_difference": 16.162643177161552
+  },
+  "shrunk": {
+   "gap_random": 1.8595878858689352,
+   "gap_sorted": 16.3224256966392,
+   "mean_within_tract_difference": 16.07116165519471
+  }
+ }
+}

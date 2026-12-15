@@ -17,7 +17,7 @@ Writes
   SAFEGRAPH_DIR/derived/safegraph_pings/pn_combined.npz  relational strengths by period of the day and week and under
                                                          other allocations of the time between pings, device counts,
                                                          and the time diagnostics (p2_pn.py, p2_periods_boot.py)
-  SAFEGRAPH_DIR/derived/safegraph_pings/pings_by_local_time.csv   pings by local time (fig_ping_times_rev11.py)
+  SAFEGRAPH_DIR/derived/safegraph_pings/pings_by_local_time.csv   pings by local time (figures/fig_ping_times_rev40.py)
   PROJECT_DIR/Analysis/ame/inputs/nodal_covariates.csv, dyadic_covariates.csv.gz   (as written by ame_inputs.py)
   PROJECT_DIR/Analysis/exposure/tract_exposure_measures.csv   (as written by exposure_measures.py; np_away, which comes
                                                          from the licensed Advan data, is left empty)
@@ -143,7 +143,7 @@ add(os.path.join(AN, 'sensitivity', 'benchmarks_by_tract_rev8.csv'), write_bench
 add(os.path.join(AN, 'sensitivity', 'benchmarks_by_tract.csv'), write_bench_old)
 for f in sorted(os.listdir(os.path.join(D, 'acs'))):
     add(os.path.join(PROJ, 'Data', 'acs', f), copier(os.path.join(D, 'acs', f)))
-for sub in ['activity_spaces', 'ame', 'exposure', 'sensitivity']:
+for sub in ['activity_spaces', 'ame', 'diag', 'exposure', 'sensitivity']:
     for root, _, files in os.walk(os.path.join(R, sub)):
         for f in files:
             src = os.path.join(root, f)
@@ -160,5 +160,5 @@ for path, fn in jobs:
     os.makedirs(os.path.dirname(path), exist_ok=True)
     fn(path)
 print('Wrote %d files under %s and %s.' % (len(jobs), PROJ, SGD))
-print('Set PROJECT_DIR=%s and SAFEGRAPH_DIR=%s for p2_*.py and the R scripts.'
+print('Set PROJECT_DIR=%s and SAFEGRAPH_DIR=%s for the scripts in code/.'
       % (os.path.abspath(PROJ), os.path.abspath(SGD)))

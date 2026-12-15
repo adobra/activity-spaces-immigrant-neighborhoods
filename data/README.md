@@ -6,7 +6,7 @@ All files describe the 397 populated 2010 census tracts of King County, Washingt
 |---|---|---|
 | `tracts.csv` | 397 | One row per tract: type, population, covariates, device counts, exposure measures, benchmarks |
 | `relational_strengths.csv.gz` | 157,609 | One row per ordered pair of tracts (397 × 397, home tract included): relational strengths overall and by period of the day and week |
-| `relational_strengths_allocations.csv.gz` | 157,609 | The same pairs: relational strengths under other allocations of the time between pings (S2 Appendix, Table T) |
+| `relational_strengths_allocations.csv.gz` | 157,609 | The same pairs: relational strengths under other allocations of the time between pings (S2 Appendix, Table B) |
 | `tract_pairs.csv.gz` | 157,212 | One row per ordered pair of different tracts (397 × 396): distance and commuters |
 | `acs/` | | ACS tables for King County's tracts |
 
