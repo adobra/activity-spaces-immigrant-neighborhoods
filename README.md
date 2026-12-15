@@ -8,7 +8,7 @@ The study estimates where the residents of each census tract of King County, Was
 
 This is version 1.1.0, which accompanies the revised manuscript. [`CHANGELOG.md`](CHANGELOG.md) lists the changes from version 1.0.0. The numbers of tables and figures below are those of the revised manuscript and of its S1 and S2 Appendices. Comments inside the scripts sometimes give the numbers of earlier drafts.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25114816.svg)](https://doi.org/10.5281/zenodo.25114816)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25219197.svg)](https://doi.org/10.5281/zenodo.25219197)
 
 ## Contents
 
@@ -181,9 +181,9 @@ The code is released under the MIT License (`LICENSE`). The data and results are
 
 Please cite the article and this repository:
 
-> Marquez N, Curran S, Dobra A. Data and code for: Beyond the immigrant enclave: Activity space segregation between immigrant and native neighborhoods (version 1.1.0) [Data set]. Zenodo; 2026.
+> Marquez N, Curran S, Dobra A. Data and code for: Beyond the immigrant enclave: Activity space segregation between immigrant and native neighborhoods (version 1.1.0) [Data set]. Zenodo; 2026. <https://doi.org/10.5281/zenodo.25219197>
 
-Each version of the repository has its own DOI on Zenodo. The DOI of version 1.0.0 is <https://doi.org/10.5281/zenodo.25114816>, and its Zenodo record lists the DOIs of the later versions.
+Each version of the repository has its own DOI on Zenodo, and the Zenodo record lists all of them. Version 1.0.0, which accompanied the submitted manuscript, is at <https://doi.org/10.5281/zenodo.25114816>.
 
 ## Contact
 

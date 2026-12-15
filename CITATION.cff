@@ -34,9 +34,13 @@ keywords:
   - gravity model
   - King County
 version: "1.1.0"
+doi: 10.5281/zenodo.25219197
 date-released: 2026-12-14
 identifiers:
   - type: doi
+    value: 10.5281/zenodo.25219197
+    description: "DOI of version 1.1.0"
+  - type: doi
     value: 10.5281/zenodo.25114816
-    description: "DOI of version 1.0.0. The Zenodo record lists the DOI of each later version."
+    description: "DOI of version 1.0.0"
 repository-code: "https://github.com/adobra/activity-spaces-immigrant-neighborhoods"

@@ -2,7 +2,7 @@
 
 ## Version 1.1.0 (14 December 2026)
 
-This version accompanies the revised manuscript. Table and figure numbers follow the revised manuscript and its S1 and S2 Appendices.
+This version accompanies the revised manuscript. Table and figure numbers follow the revised manuscript and its S1 and S2 Appendices. DOI: <https://doi.org/10.5281/zenodo.25219197>.
 
 **Network regressions.** amen's tobit sampler never updates the latent variables of the tracts paired with themselves (the diagonal of the latent matrix), which keep their starting values. The fits of the paper now draw them at every iteration from their model distribution, as amen does for its normal family (`AME_DIAG=1` in `ame_models.R`, `ame_models_rev12.R`, `review5/review5_network.R`, and `review5/review5_network_more.R`). `review5/review5_diag_refit.R` tests the change. All 135 tobit fits were refitted (`run_diag_refits.sh`). Their posterior draws are in `results/diag/draws_rev39.csv.gz` (`diag_draws_rev39.py`) and their summaries in `results/diag/summaries/` (`network_summaries.py`). The fits of version 1.0.0 stay in `results/ame/` for comparison.
 
